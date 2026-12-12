@@ -1,0 +1,37 @@
+{
+  "_comment": "EDL = edit decision list. Written by the director step, consumed by the render step. in/out are SOURCE timeline seconds.",
+  "mode": "formal",
+  "platform": "yt-horizontal",
+  "canvas": "1920x1080",
+  "fps": 30,
+  "target_dur": 300,
+  "subjects": { "speaker": "<name>", "role": "<title, org>" },
+  "audio": {
+    "bed": "amb_pad.wav",
+    "bed_level_db": -26,
+    "bed_duck_db": 7,
+    "peak_db": -2,
+    "target_lufs": -16
+  },
+  "graphics": { "lower_third": true, "captions": "readable", "charts": [] },
+  "beats": [
+    {
+      "role": "intro",
+      "src": "talk.mp4",
+      "in": 0.0,
+      "out": 8.5,
+      "move": "push_105_to_110",
+      "caption": "full-sentence",
+      "lower_third": { "name": "<name>", "title": "<title>", "in": 1.2, "out": 7.5 }
+    },
+    {
+      "role": "body",
+      "src": "talk.mp4",
+      "in": 12.4,
+      "out": 41.0,
+      "move": "hold",
+      "caption": "full-sentence"
+    }
+  ],
+  "banned": ["meme", "exaggerated-sfx", "hard-cut", "fast-zoom", "word-by-word-captions"]
+}
