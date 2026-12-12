@@ -1,6 +1,6 @@
 # Hermes Skills — آرشیو مهارت‌های Hermes
 
-**180 مهارت · 17 دسته · 5,158 فایل · 83.7 MB** — اسنپ‌شات کاملِ پوشهٔ `skills/` یک پروفایل Hermes Agent: متن هر مهارت به‌صورت Markdown به‌همراه رفرنس‌ها، اسکریپت‌ها، قالب‌ها و دارایی‌های همان مهارت — همان چیزی که Hermes برای اجرای مهارت می‌خواند، نه فقط یک خلاصه.
+**180 مهارت · 17 دسته · 5,129 فایل · 83.6 MB** — اسنپ‌شات کاملِ پوشهٔ `skills/` یک پروفایل Hermes Agent: متن هر مهارت به‌صورت Markdown به‌همراه رفرنس‌ها، اسکریپت‌ها، قالب‌ها و دارایی‌های همان مهارت — همان چیزی که Hermes برای اجرای مهارت می‌خواند، نه فقط یک خلاصه.
 
 > Hermes Agent ([مستندات](https://hermes-agent.nousresearch.com/docs)) مهارت‌ها را از پوشهٔ
 > `~/AppData/Local/hermes/skills/` می‌خواند؛ هر مهارت یک پوشه با `SKILL.md` است.
@@ -308,7 +308,7 @@ _Skills for interacting with social platforms and social-media workflows — pos
 | [`brainstorming`](skills/software-development/brainstorming/) | Use when starting any new build, feature, or design work. | 78 KB |
 | [`caveman`](skills/software-development/caveman/) | Terse caveman voice: answer first, fluff gone, every technical fact kept. Use for /caveman, "caveman mode", "talk like caveman", "be brief", "less… | 8 KB |
 | [`caveman-compress`](skills/software-development/caveman-compress/) | Compress a memory file such as CLAUDE.md or a todo list into caveman format to save input tokens, keeping a readable backup. Sends the file's text to… | 114 KB |
-| [`claudeception`](skills/software-development/claudeception/) | Claudeception is a continuous learning system that extracts reusable knowledge from work sessions. Triggers: (1) /claudeception command to review… | 102 KB |
+| [`claudeception`](skills/software-development/claudeception/) | Claudeception is a continuous learning system that extracts reusable knowledge from work sessions. Triggers: (1) /claudeception command to review… | 49 KB |
 | [`codebase-inspection`](skills/software-development/codebase-inspection/) | Inspect codebases w/ pygount: LOC, languages, ratios. | 4 KB |
 | [`continuous-learning`](skills/software-development/claudeception/.claude/skills/continuous-learning/) | Continuous learning system that extracts reusable knowledge from work sessions. Triggers: (1) /continuous-learning command to review session… | 13 KB |
 | [`diagnosing-superpowers`](skills/software-development/diagnosing-superpowers/) | Use when a superpowers session went wrong and your human partner wants to know why — repeated work, ignored plans, stumbles, poor results, a skill… | 41 KB |

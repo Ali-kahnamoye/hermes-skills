@@ -1,8 +1,8 @@
 {
   "generated": "2026-12-13",
   "skill_count": 180,
-  "total_files": 5158,
-  "total_bytes": 87713653,
+  "total_files": 5129,
+  "total_bytes": 87659544,
   "categories": {
     "apple": 4,
     "autonomous-ai-agents": 10,
@@ -3467,25 +3467,14 @@
       "author": "Claude Code",
       "license": "",
       "tags": [],
-      "files": 39,
-      "bytes": 104562,
+      "files": 10,
+      "bytes": 50453,
       "dirs": [
         ".claude",
-        ".git",
         "continuous-learning",
-        "heads",
-        "hooks",
-        "info",
-        "logs",
-        "objects",
-        "origin",
-        "pack",
-        "refs",
-        "remotes",
         "resources",
         "scripts",
-        "skills",
-        "tags"
+        "skills"
       ]
     },
     {
