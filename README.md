@@ -1,72 +1,70 @@
-# Hermes Skills — آرشیو مهارت‌های Hermes
+# Hermes Skills
 
-**180 مهارت · 17 دسته · 5,129 فایل · 83.6 MB** — اسنپ‌شات کاملِ پوشهٔ `skills/` یک پروفایل Hermes Agent: متن هر مهارت به‌صورت Markdown به‌همراه رفرنس‌ها، اسکریپت‌ها، قالب‌ها و دارایی‌های همان مهارت — همان چیزی که Hermes برای اجرای مهارت می‌خواند، نه فقط یک خلاصه.
+**180 skills · 17 categories · 5,129 files · 83.6 MB** — a complete snapshot of a Hermes Agent profile's `skills/` directory, published as Markdown with every skill's references, scripts, templates and assets. This is what the agent loads at runtime, not a summary of it.
 
-> Hermes Agent ([مستندات](https://hermes-agent.nousresearch.com/docs)) مهارت‌ها را از پوشهٔ
-> `~/AppData/Local/hermes/skills/` می‌خواند؛ هر مهارت یک پوشه با `SKILL.md` است.
-> این مخزن نسخهٔ پشتیبان و قابل‌مرورِ همان پوشه است و می‌شود دوباره نصبش کرد.
+## Categories
 
-## نصب دوباره
+Each category is also published as its own repository, so you can clone or install just the slice
+you need:
 
-```powershell
-# Windows / PowerShell — همه
-pwsh -File ./install.ps1
-# فقط چند مهارت
-pwsh -File ./install.ps1 -Name github,ecc-engineering,persian-seminar-deck
-```
+| Category | Repository | Skills | Size |
+|---|---|---:|---:|
+| creative | [hermes-skills-creative](https://github.com/Ali-kahnamoye/hermes-skills-creative) | 45 | 55.1 MB |
+| software-development | [hermes-skills-software-development](https://github.com/Ali-kahnamoye/hermes-skills-software-development) | 35 | 7.6 MB |
+| productivity | [hermes-skills-productivity](https://github.com/Ali-kahnamoye/hermes-skills-productivity) | 23 | 11.5 MB |
+| research | [hermes-skills-research](https://github.com/Ali-kahnamoye/hermes-skills-research) | 19 | 3.6 MB |
+| mlops | [hermes-skills-mlops](https://github.com/Ali-kahnamoye/hermes-skills-mlops) | 12 | 1.1 MB |
+| autonomous-ai-agents | [hermes-skills-autonomous-ai-agents](https://github.com/Ali-kahnamoye/hermes-skills-autonomous-ai-agents) | 10 | 2.2 MB |
+| data-science | [hermes-skills-data-science](https://github.com/Ali-kahnamoye/hermes-skills-data-science) | 10 | 1.0 MB |
+| security | [hermes-skills-security](https://github.com/Ali-kahnamoye/hermes-skills-security) | 10 | 271 KB |
+| apple | [hermes-skills-apple](https://github.com/Ali-kahnamoye/hermes-skills-apple) | 4 | 12 KB |
+| media | [hermes-skills-media](https://github.com/Ali-kahnamoye/hermes-skills-media) | 3 | 43 KB |
+| devops | [hermes-skills-devops](https://github.com/Ali-kahnamoye/hermes-skills-devops) | 2 | 19 KB |
+| email | [hermes-skills-email](https://github.com/Ali-kahnamoye/hermes-skills-email) | 2 | 22 KB |
+| docx | [hermes-skills-docx](https://github.com/Ali-kahnamoye/hermes-skills-docx) | 1 | 1.1 MB |
+| finance | [hermes-skills-finance](https://github.com/Ali-kahnamoye/hermes-skills-finance) | 1 | 8 KB |
+| note-taking | [hermes-skills-note-taking](https://github.com/Ali-kahnamoye/hermes-skills-note-taking) | 1 | 3 KB |
+| social-media | [hermes-skills-social-media](https://github.com/Ali-kahnamoye/hermes-skills-social-media) | 1 | 16 KB |
+| web | [hermes-skills-web](https://github.com/Ali-kahnamoye/hermes-skills-web) | 1 | 23 KB |
+
+## Install
 
 ```bash
 # Linux / macOS / Git Bash
-./install.sh                    # همه
-./install.sh github caveman     # فقط این‌ها
+./install.sh                       # all 180 skills
+./install.sh github caveman        # a few, by name
 ```
 
-مقصد پیش‌فرض `~/AppData/Local/hermes/skills` (ویندوز) یا `~/.hermes/skills` است و با
-متغیر محیطی `HERMES_SKILLS` عوض می‌شود. نصب دستی هم ساده است: پوشهٔ مهارت را داخل
-`skills/` بگذارید — نام پوشه = نام مهارت و `SKILL.md` در ریشهٔ آن.
+```powershell
+# Windows / PowerShell
+pwsh -File ./install.ps1
+pwsh -File ./install.ps1 -Name github,caveman
+```
 
-## ساختار
+Skills are copied to the Hermes skills directory — `%LOCALAPPDATA%\hermes\skills` on Windows,
+`~/.hermes/skills` elsewhere. Set `HERMES_SKILLS` to point at a different directory. A folder name
+is the skill name and `SKILL.md` sits at its root, which is all Hermes needs to pick it up.
+
+## Layout
 
 ```
 skills/<category>/<skill-name>/
-├── SKILL.md        # تعریف مهارت: frontmatter (name/description/tags) + دستورالعمل
-├── references/     # مرجع‌های تفصیلی که SKILL.md به آن‌ها ارجاع می‌دهد
-├── scripts/        # اسکریپت‌های اجرایی مهارت
-├── templates/      # قالب‌های آماده
-└── assets/         # تصویر، فونت، دادهٔ نمونه
+├── SKILL.md        # frontmatter (name / description / tags) + the instructions
+├── references/     # long-form references the SKILL.md points to
+├── scripts/        # executables the skill runs
+├── templates/      # ready-made templates
+└── assets/         # images, fonts, sample data
 ```
 
-`index.json` فهرست ماشین‌خوان است: نام، توضیح کامل، دسته، مسیر، نسخه، نویسنده، تگ‌ها، تعداد
-فایل و حجم برای هر مهارت. `README.md` هم از همان داده ساخته می‌شود:
+`index.json` is the machine-readable index: name, description, category, path, version, author,
+licence, tags, file count and size for every skill. This README is generated from the same data:
 
 ```bash
-pwsh -File ./tools/sync.ps1      # کپی از پروفایل فعلی + بازسازی README و index.json
-./tools/sync.sh                 # همان کار در bash
+./tools/sync.sh        # re-copy the live profile's skills, rebuild README + index.json
+pwsh -File ./tools/sync.ps1
 ```
 
-## دسته‌ها
-
-| دسته | مهارت | حجم |
-|---|---:|---:|
-| [`creative`](skills/creative/) | 45 | 55.1 MB |
-| [`software-development`](skills/software-development/) | 35 | 7.6 MB |
-| [`productivity`](skills/productivity/) | 23 | 11.5 MB |
-| [`research`](skills/research/) | 19 | 3.6 MB |
-| [`mlops`](skills/mlops/) | 12 | 1.1 MB |
-| [`autonomous-ai-agents`](skills/autonomous-ai-agents/) | 10 | 2.2 MB |
-| [`data-science`](skills/data-science/) | 10 | 1.0 MB |
-| [`security`](skills/security/) | 10 | 271 KB |
-| [`apple`](skills/apple/) | 4 | 12 KB |
-| [`media`](skills/media/) | 3 | 43 KB |
-| [`devops`](skills/devops/) | 2 | 19 KB |
-| [`email`](skills/email/) | 2 | 22 KB |
-| [`finance`](skills/finance/) | 1 | 8 KB |
-| [`note-taking`](skills/note-taking/) | 1 | 3 KB |
-| [`social-media`](skills/social-media/) | 1 | 16 KB |
-| [`uncategorized`](skills/uncategorized/) | 1 | 1.1 MB |
-| [`web`](skills/web/) | 1 | 23 KB |
-
-## فهرست مهارت‌ها
+## All skills
 
 ### apple — 4 skills
 
@@ -170,6 +168,12 @@ _Creative content generation — ASCII art, hand-drawn style diagrams, and visua
 | [`docker-management`](skills/devops/docker-management/) | Manage Docker containers, images, volumes, and Compose. | 10 KB |
 | [`sdlc-review`](skills/devops/sdlc-review/) | Review Kanban handoffs and route verified outcomes. | 9 KB |
 
+### docx — 1 skill
+
+| Skill | What it covers | Size |
+|---|---|---:|
+| [`docx`](skills/docx/) | Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files) or Word templates (.dotx files). Triggers… | 1.1 MB |
+
 ### email — 2 skills
 
 _Skills for sending, receiving, searching, and managing email from the terminal._
@@ -179,7 +183,7 @@ _Skills for sending, receiving, searching, and managing email from the terminal.
 | [`email-inbox-triage`](skills/email/email-inbox-triage/) | Triage an inbox: prioritize threads, draft replies safely. | 5 KB |
 | [`himalaya`](skills/email/himalaya/) | Himalaya CLI: IMAP/SMTP email from terminal. | 17 KB |
 
-### finance — 1 skills
+### finance — 1 skill
 
 | Skill | What it covers | Size |
 |---|---|---:|
@@ -212,7 +216,7 @@ _Skills for working with media content — YouTube transcripts and summaries._
 | [`serving-llms-vllm`](skills/mlops/inference/serving-llms-vllm/) | vLLM: high-throughput LLM serving, OpenAI API, quantization. | 35 KB |
 | [`weights-and-biases`](skills/mlops/weights-and-biases/) | Track ML experiments with automatic logging, visualize training in real-time, optimize hyperparameters with sweeps, and manage model registry with… | 58 KB |
 
-### note-taking — 1 skills
+### note-taking — 1 skill
 
 _Note taking skills, to save information, assist with research, and collab on multi-session planning and information sharing._
 
@@ -291,7 +295,7 @@ _Skills for academic research, paper discovery, literature review, domain reconn
 | [`testing-api-security-with-owasp-top-10`](skills/security/owasp-api-security/) | Systematically assesses REST, GraphQL, and gRPC API endpoints against the OWASP | 36 KB |
 | [`testing-for-xss-vulnerabilities`](skills/security/xss-vulnerability-testing/) | Tests web applications for reflected, stored, and DOM-based Cross-Site | 33 KB |
 
-### social-media — 1 skills
+### social-media — 1 skill
 
 _Skills for interacting with social platforms and social-media workflows — posting, reading, monitoring, and account operations._
 
@@ -339,13 +343,7 @@ _Skills for interacting with social platforms and social-media workflows — pos
 | [`verification-before-completion`](skills/software-development/verification-before-completion/) | Use when about to claim work is done, fixed, or passing. | 3 KB |
 | [`writing-plans`](skills/software-development/writing-plans/) | Use when a spec exists and a multi-step plan is needed. | 10 KB |
 
-### uncategorized — 1 skills
-
-| Skill | What it covers | Size |
-|---|---|---:|
-| [`docx`](skills/docx/) | Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files) or Word templates (.dotx files). Triggers… | 1.1 MB |
-
-### web — 1 skills
+### web — 1 skill
 
 _Skills for reaching web content when direct access fails — blocked, paywalled, rate-limited, or bot-walled pages._
 
@@ -355,11 +353,12 @@ _Skills for reaching web content when direct access fails — blocked, paywalled
 
 ---
 
-## منابع و لایسنس
+## Licensing
 
-بخشی از مهارت‌ها نوشتهٔ همین پروفایل است و بخشی از پروژه‌های متن‌باز یا کاتالوگ مهارت‌های
-Hermes گرفته شده — Ruflo (ruvnet)، مجموعهٔ ECC، مهارت‌های Anthropic/Claude، و مهارت‌های جامعه.
-هر مهارت نویسنده و لایسنس خودش را در frontmatter همان `SKILL.md` نگه داشته؛ این مخزن فقط
-پشتیبان/توزیع است و لایسنس هیچ فایلی را تغییر نمی‌دهد. جزئیات در [`NOTICE.md`](NOTICE.md).
+Some of these skills are written for this profile, others come from open-source projects or the
+Hermes skills catalog (Ruflo by ruvnet, the ECC engineering set, Anthropic's document skills, and
+community skills). Every skill keeps its own `author`, `license` and `source` fields in its
+`SKILL.md` frontmatter; this repository only packages them and does not relicense anything.
+Details: [`NOTICE.md`](NOTICE.md).
 
-_آخرین همگام‌سازی: 2026-12-13_
+_Last synced: 2026-12-13_

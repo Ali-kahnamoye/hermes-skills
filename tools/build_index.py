@@ -1,7 +1,12 @@
 #!/usr/bin/env python3
-"""Build README.md + index.json for the hermes-skills archive repo.
+"""Generate README.md + index.json for the hermes-skills archive and its per-category repos.
 
-Usage: python3 tools/build_index.py <repo-root>
+The script auto-detects what it is looking at:
+
+* more than one category under ./skills  -> archive README (all skills + category repositories table)
+* exactly one category                   -> category repo README (that category only)
+
+Usage: python3 tools/build_index.py [repo-root]
 """
 import datetime
 import json
@@ -10,7 +15,9 @@ import re
 import sys
 from collections import defaultdict, OrderedDict
 
-ROOT = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(__file__), ".."))
+OWNER = "Ali-kahnamoye"
+ARCHIVE_REPO = "hermes-skills"
+ROOT = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 SKILLS = os.path.join(ROOT, "skills")
 
 
@@ -20,6 +27,10 @@ def human(n):
     if n >= 1024:
         return f"{n / 1024:.0f} KB"
     return f"{n} B"
+
+
+def nskills(n):
+    return f"{n} skill" if n == 1 else f"{n} skills"
 
 
 def parse_frontmatter(text):
@@ -58,7 +69,6 @@ def parse_frontmatter(text):
 
 
 def category_blurb(cat_dir):
-    """One-line description from the category's DESCRIPTION.md, if any."""
     for fname in ("DESCRIPTION.md", "README.md"):
         path = os.path.join(cat_dir, fname)
         if not os.path.isfile(path):
@@ -78,6 +88,7 @@ def category_blurb(cat_dir):
     return ""
 
 
+# ---------------------------------------------------------------- collect skills
 skills = []
 for dirpath, dirnames, filenames in os.walk(SKILLS):
     dirnames[:] = [d for d in dirnames if d not in (".git", "__pycache__")]
@@ -91,8 +102,9 @@ for dirpath, dirnames, filenames in os.walk(SKILLS):
         head = ""
     meta, tags = parse_frontmatter(head)
     parts = rel.split("/")
-    category = parts[0] if len(parts) > 1 else "uncategorized"
-    name = meta.get("name") or parts[-1]
+    # A SKILL.md at skills/<x>/SKILL.md is a standalone skill whose folder *is* its category.
+    category = parts[0]
+    name = meta.get("name") or parts[-1] or parts[0]
     nfiles = nbytes = 0
     subdirs = set()
     for dp, dn, fn in os.walk(dirpath):
@@ -129,7 +141,11 @@ for s in skills:
 total_files = sum(s["files"] for s in skills)
 total_bytes = sum(s["bytes"] for s in skills)
 today = datetime.date.today().isoformat()
-blurbs = {c: category_blurb(os.path.join(SKILLS, c)) for c in by_cat}
+only_category = list(by_cat)[0] if len(by_cat) == 1 else None
+
+
+def repo_slug(cat):
+    return f"{ARCHIVE_REPO}-{re.sub(r'[^a-z0-9]+', '-', cat.lower()).strip('-')}"
 
 
 def short(desc, limit=150):
@@ -141,89 +157,168 @@ def short(desc, limit=150):
     return desc[:limit].rsplit(" ", 1)[0] + "…"
 
 
+def skill_table(cat):
+    out = ["| Skill | What it covers | Size |", "|---|---|---:|"]
+    for s in by_cat[cat]:
+        out.append(f"| [`{s['name']}`]({s['path']}/) | {short(s['description'])} | {human(s['bytes'])} |")
+    return out
+
+
 L = []
 A = L.append
-A("# Hermes Skills — آرشیو مهارت‌های Hermes")
-A("")
-A(
-    f"**{len(skills)} مهارت · {len(by_cat)} دسته · {total_files:,} فایل · {human(total_bytes)}** "
-    "— اسنپ‌شات کاملِ پوشهٔ `skills/` یک پروفایل Hermes Agent: متن هر مهارت به‌صورت Markdown "
-    "به‌همراه رفرنس‌ها، اسکریپت‌ها، قالب‌ها و دارایی‌های همان مهارت — همان چیزی که Hermes برای اجرای "
-    "مهارت می‌خواند، نه فقط یک خلاصه."
-)
-A("")
-A("> Hermes Agent ([مستندات](https://hermes-agent.nousresearch.com/docs)) مهارت‌ها را از پوشهٔ")
-A("> `~/AppData/Local/hermes/skills/` می‌خواند؛ هر مهارت یک پوشه با `SKILL.md` است.")
-A("> این مخزن نسخهٔ پشتیبان و قابل‌مرورِ همان پوشه است و می‌شود دوباره نصبش کرد.")
-A("")
-A("## نصب دوباره")
-A("")
-A("```powershell")
-A("# Windows / PowerShell — همه")
-A("pwsh -File ./install.ps1")
-A("# فقط چند مهارت")
-A("pwsh -File ./install.ps1 -Name github,ecc-engineering,persian-seminar-deck")
-A("```")
-A("")
-A("```bash")
-A("# Linux / macOS / Git Bash")
-A("./install.sh                    # همه")
-A("./install.sh github caveman     # فقط این‌ها")
-A("```")
-A("")
-A("مقصد پیش‌فرض `~/AppData/Local/hermes/skills` (ویندوز) یا `~/.hermes/skills` است و با")
-A("متغیر محیطی `HERMES_SKILLS` عوض می‌شود. نصب دستی هم ساده است: پوشهٔ مهارت را داخل")
-A("`skills/` بگذارید — نام پوشه = نام مهارت و `SKILL.md` در ریشهٔ آن.")
-A("")
-A("## ساختار")
-A("")
-A("```")
-A("skills/<category>/<skill-name>/")
-A("├── SKILL.md        # تعریف مهارت: frontmatter (name/description/tags) + دستورالعمل")
-A("├── references/     # مرجع‌های تفصیلی که SKILL.md به آن‌ها ارجاع می‌دهد")
-A("├── scripts/        # اسکریپت‌های اجرایی مهارت")
-A("├── templates/      # قالب‌های آماده")
-A("└── assets/         # تصویر، فونت، دادهٔ نمونه")
-A("```")
-A("")
-A("`index.json` فهرست ماشین‌خوان است: نام، توضیح کامل، دسته، مسیر، نسخه، نویسنده، تگ‌ها، تعداد")
-A("فایل و حجم برای هر مهارت. `README.md` هم از همان داده ساخته می‌شود:")
-A("")
-A("```bash")
-A("pwsh -File ./tools/sync.ps1      # کپی از پروفایل فعلی + بازسازی README و index.json")
-A("./tools/sync.sh                 # همان کار در bash")
-A("```")
-A("")
-A("## دسته‌ها")
-A("")
-A("| دسته | مهارت | حجم |")
-A("|---|---:|---:|")
-for cat in sorted(by_cat, key=lambda c: (-len(by_cat[c]), c)):
-    A(f"| [`{cat}`](skills/{cat}/) | {len(by_cat[cat])} | {human(sum(i['bytes'] for i in by_cat[cat]))} |")
-A("")
-A("## فهرست مهارت‌ها")
-A("")
-for cat in sorted(by_cat):
-    A(f"### {cat} — {len(by_cat[cat])} skills")
-    if blurbs.get(cat):
+
+if only_category:
+    cat = only_category
+    blurb = category_blurb(os.path.join(SKILLS, cat))
+    A(f"# Hermes Skills — {cat}")
+    A("")
+    A(
+        f"**{nskills(len(by_cat[cat]))} · {human(sum(s['bytes'] for s in by_cat[cat]))}** — every skill from the "
+        f"`{cat}` category of a Hermes Agent profile's skills directory, published as a standalone "
+        "repository."
+    )
+    A("")
+    A(
+        f"Part of the [**{ARCHIVE_REPO}**](https://github.com/{OWNER}/{ARCHIVE_REPO}) archive, which holds "
+        "all categories in one place."
+    )
+    if blurb:
         A("")
-        A(f"_{blurbs[cat]}_")
+        A(f"> {blurb}")
     A("")
-    A("| Skill | What it covers | Size |")
-    A("|---|---|---:|")
-    for s in by_cat[cat]:
-        A(f"| [`{s['name']}`]({s['path']}/) | {short(s['description'])} | {human(s['bytes'])} |")
+    A("Each folder is a complete skill: the `SKILL.md` the agent reads, plus whatever that skill needs at")
+    A("runtime — reference files, scripts, templates and assets. Nothing is summarised or trimmed.")
     A("")
-A("---")
-A("")
-A("## منابع و لایسنس")
-A("")
-A("بخشی از مهارت‌ها نوشتهٔ همین پروفایل است و بخشی از پروژه‌های متن‌باز یا کاتالوگ مهارت‌های")
-A("Hermes گرفته شده — Ruflo (ruvnet)، مجموعهٔ ECC، مهارت‌های Anthropic/Claude، و مهارت‌های جامعه.")
-A("هر مهارت نویسنده و لایسنس خودش را در frontmatter همان `SKILL.md` نگه داشته؛ این مخزن فقط")
-A("پشتیبان/توزیع است و لایسنس هیچ فایلی را تغییر نمی‌دهد. جزئیات در [`NOTICE.md`](NOTICE.md).")
-A("")
-A(f"_آخرین همگام‌سازی: {today}_")
+    A("## Install")
+    A("")
+    A("```bash")
+    A("# Linux / macOS / Git Bash")
+    A("./install.sh                 # every skill in this repository")
+    A("./install.sh archify         # just one")
+    A("```")
+    A("")
+    A("```powershell")
+    A("# Windows / PowerShell")
+    A("pwsh -File ./install.ps1")
+    A("pwsh -File ./install.ps1 -Name archify,remotion")
+    A("```")
+    A("")
+    A(f"Skills are copied to `<skills-dir>/{cat}/<skill>/` under the Hermes skills directory —")
+    A("`%LOCALAPPDATA%\\hermes\\skills` on Windows, `~/.hermes/skills` elsewhere. Set `HERMES_SKILLS` to")
+    A("point at a different directory. Restart Hermes (or start a new session) to pick them up.")
+    A("")
+    A("## Layout")
+    A("")
+    A("```")
+    A(f"skills/{cat}/<skill-name>/")
+    A("├── SKILL.md        # frontmatter (name / description / tags) + the instructions")
+    A("├── references/     # long-form references the SKILL.md points to")
+    A("├── scripts/        # executables the skill runs")
+    A("├── templates/      # ready-made templates")
+    A("└── assets/         # images, fonts, sample data")
+    A("```")
+    A("")
+    A("## Skills")
+    A("")
+    L.extend(skill_table(cat))
+    A("")
+    A("## Updating this repository")
+    A("")
+    A("```bash")
+    A("./tools/sync.sh        # re-copy this category from the live profile, rebuild README + index.json")
+    A("```")
+    A("")
+    A("```powershell")
+    A("pwsh -File ./tools/sync.ps1")
+    A("```")
+    A("")
+    A("## Licensing")
+    A("")
+    A("Every skill keeps its own `author`, `license` and `source` fields in its `SKILL.md` frontmatter.")
+    A("This repository only packages them; it does not relicense anything. See [`NOTICE.md`](NOTICE.md).")
+    A("")
+    A(f"_Last synced: {today}_")
+else:
+    A("# Hermes Skills")
+    A("")
+    A(
+        f"**{len(skills)} skills · {len(by_cat)} categories · {total_files:,} files · {human(total_bytes)}** — "
+        "a complete snapshot of a Hermes Agent profile's `skills/` directory, published as Markdown with "
+        "every skill's references, scripts, templates and assets. This is what the agent loads at runtime, "
+        "not a summary of it."
+    )
+    A("")
+    A("## Categories")
+    A("")
+    A("Each category is also published as its own repository, so you can clone or install just the slice")
+    A("you need:")
+    A("")
+    A("| Category | Repository | Skills | Size |")
+    A("|---|---|---:|---:|")
+    for cat in sorted(by_cat, key=lambda c: (-len(by_cat[c]), c)):
+        url = f"https://github.com/{OWNER}/{repo_slug(cat)}"
+        A(f"| {cat} | [{repo_slug(cat)}]({url}) | {len(by_cat[cat])} | {human(sum(i['bytes'] for i in by_cat[cat]))} |")
+    A("")
+    A("## Install")
+    A("")
+    A("```bash")
+    A("# Linux / macOS / Git Bash")
+    A("./install.sh                       # all 180 skills")
+    A("./install.sh github caveman        # a few, by name")
+    A("```")
+    A("")
+    A("```powershell")
+    A("# Windows / PowerShell")
+    A("pwsh -File ./install.ps1")
+    A("pwsh -File ./install.ps1 -Name github,caveman")
+    A("```")
+    A("")
+    A("Skills are copied to the Hermes skills directory — `%LOCALAPPDATA%\\hermes\\skills` on Windows,")
+    A("`~/.hermes/skills` elsewhere. Set `HERMES_SKILLS` to point at a different directory. A folder name")
+    A("is the skill name and `SKILL.md` sits at its root, which is all Hermes needs to pick it up.")
+    A("")
+    A("## Layout")
+    A("")
+    A("```")
+    A("skills/<category>/<skill-name>/")
+    A("├── SKILL.md        # frontmatter (name / description / tags) + the instructions")
+    A("├── references/     # long-form references the SKILL.md points to")
+    A("├── scripts/        # executables the skill runs")
+    A("├── templates/      # ready-made templates")
+    A("└── assets/         # images, fonts, sample data")
+    A("```")
+    A("")
+    A("`index.json` is the machine-readable index: name, description, category, path, version, author,")
+    A("licence, tags, file count and size for every skill. This README is generated from the same data:")
+    A("")
+    A("```bash")
+    A("./tools/sync.sh        # re-copy the live profile's skills, rebuild README + index.json")
+    A("pwsh -File ./tools/sync.ps1")
+    A("```")
+    A("")
+    A("## All skills")
+    A("")
+    for cat in sorted(by_cat):
+        A(f"### {cat} — {nskills(len(by_cat[cat]))}")
+        blurb = category_blurb(os.path.join(SKILLS, cat))
+        if blurb:
+            A("")
+            A(f"_{blurb}_")
+        A("")
+        L.extend(skill_table(cat))
+        A("")
+    A("---")
+    A("")
+    A("## Licensing")
+    A("")
+    A("Some of these skills are written for this profile, others come from open-source projects or the")
+    A("Hermes skills catalog (Ruflo by ruvnet, the ECC engineering set, Anthropic's document skills, and")
+    A("community skills). Every skill keeps its own `author`, `license` and `source` fields in its")
+    A("`SKILL.md` frontmatter; this repository only packages them and does not relicense anything.")
+    A("Details: [`NOTICE.md`](NOTICE.md).")
+    A("")
+    A(f"_Last synced: {today}_")
+
 A("")
 
 with open(os.path.join(ROOT, "README.md"), "w", encoding="utf-8", newline="\n") as f:
@@ -233,6 +328,7 @@ with open(os.path.join(ROOT, "index.json"), "w", encoding="utf-8", newline="\n")
     json.dump(
         {
             "generated": today,
+            "repo": f"{OWNER}/{repo_slug(only_category)}" if only_category else f"{OWNER}/{ARCHIVE_REPO}",
             "skill_count": len(skills),
             "total_files": total_files,
             "total_bytes": total_bytes,
@@ -244,6 +340,7 @@ with open(os.path.join(ROOT, "index.json"), "w", encoding="utf-8", newline="\n")
         indent=2,
     )
 
-print(f"skills={len(skills)} categories={len(by_cat)} files={total_files} bytes={total_bytes}")
-missing = [s["name"] for s in skills if not s["description"]]
-print("missing description:", missing)
+print(
+    f"mode={'category:' + only_category if only_category else 'archive'} "
+    f"skills={len(skills)} categories={len(by_cat)} files={total_files} bytes={total_bytes}"
+)

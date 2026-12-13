@@ -1,6 +1,10 @@
 <#
 .SYNOPSIS
-    Refresh this archive from the live Hermes skills directory and rebuild the docs.
+    Refresh this repository from the live Hermes skills directory and rebuild the docs.
+
+.DESCRIPTION
+    Only the categories already present in this repo are copied: the archive repo has all of them,
+    a per-category repo has just its own.
 
 .EXAMPLE
     pwsh -File .\tools\sync.ps1
@@ -22,11 +26,26 @@ $dest = Join-Path $here 'skills'
 Write-Host "source: $src"
 Write-Host "target: $dest"
 
-Get-ChildItem -Force $dest -ErrorAction SilentlyContinue | Remove-Item -Recurse -Force
+$cats = @()
+if (Test-Path $dest) {
+    $cats = Get-ChildItem -Directory $dest | Select-Object -ExpandProperty Name
+}
 
-foreach ($item in Get-ChildItem -Force $src) {
-    if ($item.Name -eq '.hub') { continue }
-    Copy-Item -Recurse -Force $item.FullName (Join-Path $dest $item.Name)
+New-Item -ItemType Directory -Force -Path $dest | Out-Null
+if ($cats.Count -eq 0) {
+    foreach ($item in Get-ChildItem -Force $src) {
+        if ($item.Name -eq '.hub') { continue }
+        Copy-Item -Recurse -Force $item.FullName (Join-Path $dest $item.Name)
+    }
+} else {
+    foreach ($c in $cats) {
+        $from = Join-Path $src $c
+        if (-not (Test-Path $from)) { Write-Warning "category '$c' not found in $src"; continue }
+        $to = Join-Path $dest $c
+        if (Test-Path $to) { Remove-Item -Recurse -Force $to }
+        Copy-Item -Recurse -Force $from $to
+        Write-Host "  synced $c"
+    }
 }
 
 Get-ChildItem -Path $dest -Recurse -Directory -Filter '__pycache__' -ErrorAction SilentlyContinue |

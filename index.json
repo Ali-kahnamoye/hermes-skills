@@ -1,5 +1,6 @@
 {
   "generated": "2026-12-13",
+  "repo": "Ali-kahnamoye/hermes-skills",
   "skill_count": 180,
   "total_files": 5129,
   "total_bytes": 87659544,
@@ -9,6 +10,7 @@
     "creative": 45,
     "data-science": 10,
     "devops": 2,
+    "docx": 1,
     "email": 2,
     "finance": 1,
     "media": 3,
@@ -19,7 +21,6 @@
     "security": 10,
     "social-media": 1,
     "software-development": 35,
-    "uncategorized": 1,
     "web": 1
   },
   "skills": [
@@ -1832,6 +1833,32 @@
       "files": 1,
       "bytes": 9073,
       "dirs": []
+    },
+    {
+      "name": "docx",
+      "description": "Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files) or Word templates (.dotx files). Triggers include: any mention of 'Word doc', 'word document', '.docx', '.dotx', or requests to produce professional documents with formatting like tables of contents, headings, page numbers, or letterheads. Also use when extracting or reorganizing content from .docx or .dotx files, inserting or replacing images in documents, performing find-and-replace in Word files, working with tracked changes or comments, or converting content into a polished Word document. If the user asks for a 'report', 'memo', 'letter', 'template', or similar deliverable as a Word or .docx file, use this skill. Do NOT use for PDFs, spreadsheets, Google Docs, or general coding tasks unrelated to document generation.",
+      "category": "docx",
+      "path": "skills/docx",
+      "skill_md": "skills/docx/SKILL.md",
+      "version": "",
+      "author": "",
+      "license": "Complete terms in LICENSE.txt",
+      "tags": [],
+      "files": 61,
+      "bytes": 1166158,
+      "dirs": [
+        "ISO-IEC29500-4_2016",
+        "ecma",
+        "fouth-edition",
+        "helpers",
+        "mce",
+        "microsoft",
+        "office",
+        "schemas",
+        "scripts",
+        "templates",
+        "validators"
+      ]
     },
     {
       "name": "email-inbox-triage",
@@ -4058,32 +4085,6 @@
       "files": 1,
       "bytes": 10363,
       "dirs": []
-    },
-    {
-      "name": "docx",
-      "description": "Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files) or Word templates (.dotx files). Triggers include: any mention of 'Word doc', 'word document', '.docx', '.dotx', or requests to produce professional documents with formatting like tables of contents, headings, page numbers, or letterheads. Also use when extracting or reorganizing content from .docx or .dotx files, inserting or replacing images in documents, performing find-and-replace in Word files, working with tracked changes or comments, or converting content into a polished Word document. If the user asks for a 'report', 'memo', 'letter', 'template', or similar deliverable as a Word or .docx file, use this skill. Do NOT use for PDFs, spreadsheets, Google Docs, or general coding tasks unrelated to document generation.",
-      "category": "uncategorized",
-      "path": "skills/docx",
-      "skill_md": "skills/docx/SKILL.md",
-      "version": "",
-      "author": "",
-      "license": "Complete terms in LICENSE.txt",
-      "tags": [],
-      "files": 61,
-      "bytes": 1166158,
-      "dirs": [
-        "ISO-IEC29500-4_2016",
-        "ecma",
-        "fouth-edition",
-        "helpers",
-        "mce",
-        "microsoft",
-        "office",
-        "schemas",
-        "scripts",
-        "templates",
-        "validators"
-      ]
     },
     {
       "name": "blocked-page-recovery",
