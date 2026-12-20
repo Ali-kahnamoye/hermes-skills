@@ -1,0 +1,1039 @@
+name	default	readonly	description	type	script	since	notes
+3DCONVERSIONMODE	1						
+3DDWFPREC	2						
+3DOSMODE	139						
+3DSELECTIONMODE	1						
+ACADLSPASDOC	0		Controls whether acad.lsp loads into every drawing (1) or only the first drawing opened (0)	Integer (0-1)	SET	Present since 2000	0=first drawing only; 1=every drawing. Set to 0 in large batch runs to skip per-drawing LISP loading overhead.
+ACADPREFIX	"C:\Users\<user>\AppData\Roaming\Autodesk\AutoCAD 2026\R2..."	RO	Stores the directory path specified by the ACAD environment variable	String	READ	Present since 2000	Read-only informational path variable.
+ACADVER	"25.1"	RO	Stores the AutoCAD version number string (e.g. 24.0 for AutoCAD 2024)	String	READ	Present since 2000	Use (getvar "ACADVER") in LISP to detect version and branch accordingly. Read-only.
+ACTIVITYINSIGHTSPATH	"C:\Users\<user>\AppData\Local\Autodesk\ActivityInsights\..."						
+ACTIVITYINSIGHTSSUPPORT	3						
+ACTIVITYINSIGHTSVIEWEDLOGGING	1						
+ACTPATH	""						
+ACTRECORDERSTATE	0	RO					
+ACTRECPATH	"C:\Users\<user>\AppData\Roaming\Autodesk\AutoCAD 2026\R2..."						
+ACTUI	6						
+AEC3DDWFEDGE	OFF	RO					
+AECCBPASTEAVAILABILITY	0						
+AECCLASSIFICATIONMERGEBEHAVIOR	0						
+AECEIPINPROGRESS	OFF	RO					
+AECENABLEASSOCANCHOR	ON						
+AECENABLESECTIONCLEANUP	OFF						
+AECFORCEDEFAULTMODELVIEW	OFF						
+AECFORCEDISPLAYBYSIZEDISABLED	OFF						
+AECFORCEEXPLODETOSOLID	OFF						
+AECOBJECTISOLATEMODE	OFF	RO					
+AECPSDAUTOATTACH	OFF						
+AECPSDVISIBILITY	0						
+AECUSENEWTOTALCALC	0						
+AECXREFPSDAUTOATTACH	ON						
+AFLAGS	16		Sets attribute flags for ATTDEF (bit-code: 1=invisible 2=constant 4=verify 8=preset)	Integer	SET	Present since 2000	
+ANGBASE	0		Sets the base angle 0 with respect to the current UCS (in radians)	Real	SET	Present since 2000	
+ANGDIR	0		Sets positive angle direction: 0=counter-clockwise 1=clockwise	Integer (0-1)	SET	Present since 2000	
+ANNOALLVISIBLE	1						
+ANNOAUTOSCALE	-4		Controls automatic addition of scales to annotative objects when CANNOSCALE changes	Integer	SET	Added 2008	Set to -4 to prevent automatic scale additions during batch runs.
+ANNOMONITOR	-2						
+ANNOSCALEZOOM	OFF						
+ANNOTATIVEDWG	0		Specifies whether the drawing behaves as an annotative block	Integer (0-1)	SET	Added 2008	
+APBOX	0		Turns the AutoSnap aperture box on (1) or off (0)	Integer (0-1)	SET	Present since 2000	
+APERTURE	10		Sets the object snap target height in pixels (1-50)	Integer	SET	Present since 2000	
+APPAUTOLOAD	14						
+APPFRAMERESOURCES	"pack://application:,,,/AcWindows;component/AppFrame/AcAppFra..."	RO					
+APPLYGLOBALOPACITIES	0						
+AREA	0.0000	RO	Stores the last area computed by AREA, LIST, or DBLIST	Real	READ	Present since 2000	Read-only result of the last AREA command.
+ARRAYASSOCIATIVITY	1						
+ARRAYCREATION	0	RO					
+ARRAYEDITSTATE	OFF	RO	Indicates whether an array object is currently being edited	Integer	READ	Added 2012	Read-only status flag.
+ARRAYTYPE	0						
+ASMOUTVER	70						
+ATTDIA	1		Controls whether INSERT uses a dialog for attribute entry: 0=command line 1=dialog	Integer (0-1)	KEY	Present since 2000	CRITICAL: Set to 0 at the start of any script that inserts attributed blocks. Without this, the attribute dialog pauses the script waiting for user input.
+ATTIPE	OFF						
+ATTMODE	1		Controls display of attributes: 0=off 1=normal 2=all visible	Integer (0-2)	SET	Present since 2000	
+ATTMULTI	ON						
+ATTREQ	1		Controls whether INSERT prompts for attribute values: 0=use defaults (no prompt) 1=prompt	Integer (0-1)	SET	Present since 2000	Set to 0 to skip all attribute prompts during batch insertion. More aggressive than ATTDIA alone.
+AUDITCTL	0		Controls whether AUDIT creates an audit report (.ADT) file: 0=no 1=yes	Integer (0-1)	SET	Present since 2000	
+AUNITS	0		Sets units for angles: 0=decimal degrees 1=deg/min/sec 2=grads 3=radians 4=surveyor	Integer (0-4)	SET	Present since 2000	
+AUPREC	0		Sets number of decimal places for angular units display (0-8)	Integer	SET	Present since 2000	
+AUTODWFPUBLISH	0						
+AUTOMATICPUB	0						
+AUTOPLACEMENT	1						
+AUTOSNAP	63		Controls AutoSnap marker, tooltip, and magnet behavior (bit-code sum)	Integer	SET	Present since 2000	1=marker 2=tooltip 4=magnet 8=polar 16=tracking 32=tooltips
+BACKGROUNDPLOT	2		Controls background plotting: 0=disabled 1=plot only 2=publish only 3=both	Integer (0-3)	SET	Added 2010	Allows the AutoCAD session to stay responsive while plotting in the background.
+BACKZ	0.0000	RO	Stores the back clipping plane offset from the target plane for the current viewport	Real	READ	Present since 2000	Read-only viewport property.
+BACTIONBARMODE	1						
+BACTIONCOLOR	"7"						
+BCONSTATUSMODE	0						
+BDEPENDENCYHIGHLIGHT	1						
+BGCOREPUBLISH	ON						
+BGRIPOBJCOLOR	"141"						
+BGRIPOBJSIZE	8						
+BINDTYPE	0		Controls how xref names are handled when binding: 0=bind style (Xref|Block) 1=insert style	Integer (0-1)	SET	Present since 2000	Important when batch-binding xrefs. Determines whether the separator is a pipe | or underscore _.
+BLOCKCREATEMODE	0						
+BLOCKEDITLOCK	0						
+BLOCKEDITOR	0	RO					
+BLOCKEXCLUDECOLOR	7						
+BLOCKINCLUDECOLOR	3						
+BLOCKMRULIST	50						
+BLOCKNAVIGATE	"."						
+BLOCKREDEFINEMODE	1						
+BLOCKSDATACOLLECTION	ON						
+BLOCKSYNCFOLDER	""						
+BLOCKTARGETCOLOR	3						
+BLOCKTESTWINDOW	0	RO					
+BPARAMETERCOLOR	"170"						
+BPARAMETERFONT	"Simplex.shx"						
+BPARAMETERSIZE	12						
+BPTEXTHORIZONTAL	1						
+BSEARCHINCLUDEEXISTINGBLOCKS	3						
+BTMARKDISPLAY	1						
+BVMODE	0						
+CACHEMAXFILES	256						
+CACHEMAXTOTALSIZE	1024						
+CALCINPUT	1						
+CAMERADISPLAY	0		Controls whether camera objects are displayed: 0=hidden 1=shown	Integer (0-1)	SET	Added 2007	
+CAMERAHEIGHT	0.0000		Specifies the default height for new camera objects	Real	SET	Added 2007	
+CANNOSCALE	"1:1"		Sets the current annotation scale name for model space or paper space	String	SET	Added 2008	Setting this in a script changes the active annotation scale. Example value: "1:100".
+CANNOSCALEVALUE	1.000000000	RO	Returns the current annotation scale as a numeric ratio	Real	READ	Added 2008	Read-only computed value of CANNOSCALE.
+CAPTURETHUMBNAILS	1						
+CBARTRANSPARENCY	50						
+CCONSTRAINTFORM	0						
+CDATE	20261218.06021500	RO	Stores the calendar date and time as a real number in YYYYMMDD.HHMMSSnn format	Real	READ	Present since 2000	Use (getvar "CDATE") in LISP for date-stamping. More readable than DATE (which is Julian).
+CDYNDISPLAYMODE	0						
+CECOLOR	"BYLAYER"		Sets the color of new objects	String	SET	Present since 2000	Accepts color numbers (1-255) or BYLAYER / BYBLOCK.
+CELTSCALE	1.0000		Sets the current object linetype scale factor (multiplied by the global LTSCALE)	Real	SET	Present since 2000	
+CELTYPE	"BYLAYER"		Sets the linetype of new objects	String	SET	Present since 2000	
+CELWEIGHT	-1		Sets the lineweight of new objects (-1=BYLAYER -2=BYBLOCK or a specific value in hundredths of mm)	Integer	SET	Present since 2000	
+CENTERCROSSGAP	"0.05x"						
+CENTERCROSSSIZE	"0.1x"						
+CENTEREXE	0.1200						
+CENTERLAYER	"use current"						
+CENTERLTSCALE	1.0000						
+CENTERLTYPE	""						
+CENTERLTYPEFILE	"acad.lin"						
+CENTERMARKEXE	ON						
+CENTERMT	0						
+CETRANSPARENCY	ByLayer						
+CGEOCS	""	RO					
+CHAMFERA	0.0000		Sets the first chamfer distance	Real	SET	Present since 2000	
+CHAMFERB	0.0000		Sets the second chamfer distance	Real	SET	Present since 2000	
+CHAMFERC	0.0000		Sets the chamfer length (when CHAMMODE=1)	Real	SET	Present since 2000	
+CHAMFERD	0		Sets the chamfer angle (when CHAMMODE=1)	Real	SET	Present since 2000	
+CHAMMODE	0		Sets the chamfer input method: 0=two distances 1=length and angle	Integer (0-1)	SET	Present since 2000	
+CIRCLERAD	0.0000		Sets the default circle radius (0=no default)	Real	SET	Present since 2000	
+CLASSICKEYS	0						
+CLAYER	"0"		Sets the current layer	String	KEY	Present since 2000	One of the most commonly set variables in scripts. Equivalent to -LAYER S layername.
+CLAYOUT	"Model*22"						
+CLEANSCREENSTATE	0	RO					
+CLIPROMPTLINES	3						
+CLIPROMPTUPDATE	1						
+CLOUDCOLLABMODIFIEDOPTION	0						
+CLOUDCOLLABSYNCLOCKOPTION	0						
+CMATERIAL	"ByLayer"						
+CMDACTIVE	5	RO	Stores a bit-code indicating whether a command, script, or dialog is currently active	Integer	READ	Present since 2000	Useful in LISP to detect script state. Read-only.
+CMDDIA	1		Controls PLOT and HATCH dialog display: 0=suppress dialog 1=show dialog	Integer (0-1)	KEY	Present (limited effect in modern versions)	In modern AutoCAD use -PLOT and -HATCH instead. CMDDIA has inconsistent behavior in AutoCAD 2000+.
+CMDECHO	1		Controls whether AutoCAD echoes prompts during AutoLISP (command) calls: 0=suppress 1=echo	Integer (0-1)	KEY	Present since 2000	CRITICAL: Set to 0 at the start of LISP routines to prevent command-line clutter during unattended runs. Also provides a significant speed improvement in batch processing.
+CMDINPUTHISTORYMAX	20						
+CMDNAMES	"SETVAR"	RO	Displays the names of the currently active and transparent commands	String	READ	Present since 2000	Read-only.
+CMFADECOLOR	60						
+CMFADEOPACITY	40						
+CMLEADERSTYLE	"Standard"						
+CMLJUST	0		Specifies multiline justification: 0=top 1=middle 2=bottom	Integer (0-2)	SET	Present since 2000	
+CMLSCALE	1.0000		Controls the overall width of a multiline object	Real	SET	Present since 2000	
+CMLSTYLE	"STANDARD"		Sets the current multiline style name	String	SET	Present since 2000	
+CMOSNAP	1						
+COLORTHEME	0						
+COMMANDPREVIEW	1						
+COMMENTHIGHLIGHT	1						
+COMPARECOLOR1	"82"						
+COMPARECOLOR2	"1"						
+COMPARECOLORCOMMON	"253"						
+COMPAREFRONT	1						
+COMPAREHATCH	OFF						
+COMPAREPROPS	0						
+COMPARERCMARGIN	5						
+COMPARERCSHAPE	0						
+COMPARESHOW1	ON						
+COMPARESHOW2	ON						
+COMPARESHOWCOMMON	ON						
+COMPARESHOWCONTEXT	ON						
+COMPARESHOWRC	ON						
+COMPARETEXT	ON						
+COMPARETOLERANCE	6						
+COMPASS	0						
+COMPLEXLTPREVIEW	1						
+CONSOLIDATIONMODE	3						
+CONSTRAINTBARDISPLAY	3						
+CONSTRAINTBARMODE	4095						
+CONSTRAINTCURSORDISPLAY	1						
+CONSTRAINTINFER	0						
+CONSTRAINTNAMEFORMAT	2						
+CONSTRAINTRELAX	0	RO					
+CONSTRAINTSOLVEMODE	1						
+COORDS	1		Controls when coordinates update on the status line: 0=static 1=continuous 2=polar	Integer (0-2)	SET	Present since 2000	
+COPYMODE	0		Controls whether COPY repeats automatically: 0=repeat until Esc 1=single copy only	Integer (0-1)	SET	Added 2011	
+COUNTCHECK	2						
+COUNTCOLOR	3						
+COUNTERRORCOLOR	1						
+COUNTERRORNUM	0	RO					
+COUNTMODE	0	RO					
+COUNTNUMBER	0	RO					
+COUNTPALETTESTATE	0	RO					
+COUNTSERVICE	1						
+CPLOTSTYLE	"ByColor"	RO	Controls the current plot style for new objects	String	SET	Present since 2000	
+CPROFILE	"<<Unnamed Profile>>"	RO	Stores the name of the current user profile	String	READ	Present since 2000	Read-only.
+CROSSINGAREACOLOR	100						
+CTAB	"Model"		Returns the name of the current Model or Layout tab	String	READ	Present since 2000	Use (getvar "CTAB") in LISP to determine if the script is in model space or a named layout.
+CTABLESTYLE	"Standard"						
+CULLINGOBJ	1						
+CULLINGOBJSELECTION	0						
+CURSORBADGE	2						
+CURSORSIZE	5		Determines crosshair size as a percentage of the screen (1-100)	Integer	SET	Present since 2000	
+CURSORTYPE	0						
+CVIEWDETAILSTYLE	"Imperial24"						
+CVIEWSECTIONSTYLE	"Imperial24"						
+CVPORT	2		Sets the identification number of the current viewport	Integer	SET	Present since 2000	
+DATALINKNOTIFY	2						
+DATE	2461393.25156250	RO	Stores the current date and time as a Julian real number	Real	READ	Present since 2000	Use CDATE for a more human-readable format. Read-only.
+DBLCLKEDIT	ON						
+DBMOD	4	RO	Indicates drawing modification status (bit-code; 1=entity database modified)	Integer	READ	Present since 2000	Use (getvar "DBMOD") in LISP to check whether the drawing has unsaved changes.
+DCTCUST	"C:\Users\<user>\AppData\Roaming\Autodesk\AutoCAD 2026\R2..."						
+DCTMAIN	"enu"		Displays the file name of the current main spelling dictionary	String	SET	Present since 2000	
+DEFAULTGIZMO	0						
+DEFAULTINDEX	0						
+DEFAULTLIGHTING	1						
+DEFAULTLIGHTINGTYPE	1						
+DEFLPLSTYLE	"ByColor"	RO	Specifies the default plot style for new layers	String	SET	Present since 2000	
+DEFPLSTYLE	"ByColor"	RO	Specifies the default plot style for new objects	String	SET	Present since 2000	
+DELOBJ	3		Controls whether source objects are deleted after 3D solid creation	Integer	SET	Present since 2000 / Changed 2012	AutoCAD 2012+ accepts negative values (-1 to -3) to delete without prompting. Useful in batch solid-creation scripts.
+DEMANDLOAD	3		Controls xref demand loading: 0=off 1=on if source modified 2=always	Integer (0-2)	SET	Present since 2000	
+DETECTPALETTESTATE	0	RO					
+DGNFRAME	0						
+DGNIMPORTMAX	10000000						
+DGNIMPORTMODE	0						
+DGNIMPORTUNITCONVERSION	0						
+DGNMAPPINGPATH	"C:\Users\<user>\AppData\Roaming\Autodesk\AutoCAD 2026\R2..."	RO					
+DGNOSNAP	1						
+DIASTAT	1	RO	Stores the exit method of the last dialog box: 0=Cancel 1=OK	Integer	READ	Present since 2000	Read-only.
+DIGITIZER	0	RO					
+DIMADEC	0		Number of precision places for angular dimension values	Integer	SET	Present since 2000	
+DIMALT	OFF		Controls display of alternate units in dimensions: 0=off 1=on	Integer (0-1)	SET	Present since 2000	
+DIMALTD	2		Number of decimal places in alternate dimension units	Integer	SET	Present since 2000	
+DIMALTF	25.4000		Multiplier for alternate dimension units	Real	SET	Present since 2000	
+DIMALTRND	0.0000		Rounding value for alternate dimension units	Real	SET	Present since 2000	
+DIMALTTD	2		Decimal places for tolerance values in alternate units	Integer	SET	Present since 2000	
+DIMALTTZ	0						
+DIMALTU	2		Units format for alternate dimension units (1-8)	Integer	SET	Present since 2000	
+DIMALTZ	0		Zero suppression for alternate unit dimension values	Integer	SET	Present since 2000	
+DIMANNO	0	RO					
+DIMAPOST	""		Text prefix or suffix for alternate dimension measurement	String	SET	Present since 2000	
+DIMARCSYM	0						
+DIMASO	ON		Controls associativity of dimension objects (legacy): replaced by DIMASSOC	Integer (0-1)	OBS	Deprecated; use DIMASSOC	Replaced by DIMASSOC in AutoCAD 2002. Still accepted as an alias but obsolete.
+DIMASSOC	2		Controls dimension associativity: 0=exploded 1=non-associative 2=associative	Integer (0-2)	SET	Added 2002	Replaced the legacy DIMASO variable.
+DIMASZ	0.1800		Controls arrowhead size in dimensions	Real	SET	Present since 2000	
+DIMATFIT	3		Determines text/arrow arrangement when space is insufficient (0-3)	Integer (0-3)	SET	Present since 2000	Replaced the obsolete DIMFIT variable.
+DIMAUNIT	0		Units format for angular dimensions: 0=decimal degrees 1=DMS 2=grads 3=radians	Integer (0-4)	SET	Present since 2000	
+DIMAZIN	0		Zero suppression for angular dimensions	Integer	SET	Present since 2000	
+DIMBLK	""		Sets arrowhead block at dimension line ends	String	SET	Present since 2000	
+DIMBLK1	""		First arrowhead block when DIMSAH is on	String	SET	Present since 2000	
+DIMBLK2	""		Second arrowhead block when DIMSAH is on	String	SET	Present since 2000	
+DIMCEN	0.0900		Controls center mark or centerline drawing: negative=centerlines positive=marks 0=none	Real	SET	Present since 2000	
+DIMCLRD	0		Color for dimension lines and arrowheads	Integer	SET	Present since 2000	
+DIMCLRE	0		Color for extension lines	Integer	SET	Present since 2000	
+DIMCLRT	0		Color for dimension text	Integer	SET	Present since 2000	
+DIMCONSTRAINTICON	3						
+DIMCONTINUEMODE	1						
+DIMDEC	4		Number of decimal places for primary dimension units	Integer	SET	Present since 2000	
+DIMDLE	0.0000		Dimension line extension beyond oblique strokes	Real	SET	Present since 2000	
+DIMDLI	0.3800		Spacing of dimension lines in baseline dimensions	Real	SET	Present since 2000	
+DIMDSEP	"."		Single-character decimal separator for decimal dimensions	String	SET	Present since 2000	
+DIMEXE	0.1800		Extension line extension beyond the dimension line	Real	SET	Present since 2000	
+DIMEXO	0.0625		Extension line offset from the origin points	Real	SET	Present since 2000	
+DIMFIT	3		Obsolete: replaced by DIMATFIT and DIMTMOVE	Integer	REM	Removed (obsolete)	Use DIMATFIT and DIMTMOVE instead.
+DIMFRAC	0		Sets fraction format when DIMLUNIT is 4 or 5: 0=horizontal 1=diagonal 2=not stacked	Integer (0-2)	SET	Present since 2000	
+DIMFXL	1.0000						
+DIMFXLON	OFF						
+DIMGAP	0.0900		Distance from dimension text to the gap in the dimension line	Real	SET	Present since 2000	
+DIMJOGANG	45						
+DIMJUST	0		Horizontal positioning of dimension text (0-4)	Integer (0-4)	SET	Present since 2000	
+DIMLAYER	"use current"						
+DIMLDRBLK	""		Arrow type for leaders	String	SET	Present since 2000	
+DIMLFAC	1.0000		Scale factor for linear dimension measurements	Real	SET	Present since 2000	
+DIMLIM	OFF		Generates dimension limits as default text: 0=off 1=on	Integer (0-1)	SET	Present since 2000	
+DIMLTEX1	""						
+DIMLTEX2	""						
+DIMLTYPE	""						
+DIMLUNIT	2		Sets units for all dimension types except angular (1-6)	Integer (1-6)	SET	Present since 2000	1=scientific 2=decimal 3=engineering 4=arch stacked 5=fractional 6=Windows desktop. Replaced obsolete DIMUNIT.
+DIMLWD	-2		Lineweight for dimension lines	Integer	SET	Present since 2000	
+DIMLWE	-2		Lineweight for extension lines	Integer	SET	Present since 2000	
+DIMPICKBOX	5						
+DIMPOST	""		Text prefix or suffix for primary dimension measurement	String	SET	Present since 2000	
+DIMRND	0.0000		Rounds all dimensioning distances to the specified value	Real	SET	Present since 2000	
+DIMSAH	OFF		Controls display of different arrowhead blocks at each dimension end: 0=off 1=on	Integer (0-1)	SET	Present since 2000	
+DIMSCALE	1.0000		Overall scale factor applied to all dimensioning variables	Real	SET	Present since 2000	Set to match the drawing plot scale. 0=scales by the viewport scale factor.
+DIMSD1	OFF		Suppresses first dimension line: 0=show 1=suppress	Integer (0-1)	SET	Present since 2000	
+DIMSD2	OFF		Suppresses second dimension line: 0=show 1=suppress	Integer (0-1)	SET	Present since 2000	
+DIMSE1	OFF		Suppresses display of first extension line: 0=show 1=suppress	Integer (0-1)	SET	Present since 2000	
+DIMSE2	OFF		Suppresses display of second extension line: 0=show 1=suppress	Integer (0-1)	SET	Present since 2000	
+DIMSHO	ON						
+DIMSOXD	OFF		Suppresses dimension lines outside extension lines: 0=off 1=on	Integer (0-1)	SET	Present since 2000	
+DIMSTYLE	"Standard"	RO	Shows or sets the current dimension style name	String	SET	Present since 2000	Can be set via SETVAR or -DIMSTYLE to activate a named dimension style.
+DIMTAD	0		Vertical position of text relative to the dimension line (0-4)	Integer (0-4)	SET	Present since 2000	
+DIMTDEC	4		Number of decimal places in tolerance values	Integer	SET	Present since 2000	
+DIMTFAC	1.0000		Scale factor for dimension fraction and tolerance text height	Real	SET	Present since 2000	
+DIMTFILL	0						
+DIMTFILLCLR	0						
+DIMTIH	ON		Controls text position inside extension lines: 0=aligned with dimension 1=horizontal	Integer (0-1)	SET	Present since 2000	
+DIMTIX	OFF		Forces text between extension lines: 0=off 1=on	Integer (0-1)	SET	Present since 2000	
+DIMTM	0.0000		Minimum (lower) tolerance limit for dimension text	Real	SET	Present since 2000	
+DIMTMOVE	0		Sets dimension text movement rules: 0=moves line 1=adds leader 2=moves freely	Integer (0-2)	SET	Present since 2000	Replaced part of the obsolete DIMFIT variable.
+DIMTOFL	OFF		Draws dimension line between extensions even when text is outside: 0=off 1=on	Integer (0-1)	SET	Present since 2000	
+DIMTOH	ON		Controls text position outside extension lines: 0=aligned 1=horizontal	Integer (0-1)	SET	Present since 2000	
+DIMTOL	OFF		Appends tolerances to dimension text: 0=off 1=on	Integer (0-1)	SET	Present since 2000	
+DIMTOLJ	1		Vertical justification for tolerance values (0-2)	Integer (0-2)	SET	Present since 2000	
+DIMTP	0.0000		Maximum (upper) tolerance limit for dimension text	Real	SET	Present since 2000	
+DIMTSZ	0.0000		Size of oblique strokes used instead of arrowheads	Real	SET	Present since 2000	
+DIMTVP	0.0000		Vertical position of dimension text above or below the dimension line	Real	SET	Present since 2000	
+DIMTXSTY	"Standard"		Text style used for dimension annotations	String	SET	Present since 2000	
+DIMTXT	0.1800		Height of dimension text	Real	SET	Present since 2000	
+DIMTXTDIRECTION	OFF						
+DIMTXTRULER	ON						
+DIMTZIN	0		Zero suppression in tolerance values	Integer	SET	Present since 2000	
+DIMUNIT	2		Obsolete: replaced by DIMLUNIT and DIMFRAC	Integer	REM	Removed (obsolete)	Use DIMLUNIT and DIMFRAC instead.
+DIMUPT	OFF		Controls user-positioned text: 0=cursor moves dimension line 1=cursor moves text	Integer (0-1)	SET	Present since 2000	
+DIMZIN	0		Zero suppression in primary unit dimension values	Integer	SET	Present since 2000	
+DISPLAYVIEWCUBEIN2D	ON						
+DISPLAYVIEWCUBEIN3D	ON						
+DISPSILH	0		Controls display of silhouette curves on solid objects in wireframe: 0=off 1=on	Integer (0-1)	SET	Present since 2000	
+DISPSILHBLOCKS	ON						
+DISTANCE	0.0000	RO	Stores the distance computed by the last DIST command	Real	READ	Present since 2000	Read-only result of last DIST.
+DIVMESHBOXHEIGHT	3						
+DIVMESHBOXLENGTH	3						
+DIVMESHBOXWIDTH	3						
+DIVMESHCONEAXIS	8						
+DIVMESHCONEBASE	3						
+DIVMESHCONEHEIGHT	3						
+DIVMESHCYLAXIS	8						
+DIVMESHCYLBASE	3						
+DIVMESHCYLHEIGHT	3						
+DIVMESHPYRBASE	3						
+DIVMESHPYRHEIGHT	3						
+DIVMESHPYRLENGTH	3						
+DIVMESHSPHEREAXIS	12						
+DIVMESHSPHEREHEIGHT	6						
+DIVMESHTORUSPATH	8						
+DIVMESHTORUSSECTION	8						
+DIVMESHWEDGEBASE	3						
+DIVMESHWEDGEHEIGHT	3						
+DIVMESHWEDGELENGTH	4						
+DIVMESHWEDGESLOPE	3						
+DIVMESHWEDGEWIDTH	3						
+DONUTID	0.5000		Default inside diameter of a donut	Real	SET	Present since 2000	
+DONUTOD	1.0000		Default outside diameter of a donut	Real	SET	Present since 2000	
+DRAGCOLOR	0						
+DRAGMODE	2		Controls how dragged objects are displayed: 0=off 1=on when you enter DRAG 2=auto	Integer (0-2)	SET	Present since 2000	Still in AutoCAD 2026. Default 2 (auto); rarely needs changing in scripts.
+DRAGP1	5000						
+DRAGP2	10						
+DRAGVS	""						
+DRAWORDERCTL	3		Controls default draw order for new objects (0-3)	Integer (0-3)	SET	Added 2012	0=none 1=inherit from above 2=send below 3=send above.
+DTEXTED	2						
+DWFFRAME	2						
+DWFOSNAP	1						
+DWGCHECK	1		Determines whether a drawing was last edited by a non-AutoCAD product	Integer (0-2)	SET	Present since 2000	
+DWGCODEPAGE	"ANSI_1252"	RO	Stores the same value as SYSCODEPAGE (backward compatibility)	String	READ	Present since 2000	Read-only.
+DWGCOMPAREMODE	0	RO					
+DWGNAME	"Drawing1.dwg"	RO	Stores the drawing file name as entered by the user (without path)	String	READ	Present since 2000	Use (getvar "DWGNAME") to get the current file name during batch processing.
+DWGPREFIX	"C:\ProgramData\hermes\autocad\probe\"	RO	Stores the drive and directory path of the current drawing	String	READ	Present since 2000	Use (getvar "DWGPREFIX") to build full file paths during batch runs.
+DWGTITLED	0	RO	Indicates whether the current drawing has been named: 0=no 1=yes	Integer (0-1)	READ	Present since 2000	Read-only.
+DX12FRAMERATEUNLIMITED	OFF						
+DXEVAL	12						
+DYNCONSTRAINTDISPLAY	1						
+DYNCONSTRAINTMODE	1						
+DYNDIGRIP	31						
+DYNDIVIS	1						
+DYNINFOTIPS	1						
+DYNMODE	0		Controls Dynamic Input display: 0=off 1=pointer only 2=dimensional only 3=both	Integer (0-3)	SET	Added 2006	Set to 0 in scripts to suppress dynamic input and improve performance.
+DYNPICOORDS	0		Controls pointer input coordinate format: 0=relative 1=absolute	Integer (0-1)	SET	Added 2006	
+DYNPIFORMAT	0		Controls pointer input format: 0=polar 1=Cartesian	Integer (0-1)	SET	Added 2006	
+DYNPIVIS	1		Controls when pointer input tooltips display: 0=never 1=at prompts 2=always	Integer (0-2)	SET	Added 2006	
+DYNPROMPT	1		Controls display of prompts in Dynamic Input tooltips: 0=off 1=on	Integer (0-1)	SET	Added 2006	
+DYNTOOLTIPS	1						
+EDGEMODE	0		Controls how TRIM and EXTEND determine cutting boundaries: 0=no extension 1=extend	Integer (0-1)	SET	Present since 2000	
+ELEVATION	0.0000		Stores the current elevation relative to current UCS for the current viewport	Real	SET	Present since 2000	
+ENABLEDSTLOCK	0						
+ENABLESYNCPDF	1						
+ENTERPRISEMENU	"."	RO					
+ERHIGHLIGHT	1						
+EXPERT	0		Suppresses warning and confirmation prompts: higher values suppress more dialogs	Integer (0-5)	KEY	Present since 2000	CRITICAL for unattended scripting. 0=all prompts shown. 1=suppresses 'About to regen?' and layer-off warnings. 2=also suppresses PURGE confirm. 3=also suppresses LINETYPE/DIMSTYLE warnings. 4=UCS save/rename. 5=-BLOCK redefinition warning.
+EXPLMODE	1		Controls whether EXPLODE supports non-uniformly scaled blocks: 0=no 1=yes	Integer (0-1)	SET	Present since 2000	
+EXPORTEPLOTFORMAT	2						
+EXPORTMODELSPACE	0						
+EXPORTPAGESETUP	0						
+EXPORTPAPERSPACE	0						
+EXPVALUE	8.8000						
+EXPWHITEBALANCE	6500.0000						
+EXTMAX	-1.0000E+20,-1.0000E+20,-1.0000E+20	RO	Stores the upper-right point of the drawing extents	Point	READ	Present since 2000	Updated after ZOOM Extents or REGEN. Read-only.
+EXTMIN	1.0000E+20,1.0000E+20,1.0000E+20	RO	Stores the lower-left point of the drawing extents	Point	READ	Present since 2000	Updated after ZOOM Extents or REGEN. Read-only.
+EXTNAMES	1		Sets maximum length for named object names: 0=31 chars (R13 limit) 1=255 chars (modern)	Integer (0-1)	SET	Present since 2000	Should always be 1 in modern drawings.
+FACETERDEVNORMAL	40						
+FACETERDEVSURFACE	0.0010						
+FACETERGRIDRATIO	0.0000						
+FACETERMAXEDGELENGTH	0.0000						
+FACETERMAXGRID	4096						
+FACETERMESHTYPE	0						
+FACETERMINUGRID	0						
+FACETERMINVGRID	0						
+FACETERPRIMITIVEMODE	1						
+FACETERSMOOTHLEV	1						
+FACETRATIO	0						
+FACETRES	0.5000		Adjusts smoothness of shaded objects and hidden-line removal (0.01-10.0)	Real	SET	Present since 2000	
+FASTSHADEDMODE	OFF						
+FIELDDISPLAY	1						
+FIELDEVAL	31						
+FILEDIA	0		Suppresses file dialog boxes: 0=no dialogs (use command-line filename) 1=show dialogs	Integer (0-1)	KEY	Present since 2000	CRITICAL: the most important scripting variable. Set to 0 before any command that opens a file dialog: SAVEAS, EXPORT, IMPORT, ACISIN, ACISOUT, BMPOUT, WMFIN, WMFOUT, STLOUT, PSOUT, PSIN, MSLIDE, VSLIDE, SCRIPT. Reset to 1 at the end of the script.
+FILETABPREVIEW	1						
+FILETABSTATE	1	RO					
+FILETABTHUMBHOVER	1						
+FILLETPOLYARC	1						
+FILLETRAD	0.0000		Stores the current fillet radius	Real	SET	Present since 2000	
+FILLETRAD3D	1.0000						
+FILLMODE	1		Specifies whether hatches and wide polylines are filled: 0=off 1=on	Integer (0-1)	SET	Present since 2000	
+FONTALT	"simplex.shx"		Specifies the alternate font used when a specified font cannot be found	String	SET	Present since 2000	
+FONTMAP	"C:\Users\<user>\AppData\Roaming\Autodesk\AutoCAD 2026\R2..."		Specifies the font mapping file path	String	SET	Present since 2000	
+FRAME	3						
+FRAMESELECTION	1						
+FRONTZ	0.0000	RO	Stores the front clipping plane offset from the target plane for the current viewport	Real	READ	Present since 2000	Read-only viewport property.
+FULLOPEN	1	RO					
+FULLPLOTPATH	1						
+GALLERYVIEW	1						
+GEOLATLONGFORMAT	0						
+GEOLOCATEMODE	OFF	RO					
+GEOMAPMODE	0	RO					
+GEOMARKERVISIBILITY	1						
+GEOMARKPOSITIONSIZE	1.0000						
+GFANG	0						
+GFCLR1	"5"						
+GFCLR2	"2"						
+GFCLRLUM	1.000000000						
+GFCLRSTATE	0						
+GFNAME	1						
+GFSHIFT	0						
+GLOBALOPACITY	0						
+GRIDDISPLAY	3						
+GRIDMAJOR	5						
+GRIDMODE	1		Turns grid display on (1) or off (0)	Integer (0-1)	SET	Present since 2000	
+GRIDSTYLE	0						
+GRIDUNIT	0.5000,0.5000		Specifies the grid spacing (X and Y) for the current viewport	Point	SET	Present since 2000	
+GRIPBLOCK	0						
+GRIPCOLOR	150		Controls the color of unselected grips (outline boxes)	Integer	SET	Present since 2000	
+GRIPCONTOUR	251						
+GRIPDYNCOLOR	140						
+GRIPHOT	12		Controls the color of selected (hot) grips	Integer	SET	Present since 2000	
+GRIPHOVER	11						
+GRIPMULTIFUNCTIONAL	3						
+GRIPOBJLIMIT	100						
+GRIPS	2		Controls use of selection set grips: 0=off 1=on	Integer (0-1)	SET	Present since 2000	
+GRIPSIZE	5		Sets the size of the grip box in pixels (1-255)	Integer	SET	Present since 2000	
+GRIPSUBOBJMODE	1						
+GRIPTIPS	1						
+GROUPDISPLAYMODE	2						
+GSTHREADING	0						
+GTAUTO	1						
+GTDEFAULT	0						
+GTLOCATION	1						
+HALOGAP	0						
+HANDLES	1	RO					
+HATCHBOUNDSET	0	RO					
+HATCHCREATION	0	RO					
+HATCHTYPE	0	RO					
+HELPPREFIX	"E:\AutoCAD 2026\Help\index.html"						
+HIDETEXT	ON						
+HIDEXREFSCALES	1						
+HIGHLIGHT	1		Controls object highlighting on selection: 0=off 1=on	Integer (0-1)	SET	Present since 2000	
+HPANG	0		Specifies the default hatch pattern angle	Real	SET	Present since 2000	
+HPANNOTATIVE	0						
+HPASSOC	1		Controls whether hatch patterns are associative: 0=non-associative 1=associative	Integer (0-1)	SET	Added 2002	
+HPBACKGROUNDCOLOR	"None"						
+HPBOUND	1		Controls object type created by BHATCH/BOUNDARY: 0=region 1=polyline	Integer (0-1)	SET	Present since 2000	
+HPBOUNDRETAIN	0						
+HPCOLOR	"use current"						
+HPDLGMODE	2						
+HPDOUBLE	0		Specifies hatch doubling for user-defined patterns: 0=off 1=on	Integer (0-1)	SET	Present since 2000	
+HPDRAWMODE	Area						
+HPDRAWORDER	3						
+HPGAPTOL	0.0000		Sets a gap tolerance for hatch boundary detection	Real	SET	Added 2004	
+HPINHERIT	0						
+HPISLANDDETECTION	1						
+HPISLANDDETECTIONMODE	1						
+HPLASTPATTERN	"ANSI31"	RO					
+HPLAYER	"use current"						
+HPLINETYPE	OFF						
+HPMAXAREAS	100						
+HPMAXLINES	100000						
+HPMAXLOOPS	1000						
+HPMAXPATTERNCACHETIME	10						
+HPNAME	"ANSI31"		Sets a default hatch pattern name	String	SET	Present since 2000	
+HPOBJWARNING	100000						
+HPORIGIN	0.0000,0.0000						
+HPORIGINMODE	0						
+HPORIGINSTOREASDEFAULT	0						
+HPPATHALIGNMENT	Center						
+HPPATHWIDTH	0.2500						
+HPPICKMODE	0	RO					
+HPQUICKPREVIEW	ON						
+HPQUICKPREVTIMEOUT	2						
+HPRELATIVEPS	OFF	RO					
+HPSCALE	1.0000		Specifies the default hatch pattern scale factor	Real	SET	Present since 2000	
+HPSEPARATE	0						
+HPSPACE	1.0000		Specifies hatch line spacing for user-defined patterns	Real	SET	Present since 2000	
+HPTRANSPARENCY	"use current"						
+HYPERLINKBASE	""		Specifies the base path used for all relative hyperlinks in the drawing	String	SET	Present since 2000	
+IBLENVIRONMENT	0						
+IMAGEASYNC	1						
+IMAGEFRAME	1						
+IMAGEHLT	0		Controls whether the entire raster image or only its frame is highlighted: 0=frame 1=full	Integer (0-1)	SET	Present since 2000	
+IMPLIEDFACE	1						
+INDEXCTL	0		Controls layer and spatial index creation: 0=none 1=layer 2=spatial 3=both	Integer (0-3)	SET	Present since 2000	
+INETLOCATION	"http://www.autodesk.com"						
+INPUTHISTORYMODE	15						
+INPUTSEARCHDELAY	300						
+INSBASE	0.0000,0.0000,0.0000		Stores the insertion base point set by the BASE command	Point	SET	Present since 2000	
+INSNAME	""		Sets a default block name for INSERT	String	SET	Present since 2000	
+INSUNITS	1		Specifies drawing units for drag-and-drop from DesignCenter (0-21)	Integer (0-21)	SET	Present since 2000	0=unitless 1=inches 2=feet 4=mm 5=cm 6=meters. Set to match the drawing's native units for consistent block insertion.
+INSUNITSDEFSOURCE	1						
+INSUNITSDEFTARGET	1						
+INTELLIGENTUPDATE	20						
+INTERFERECOLOR	"1"						
+INTERFEREOBJVS	"Realistic"						
+INTERFEREVPVS	"Wireframe"						
+INTERSECTIONCOLOR	257						
+INTERSECTIONDISPLAY	OFF						
+ISAVEBAK	1		Controls whether a .bak backup file is created during incremental saves: 0=no 1=yes	Integer (0-1)	SET	Present since 2000	
+ISAVEPERCENT	50		Determines wasted space tolerance in a drawing file before a full save is forced (0-100)	Integer	SET	Present since 2000	
+ISOLINES	4		Specifies number of isolines per surface on solid objects (0-2047)	Integer	SET	Present since 2000	
+JIGZOOMMAX	0						
+JIGZOOMMIN	0						
+LARGEOBJECTSUPPORT	0						
+LASTANGLE	0	RO	Stores the end angle of the last arc entered	Real	READ	Present since 2000	Read-only.
+LASTPOINT	0.0000,0.0000,0.0000		Stores the last point entered (can be referenced as @ in commands)	Point	SET	Present since 2000	
+LASTPROMPT	"LASTANGLE         0                                    (read..."	RO	Stores the last string echoed to the command line	String	READ	Present since 2000	Read-only.
+LATITUDE	37.7950		Specifies the geographic latitude of the drawing in decimal degrees	Real	SET	Added 2007	Used for solar studies and geographic location features.
+LAYERDLGMODE	1						
+LAYEREVAL	0						
+LAYEREVALCTL	1						
+LAYERFILTERALERT	2						
+LAYERNOTIFY	0						
+LAYEROVERRIDEHIGHLIGHT	0						
+LAYLOCKFADECTL	50						
+LAYOUTCREATEVIEWPORT	ON						
+LAYOUTREGENCTL	2						
+LAYOUTTAB	1						
+LEGACYCODESEARCH	OFF						
+LEGACYCTRLPICK	2						
+LENSLENGTH	50.0000		Stores the lens length in millimeters for perspective viewing in the current viewport	Real	READ	Present since 2000	Read-only.
+LIGHTGLYPHDISPLAY	1						
+LIGHTINGUNITS	2						
+LIGHTSINBLOCKS	1						
+LIMCHECK	0		Controls whether objects can be created outside drawing limits: 0=allow 1=reject	Integer (0-1)	SET	Present since 2000	
+LIMMAX	12.0000,9.0000		Stores the upper-right drawing limits for the current space	Point	SET	Present since 2000	
+LIMMIN	0.0000,0.0000		Stores the lower-left drawing limits for the current space	Point	SET	Present since 2000	
+LINEFADING	OFF		Controls fading display of lines at their ends: 0=off 1=on	Integer (0-1)	SET	Added 2015	
+LINEFADINGLEVEL	2						
+LISPSYS	1						
+LOCALE	"EN"	RO	Displays the ISO language code of the current AutoCAD version	String	READ	Present since 2000	Read-only.
+LOCALROOTPREFIX	"C:\Users\<user>\AppData\Local\Autodesk\AutoCAD 2026\R25...."	RO					
+LOCKUI	0						
+LOFTANG1	90						
+LOFTANG2	90						
+LOFTMAG1	0.0000						
+LOFTMAG2	0.0000						
+LOFTNORMALS	1						
+LOFTPARAM	7						
+LOGFILEMODE	0		Specifies whether text window contents are written to a log file: 0=no 1=yes	Integer (0-1)	SET	Present since 2000	
+LOGFILENAME	"C:\programdata\hermes\autocad\probe\Drawing1_1cf1db24d.log"	RO					
+LOGFILEPATH	"c:\programdata\hermes\autocad\probe\"		Specifies the path for log files for all drawings in a session	String	SET	Present since 2000	
+LOGINNAME	"<user>"	RO	Displays the user's login name as configured when AutoCAD was loaded	String	READ	Present since 2000	Use (getvar "LOGINNAME") to identify the current user for audit logging in LISP routines. Read-only.
+LONGITUDE	-122.3940		Specifies the geographic longitude of the drawing in decimal degrees	Real	SET	Added 2007	Used for solar studies and geographic location features.
+LTGAPSELECTION	1						
+LTSCALE	1.0000		Sets the global linetype scale factor for the drawing	Real	KEY	Present since 2000	One of the most commonly set variables in batch scripts. Controls linetype appearance globally across all objects.
+LUNITS	2		Sets linear units: 1=scientific 2=decimal 3=engineering 4=architectural 5=fractional	Integer (1-5)	SET	Present since 2000	
+LUPREC	4		Sets the number of decimal places for linear units display (0-8)	Integer	SET	Present since 2000	
+LWDEFAULT	25		Sets the default lineweight value	Integer	SET	Present since 2000	
+LWDISPLAY	OFF		Controls whether lineweight is displayed: 0=off 1=on	Integer (0-1)	SET	Present since 2000	
+LWUNITS	1		Controls lineweight unit display: 0=inches 1=millimeters	Integer (0-1)	SET	Present since 2000	
+MACRONOTIFY	1						
+MARKUPASSISTMODE	1						
+MARKUPPAPERDISPLAY	1						
+MARKUPPAPERTRANSPARENCY	90						
+MARKUPSELECTIONMODE	1						
+MAXACTVP	64		Sets the maximum number of simultaneously active viewports (2-64)	Integer	SET	Present since 2000	
+MAXINTERSECTIONCURVEPOINTS	300						
+MAXSORT	1000		Maximum number of symbol names sorted by listing commands	Integer	SET	Present since 2000	
+MAXTOUCHES	0	RO					
+MBUTTONPAN	1		Controls third button or wheel behavior: 0=defined by menu 1=pan	Integer (0-1)	SET	Present since 2000	
+MEASUREINIT	0		Sets the initial drawing units for new drawings: 0=English (imperial) 1=metric	Integer (0-1)	SET	Present since 2000	
+MEASUREMENT	0		Sets drawing units for the current drawing: 0=English 1=metric	Integer (0-1)	SET	Present since 2000	
+MENUBAR	0		Controls whether the classic menu bar is displayed: 0=hidden 1=shown	Integer (0-1)	SET	Added 2006	Added when the Ribbon replaced the menu bar. Set to 1 to restore the traditional menu bar.
+MENUCTL	1						
+MENUECHO	0						
+MENUNAME	"C:\Users\<user>\AppData\Roaming\Autodesk\AutoCAD 2026\R2..."	RO					
+MESHTYPE	1						
+MIRRHATCH	0						
+MIRRTEXT	0		Controls how MIRROR reflects text: 0=mirror text characters 1=keep text readable	Integer (0-1)	SET	Present since 2000	Set to 1 to keep text reading left-to-right after a MIRROR operation. Set to 0 for a true mirror.
+MLEADERLAYER	"use current"						
+MLEADERSCALE	1.0000						
+MODEMACRO	""		Displays a custom text string on the status line	String	SET	Present since 2000	
+MSLTSCALE	1		Controls whether model space linetypes scale by the annotation scale: 0=no 1=yes	Integer (0-1)	SET	Added 2008	
+MSOLESCALE	1.0000		Controls how OLE objects are scaled when inserted into model space	Real	SET	Added 2004	
+MTEXTAUTOSTACK	ON						
+MTEXTCOLUMN	2						
+MTEXTDETECTSPACE	ON						
+MTEXTED	"Internal"						
+MTEXTEDENCODING	0						
+MTEXTFIXED	2						
+MTEXTTOOLBAR	2						
+MTJIGSTRING	"abc"						
+MVIEWPREVIEW	0						
+MYDOCUMENTSPREFIX	"C:\Users\<user>\Documents"	RO					
+NAVBARDISPLAY	1						
+NAVSWHEELMODE	2						
+NAVSWHEELOPACITYBIG	50						
+NAVSWHEELOPACITYMINI	50						
+NAVSWHEELSIZEBIG	1						
+NAVSWHEELSIZEMINI	1						
+NAVVCUBEDISPLAY	3						
+NAVVCUBELOCATION	0						
+NAVVCUBEOPACITY	50						
+NAVVCUBEORIENT	1						
+NAVVCUBESIZE	4						
+NOMUTT	0		Suppresses message display during operations: 0=show messages 1=suppress	Integer (0-1)	KEY	Present since 2000	CRITICAL: Set to 1 to suppress repetitive warnings and status messages during large scripted batch runs.
+NORTHDIRECTION	0						
+OBJECTISOLATIONMODE	0		Controls whether object isolation persists after saving and reopening: 0=no 1=yes	Integer (0-1)	SET	Added 2016	
+OBSCUREDCOLOR	257						
+OBSCUREDLTYPE	0						
+OFFSETDIST	-1.0000		Sets the default offset distance (negative value = Through mode)	Real	SET	Present since 2000	
+OFFSETGAPTYPE	0		Controls polyline gap handling during OFFSET: 0=extend segments 1=fillet 2=chamfer	Integer (0-2)	SET	Present since 2000	
+OLEFRAME	2						
+OLEHIDE	0						
+OLEQUALITY	3						
+OLESTARTUP	0						
+OMITFROZENVPEXTENTFORPLOT	0						
+ONLINEUSERID	""	RO					
+ONLINEUSERNAME	""	RO					
+ORBITAUTOTARGET	1						
+ORTHOMODE	0		Turns Ortho mode on (1) or off (0)	Integer (0-1)	SET	Present since 2000	Occasionally set in scripts to constrain movement to horizontal or vertical.
+OSMODE	4133		Sets running object snap modes using a bit-code sum	Integer	SET	Present since 2000	Key bits: 1=ENDpoint 2=MIDpoint 4=CENter 8=NODe 32=INTersection 512=NEArest. Set to 0 in scripts requiring exact coordinate input with no snap interference.
+OSNAPCOORD	2		Controls whether command-line coordinates override running object snaps (0-2)	Integer (0-2)	SET	Present since 2000	0=snaps override 1=script input overrides 2=keyboard always overrides.
+OSNAPHATCH	0						
+OSNAPZ	0						
+OSOPTIONS	7						
+PALETTEOPAQUE	0						
+PAPERUPDATE	0						
+PARAMETERCOPYMODE	1						
+PASTESPECMODE	0						
+PCMSTATE	0	RO					
+PDFFRAME	1						
+PDFIMPORTFILTER	8						
+PDFIMPORTIMAGEPATH	"PDF Images"						
+PDFIMPORTLAYERS	0						
+PDFIMPORTMODE	6						
+PDFOSNAP	1						
+PDFSHX	1		Controls whether SHX text in PDF underlays is searchable and selectable: 0=off 1=on	Integer (0-1)	SET	Added 2016	
+PDMODE	0		Controls how point objects are displayed (0-99 bit-code)	Integer	SET	Present since 2000	
+PDSIZE	0.0000		Sets the display size for point objects	Real	SET	Present since 2000	
+PEDITACCEPT	0						
+PELLIPSE	0						
+PERIMETER	0.0000	RO	Stores the last perimeter value computed by AREA, LIST, or DBLIST	Real	READ	Present since 2000	Read-only.
+PERSPECTIVE	0						
+PERSPECTIVECLIP	5.0000						
+PFACEVMAX	4	RO					
+PICKADD	2		Controls whether subsequent selections add to or replace the selection set (0-2)	Integer (0-2)	SET	Present since 2000 / Changed 2012	Value 2 (add with Shift=remove) added in AutoCAD 2012.
+PICKAUTO	5		Controls automatic windowing at Select Objects prompt: 0=off 1=on	Integer (0-1)	SET	Present since 2000	
+PICKBOX	3		Sets the object selection target height in pixels	Integer	SET	Present since 2000	
+PICKDRAG	2		Controls selection window method: 0=click two corners 1=click and drag	Integer (0-1)	SET	Present since 2000	
+PICKFIRST	1		Controls selection sequence: 0=verb-noun 1=noun-verb (select then issue command)	Integer (0-1)	SET	Present since 2000	
+PICKSTYLE	1		Controls group and associative hatch selection: 0=none 1=group 2=assoc hatch 3=both	Integer (0-3)	SET	Present since 2000	
+PLATFORM	"Microsoft Windows NT Version 10.0 (x64)"	RO	Indicates which platform of AutoCAD is in use (e.g. Windows)	String	READ	Present since 2000	Use (getvar "PLATFORM") to detect the runtime platform. Read-only.
+PLINECONVERTMODE	0						
+PLINEGCENMAX	50000						
+PLINEGEN	0		Sets how linetype patterns generate around polyline vertices: 0=from each vertex 1=across full length	Integer (0-1)	SET	Present since 2000	Set to 1 for continuous linetype patterns on polylines: recommended for most drawings.
+PLINEREVERSEWIDTHS	0						
+PLINETYPE	2		Controls whether AutoCAD uses optimized 2D polylines: 0=old format 2=always optimized	Integer (0-2)	SET	Present since 2000	
+PLINEWID	0.0000		Stores the default polyline width	Real	SET	Present since 2000	
+PLOTOFFSET	0						
+PLOTROTMODE	2		Controls the orientation of plots (0-2)	Integer (0-2)	SET	Present since 2000	
+PLOTTRANSPARENCYOVERRIDE	1						
+PLQUIET	0		Controls optional dialogs for batch plotting/scripts: 0=show dialogs 1=suppress and log errors	Integer (0-1)	KEY	Present since 2000	CRITICAL: Set to 1 during unattended batch plotting. Suppresses non-fatal error dialogs that would otherwise pause an overnight run indefinitely.
+POINTCLOUD2DVSDISPLAY	0						
+POINTCLOUDAUTOUPDATE	0						
+POINTCLOUDBOUNDARY	1						
+POINTCLOUDCACHESIZE	512						
+POINTCLOUDCLIPFRAME	2						
+POINTCLOUDDENSITY	15						
+POINTCLOUDLIGHTING	0						
+POINTCLOUDLIGHTSOURCE	0						
+POINTCLOUDLOD	10						
+POINTCLOUDPOINTMAX	10000000						
+POINTCLOUDPOINTMAXLEGACY	1500000						
+POINTCLOUDPOINTSIZE	2						
+POINTCLOUDRTDENSITY	5						
+POINTCLOUDSHADING	0						
+POINTCLOUDVISRETAIN	1						
+POLARADDANG	""						
+POLARANG	90						
+POLARDIST	0.0000		Sets the snap increment when SNAPSTYL is set to 1 (polar snap)	Real	SET	Present since 2000	
+POLARMODE	0		Controls settings for polar and object snap tracking (bit-code)	Integer	SET	Present since 2000	
+POLYSIDES	4		Sets the default number of sides for POLYGON (3-1024)	Integer	SET	Present since 2000	
+POPUPS	1	RO					
+PRESELECTIONEFFECT	0						
+PREVIEWCREATIONTRANSPARENCY	60						
+PREVIEWDELAY	0						
+PREVIEWFILTER	3						
+PREVIEWTYPE	0						
+PROJECTAWARE	0	RO					
+PROJECTNAME	""		Assigns a project name to the current drawing for xref path searching	String	SET	Present since 2000	
+PROJMODE	1		Sets the Projection mode for TRIM/EXTEND: 0=true 3D 1=current UCS plane 2=view plane	Integer (0-2)	SET	Present since 2000	
+PROPERTYPREVIEW	ON						
+PROPOBJLIMIT	25000						
+PROPPREVTIMEOUT	1						
+PROXYGRAPHICS	1		Controls whether proxy object images are saved in the drawing: 0=no 1=yes	Integer (0-1)	SET	Present since 2000	
+PROXYNOTICE	1						
+PROXYSHOW	1		Controls display of proxy objects: 0=do not show 1=show all 2=bounding box only	Integer (0-2)	SET	Present since 2000	
+PSLTSCALE	1		Controls paper space linetype scaling: 0=no special scaling 1=viewport scale applied	Integer (0-1)	SET	Present since 2000	Set to 1 so linetypes appear correctly scaled when viewed through a viewport in paper space.
+PSOLHEIGHT	4.0000						
+PSOLWIDTH	0.2500						
+PSPROLOG	""						
+PSQUALITY	75						
+PSTYLEMODE	1	RO	Indicates the plot style mode of the current drawing: 0=named plot styles (STB) 1=color-dependent plot styles (CTB)	Integer (0-1)	READ	Present since 2000	Read-only. Use CONVERTPSTYLES to switch a drawing between modes. Check with (getvar "PSTYLEMODE") before a batch plot that assumes CTB files.
+PSTYLEPOLICY	1						
+PSVPSCALE	0.00000000		Sets the view scale factor for all newly created floating viewports	Real	SET	Present since 2000	
+PUBLISHALLSHEETS	1						
+PUBLISHCOLLATE	1						
+PUBLISHHATCH	1						
+PUCSBASE	""						
+QPLOCATION	0						
+QPMODE	-1						
+QTEXTMODE	0		Controls quick text mode: 0=normal display 1=bounding boxes only (faster regen)	Integer (0-1)	SET	Present since 2000	
+QVDRAWINGPIN	0						
+QVLAYOUTPIN	0						
+RASTERDPI	300						
+RASTERPERCENT	20						
+RASTERTHRESHOLD	20						
+REBUILD2DCV	6						
+REBUILD2DDEGREE	3						
+REBUILD2DOPTION	1						
+REBUILDDEGREEU	3						
+REBUILDDEGREEV	3						
+REBUILDOPTIONS	1						
+REBUILDU	6						
+REBUILDV	6						
+RECOVERAUTO	0						
+RECOVERYMODE	2						
+REFEDITNAME	""	RO	Stores the reference file name during in-place reference editing	String	READ	Present since 2000	Empty when not editing a reference. Read-only.
+REFPATHTYPE	1						
+REGENMODE	1		Controls automatic drawing regeneration: 0=manual (REGEN required) 1=automatic	Integer (0-1)	SET	Present since 2000	
+REMEMBERFOLDERS	1						
+RENDERLEVEL	5						
+RENDERLIGHTCALC	1						
+RENDERTARGET	0						
+RENDERTIME	1						
+RENDERUSERLIGHTS	1						
+REPORTERROR	1						
+REVCLOUDARCVARIANCE	ON						
+REVCLOUDCREATEMODE	1						
+REVCLOUDGRIPS	ON						
+RIBBONBGLOAD	1						
+RIBBONCONTEXTSELLIM	2500						
+RIBBONDOCKEDHEIGHT	100						
+RIBBONICONRESIZE	1						
+RIBBONSELECTMODE	1						
+RIBBONSTATE	0	RO	Reports whether the ribbon is open (1) or closed (0)	Integer	READ	Added 2009	Read-only. Use (getvar "RIBBONSTATE") in LISP to detect ribbon state.
+ROAMABLEROOTPREFIX	"C:\Users\<user>\AppData\Roaming\Autodesk\AutoCAD 2026\R2..."	RO					
+ROLLOVEROPACITY	0						
+ROLLOVERTIPS	1						
+RTDISPLAY	1		Controls display of raster images during real-time ZOOM/PAN: 0=bounding box only 1=full raster	Integer (0-1)	SET	Present since 2000	
+RTREGENAUTO	ON						
+SAFEMODE	0	RO					
+SAVEFIDELITY	1						
+SAVEFILE	""	RO	Stores the current auto-save file name	String	READ	Present since 2000	Read-only.
+SAVEFILEPATH	"C:\Users\NIGHTM~1\AppData\Local\Temp\"		Specifies the path to the directory for all automatic save files	String	SET	Present since 2000	
+SAVENAME	""	RO	Stores the file name and path of the current drawing after the last save	String	READ	Present since 2000	Read-only.
+SAVETIME	10		Sets the automatic save interval in minutes (0=disable auto-save)	Integer	SET	Present since 2000	
+SCREENBOXES	0	RO					
+SCREENMODE	3	RO					
+SCREENSIZE	942.0000,534.0000	RO	Stores the current viewport size in pixels as X,Y	Point	READ	Present since 2000	Read-only.
+SECTIONOFFSETINC	6.0000						
+SECTIONTHICKNESSINC	1.0000						
+SECURELOAD	0						
+SECUREREMOTEACCESS	1						
+SELECTIONANNODISPLAY	1						
+SELECTIONAREA	1						
+SELECTIONAREAOPACITY	25						
+SELECTIONCYCLING	0		Controls selection cycling when objects overlap: 0=off 1=cycle 2=cycle with dialog	Integer (0-2)	SET	Added 2011	Set to 0 in scripts requiring predictable first-pick selection behavior.
+SELECTIONEFFECT	0						
+SELECTIONEFFECTCOLOR	0						
+SELECTIONOFFSCREEN	1						
+SELECTIONPREVIEW	3		Controls selection preview highlighting effect: 0=off 1=at command preview 2=hover 3=both	Integer (0-3)	SET	Added 2004	
+SELECTIONPREVIEWLIMIT	20000						
+SELECTSIMILARMODE	130						
+SETBYLAYERMODE	255						
+SHADEDGE	3		Controls edge shading in rendering: 0=faces shaded no edges 1=faces filled no edges 2=faces+edges 3=outlined	Integer (0-3)	SET	Present since 2000	
+SHADEDIF	70		Sets ratio of diffuse to ambient light in rendering (0-100)	Integer	SET	Present since 2000	
+SHADOWPLANELOCATION	0.0000						
+SHAREDVIEWSTATE	0	RO					
+SHAREVIEWPROPERTIES	0						
+SHAREVIEWTYPE	0						
+SHORTCUTMENU	11		Controls whether context menus are available in the drawing area (bit-code)	Integer	SET	Present since 2000	
+SHORTCUTMENUDURATION	250						
+SHOWHIST	1						
+SHOWLAYERUSAGE	0						
+SHOWMOTIONPIN	1						
+SHOWPAGESETUPFORNEWLAYOUTS	OFF						
+SHPNAME	""						
+SIGWARN	1						
+SKETCHHLTRANSPARENCY	5						
+SKETCHHLWIDTH	0.0000						
+SKETCHINC	0.1000		Sets the record increment for SKETCH	Real	SET	Present since 2000	
+SKPOLY	0		Controls whether SKETCH generates lines (0) or polylines (1)	Integer (0-1)	SET	Present since 2000	
+SKTOLERANCE	0.5000						
+SKYSTATUS	0						
+SMOOTHMESHCONVERT	0						
+SMOOTHMESHGRID	3						
+SMOOTHMESHMAXFACE	1000000						
+SMOOTHMESHMAXLEV	4						
+SMSTATE	0	RO					
+SNAPANG	0		Sets snap and grid rotation angle for the current viewport	Real	SET	Present since 2000	
+SNAPBASE	0.0000,0.0000		Sets the snap and grid origin point relative to current UCS	Point	SET	Present since 2000	
+SNAPGRIDLEGACY	0						
+SNAPISOPAIR	0		Controls the current isometric plane: 0=left 1=top 2=right	Integer (0-2)	SET	Present since 2000	
+SNAPMODE	0		Turns Snap mode on (1) or off (0)	Integer (0-1)	SET	Present since 2000	
+SNAPSTYL	0		Sets snap style for the current viewport: 0=standard 1=isometric	Integer (0-1)	SET	Present since 2000	
+SNAPTYPE	0		Sets the snap type for the current viewport: 0=standard 1=polar	Integer (0-1)	SET	Present since 2000	
+SNAPUNIT	0.5000,0.5000		Sets the snap spacing (X and Y) for the current viewport	Point	SET	Present since 2000	
+SOLIDCHECK	1		Turns solid validation on (1) or off (0)	Integer (0-1)	SET	Present since 2000	
+SOLIDHIST	0		Controls whether new composite solids keep a history of their original parts: 0=no history 1=keep history	Integer (0-1)	SET	Added 2007	Set to 0 in batch scripts that create solids to keep drawing size down.
+SORTENTS	127		Controls object sort order operations (bit-code)	Integer	SET	Present since 2000	
+SORTORDER	1						
+SPLDEGREE	3						
+SPLFRAME	0						
+SPLINESEGS	8		Sets number of line segments generated per spline-fit polyline	Integer	SET	Present since 2000	
+SPLINETYPE	6		Sets curve type for PEDIT Spline: 5=quadratic B-spline 6=cubic B-spline	Integer (5-6)	SET	Present since 2000	
+SPLINE_FASTDRAW	OFF						
+SPLKNOTS	0						
+SPLMETHOD	0						
+SPLPERIODIC	1						
+SSFOUND	""	RO					
+SSLOCATE	1						
+SSMAUTOOPEN	1						
+SSMDETECTMODE	ON						
+SSMPOLLTIME	60						
+SSMSHEETSTATUS	2						
+STANDARDSVIOLATION	2						
+STARTINFOLDER	"C:\ProgramData\hermes\autocad\probe\"	RO					
+STARTMODE	1						
+STARTUP	3						
+STATUSBAR	1						
+STEPSIZE	6.0000						
+STEPSPERSEC	2.0000						
+STUDENTDRAWING	0	RO					
+STYLUSFORCETHRESHOLD	2						
+SUBOBJSELECTIONMODE	0						
+SUNSTATUS	0						
+SUPPRESSALERTS	OFF						
+SURFACEASSOCIATIVITY	1						
+SURFACEASSOCIATIVITYDRAG	1						
+SURFACEAUTOTRIM	0						
+SURFACEMODELINGMODE	0						
+SURFOFFSETCONNECT	0						
+SURFTAB1	6		Sets number of tabulations for RULESURF and TABSURF	Integer	SET	Present since 2000	
+SURFTAB2	6		Sets mesh density in the N direction for REVSURF and EDGESURF	Integer	SET	Present since 2000	
+SURFTRIMAUTOEXTEND	1						
+SURFTRIMPROJECTION	0						
+SURFTYPE	6						
+SURFU	6		Sets surface density for PEDIT Smooth in the M direction	Integer	SET	Present since 2000	
+SURFV	6		Sets surface density for PEDIT Smooth in the N direction	Integer	SET	Present since 2000	
+SYSCODEPAGE	"ANSI_1252"	RO	Indicates the system code page specified in acad.xmf	String	READ	Present since 2000	Read-only.
+SYSFLOATING	0						
+SYSMON	1						
+TABLEINDICATOR	1						
+TABLETOOLBAR	2						
+TABMODE	0						
+TARGET	0.0000,0.0000,0.0000	RO	Stores the location of the target point for the current viewport	Point	READ	Present since 2000	Read-only.
+TBSHOWSHORTCUTS	"yes"						
+TDCREATE	2461393.25156250	RO	Stores the local date and time the drawing was created (Julian real number)	Real	READ	Present since 2000	Read-only.
+TDINDWG	0.00001157	RO	Stores the total editing time accumulated in the drawing (Julian real number)	Real	READ	Present since 2000	Read-only.
+TDUCREATE	2461393.10572917	RO					
+TDUPDATE	2461393.25156250	RO	Stores the local date and time of the last update or save (Julian real number)	Real	READ	Present since 2000	Read-only.
+TDUSRTIMER	0.00000000	RO	Stores the user-elapsed timer (can be reset by setting to 0)	Real	SET	Present since 2000	
+TDUUPDATE	2461393.10572917	RO					
+TEMPOVERRIDES	1						
+TEMPPREFIX	"C:\Users\NIGHTM~1\AppData\Local\Temp\"	RO	Contains the directory name for temporary files	String	READ	Present since 2000	Read-only; set by ACAD environment variable or Options.
+TEXTALIGNMODE	9						
+TEXTALIGNSPACING	2						
+TEXTALLCAPS	OFF						
+TEXTAUTOCORRECTCAPS	ON						
+TEXTED	2						
+TEXTEDITMODE	0						
+TEXTEDITOR	0	RO					
+TEXTEVAL	0		Controls evaluation of text strings in AutoLISP (command) function: 0=literal 1=evaluate	Integer (0-1)	SET	Present since 2000	
+TEXTFILL	1		Controls filling of TrueType fonts while plotting: 0=outline only 1=filled	Integer (0-1)	SET	Present since 2000	
+TEXTGAPSELECTION	0						
+TEXTJUSTIFY	"."	RO					
+TEXTLAYER	"use current"						
+TEXTOUTPUTFILEFORMAT	0						
+TEXTQLTY	50		Sets TrueType font resolution tessellation fineness (0-100)	Integer	SET	Present since 2000	
+TEXTSIZE	0.2000		Sets the default height for new single-line text objects	Real	SET	Present since 2000	Useful in scripts that create standard text annotations.
+TEXTSTYLE	"Standard"		Sets the name of the current text style	String	SET	Present since 2000	Can be set via SETVAR to switch the active text style during a batch run.
+TEXTTOATTRIBUTE	1						
+THICKNESS	0.0000		Sets the current 3D thickness for new objects	Real	SET	Present since 2000	
+THUMBSAVE	1						
+THUMBSIZE	3						
+THUMBSIZE2D	0						
+TILEMODE	1		Controls Model/Layout tab: 0=paper space layout active 1=model space active	Integer (0-1)	SET	Present since 2000	Set to 1 to ensure scripts run in model space. Set to 0 to switch to paper space for plotting.
+TIMEZONE	-8000						
+TOOLTIPMERGE	0						
+TOOLTIPS	1		Controls display of tooltips: 0=off 1=on	Integer (0-1)	SET	Present since 2000	
+TOOLTIPSIZE	0						
+TOOLTIPTRANSPARENCY	0						
+TOUCHMODE	0						
+TRACEFADECTL	40						
+TRACEMARKUPFADECTL	85						
+TRACEOSNAP	0						
+TRACEPAPERCTL	20						
+TRACEVPSUPPORT	1						
+TRACKPATH	0						
+TRANSPARENCYDISPLAY	1						
+TRAYICONS	1						
+TRAYNOTIFY	1						
+TRAYTIMEOUT	0						
+TREEDEPTH	3020		Specifies the maximum depth of the spatial index tree	Integer	SET	Present since 2000	
+TREEMAX	10000000						
+TRIMEDGES	1						
+TRIMEXTENDMODE	1						
+TRIMMODE	1		Controls whether CHAMFER/FILLET trims edges: 0=no trim 1=trim selected edges	Integer (0-1)	SET	Present since 2000	
+TRUSTEDDOMAINS	"*.autodesk.com;*.autocad.com"						
+TRUSTEDPATHS	""						
+TSPACEFAC	1.0000		Controls multiline text line spacing as a factor of text height	Real	SET	Present since 2000	
+TSPACETYPE	1		Controls type of line spacing in multiline text: 1=at-least 2=exactly	Integer (1-2)	SET	Present since 2000	
+TSTACKALIGN	1		Controls vertical alignment of stacked text (0-2)	Integer (0-2)	SET	Present since 2000	
+TSTACKSIZE	70		Controls stacked text height as a percentage of current text height	Integer	SET	Present since 2000	
+UCS2DDISPLAYSETTING	ON						
+UCS3DPARADISPLAYSETTING	ON						
+UCS3DPERPDISPLAYSETTING	ON						
+UCSAXISANG	90		Stores the default rotation angle when rotating UCS around an axis	Real	SET	Present since 2000	
+UCSBASE	""		Stores the UCS name defining the origin and orientation of orthographic UCS settings	String	SET	Present since 2000	
+UCSDETECT	1						
+UCSFOLLOW	0		Generates a plan view when switching UCS: 0=off 1=on	Integer (0-1)	SET	Present since 2000	
+UCSICON	3		Controls UCS icon display: 0=off 1=on 2=display at origin when possible	Integer	SET	Present since 2000	
+UCSNAME	""	RO	Stores the name of the current coordinate system for the current viewport	String	READ	Present since 2000	Read-only.
+UCSORG	0.0000,0.0000,0.0000	RO	Stores the origin point of the current UCS for the current viewport	Point	READ	Present since 2000	Read-only.
+UCSORTHO	1		Determines whether the related orthographic UCS restores automatically: 0=off 1=on	Integer (0-1)	SET	Present since 2000	
+UCSSELECTMODE	1						
+UCSVIEW	1		Determines whether the current UCS is saved with a named view: 0=no 1=yes	Integer (0-1)	SET	Present since 2000	
+UCSVP	1		Determines whether the UCS in viewports remains fixed: 0=changes with active VP 1=fixed	Integer (0-1)	SET	Present since 2000	
+UCSXDIR	1.0000,0.0000,0.0000	RO	Stores the X direction of the current UCS for the current viewport	Point	READ	Present since 2000	Read-only.
+UCSYDIR	0.0000,1.0000,0.0000	RO	Stores the Y direction of the current UCS for the current viewport	Point	READ	Present since 2000	Read-only.
+UNDOCTL	53	RO	Stores bit-code indicating the state of the UNDO Auto and Control options	Integer	READ	Present since 2000	Read-only.
+UNDOMARKS	0	RO					
+UNITMODE	0		Controls display format for fractional and surveyor units	Integer (0-1)	SET	Present since 2000	
+UOSNAP	1						
+UPDATETHUMBNAIL	15						
+USERNAME	" "	RO					
+VIEWBACKSTATUS	OFF						
+VIEWCREATION	0	RO					
+VIEWCTR	21.3202,11.2227,0.0000	RO	Stores the center of view in the current viewport	Point	READ	Present since 2000	Read-only.
+VIEWDETAILCREATION	0	RO					
+VIEWDETAILEDITOR	0	RO					
+VIEWDIR	0.0000,0.0000,1.0000	RO	Stores the viewing direction in the current viewport	Point	READ	Present since 2000	Read-only.
+VIEWEDITOR	0	RO					
+VIEWFWDSTATUS	OFF						
+VIEWMODE	0	RO					
+VIEWSECTIONCREATION	0	RO					
+VIEWSECTIONEDITOR	0	RO					
+VIEWSIZE	25.4016	RO	Stores the height of the view in the current viewport	Real	READ	Present since 2000	Read-only.
+VIEWSKETCHMODE	OFF	RO					
+VIEWTWIST	0	RO	Stores the view twist angle for the current viewport	Real	READ	Present since 2000	Read-only.
+VIEWUPDATEAUTO	1						
+VISRETAIN	1		Controls xref-dependent layer property overrides: 0=discarded on reload 1=saved	Integer (0-1)	SET	Present since 2000	Set to 1 to preserve xref layer color, linetype, and visibility overrides between sessions.
+VISRETAINMODE	0						
+VPCONTROL	ON						
+VPLAYEROVERRIDES	0	RO					
+VPLAYEROVERRIDESMODE	1						
+VPMAXIMIZEDSTATE	0	RO					
+VPROTATEASSOC	1						
+VSACURVATUREHIGH	1.0000						
+VSACURVATURELOW	-1.0000						
+VSACURVATURETYPE	0						
+VSADRAFTANGLEHIGH	3.0000						
+VSADRAFTANGLELOW	-3.0000						
+VSAZEBRACOLOR1	"RGB:255,255,255"						
+VSAZEBRACOLOR2	"RGB:0,0,0"						
+VSAZEBRADIRECTION	90						
+VSAZEBRASIZE	45						
+VSAZEBRATYPE	1						
+VSBACKGROUNDS	1						
+VSEDGECOLOR	"BYENTITY"						
+VSEDGEJITTER	-2						
+VSEDGELEX	-6						
+VSEDGEOVERHANG	-6						
+VSEDGES	1						
+VSEDGESMOOTH	1						
+VSFACECOLORMODE	0						
+VSFACEHIGHLIGHT	-30						
+VSFACEOPACITY	-60						
+VSFACESTYLE	0						
+VSHALOGAP	0						
+VSHIDEPRECISION	0						
+VSINTERSECTIONCOLOR	"7"						
+VSINTERSECTIONEDGES	0						
+VSINTERSECTIONLTYPE	1						
+VSISOONTOP	0						
+VSLIGHTINGQUALITY	1						
+VSMATERIALMODE	0						
+VSMAX	133.4353,74.7268,0.0000	RO	Stores the upper-right corner of the current viewport's virtual screen	Point	READ	Present since 2000	Read-only.
+VSMIN	-90.7950,-52.2814,0.0000	RO	Stores the lower-left corner of the current viewport's virtual screen	Point	READ	Present since 2000	Read-only.
+VSMONOCOLOR	"RGB:255,255,255"						
+VSOBSCUREDCOLOR	"BYENTITY"						
+VSOBSCUREDEDGES	1						
+VSOBSCUREDLTYPE	1						
+VSOCCLUDEDCOLOR	"BYENTITY"						
+VSOCCLUDEDEDGES	1						
+VSOCCLUDEDLTYPE	1						
+VSSHADOWS	0						
+VSSILHEDGES	0						
+VSSILHWIDTH	5						
+VTDURATION	750						
+VTENABLE	3						
+VTFPS	7						
+WBDEFAULTBROWSER	2	RO					
+WBHELPONLINE	1	RO					
+WBHELPTYPE	1	RO					
+WBLOCKCREATEMODE	1						
+WINDOWAREACOLOR	150						
+WIPEOUTFRAME	1						
+WMFBKGND	OFF		Controls Windows Metafile output background: 0=transparent 1=opaque white	Integer (0-1)	SET	Present since 2000	
+WMFFOREGND	OFF						
+WORKINGFOLDER	"C:\ProgramData\hermes\autocad\probe"	RO					
+WORKSPACELABEL	0						
+WORLDUCS	1	RO	Indicates whether the current UCS is the same as WCS: 0=no 1=yes	Integer	READ	Present since 2000	Read-only.
+WORLDVIEW	1		Determines whether 3DORBIT/VPOINT input is relative to WCS (1) or current UCS (0)	Integer (0-1)	SET	Present since 2000	
+WRITESTAT	1	RO	Indicates whether the drawing file can be written: 0=read-only 1=writable	Integer	READ	Present since 2000	Use (getvar "WRITESTAT") in LISP to check if the file can be saved before attempting QSAVE. Read-only.
+WSAUTOSAVE	0						
+WSCURRENT	"Drafting & Annotation"						
+XCLIPFRAME	2		Controls visibility of xref clipping boundaries: 0=hidden 1=visible not plotted 2=visible and plotted	Integer (0-2)	SET	Present since 2000 / Changed 2012	Value 2 (visible and plotted) added in AutoCAD 2012.
+XCOMPAREBAKPATH	"C:\Users\<user>\AppData\Local\Autodesk\AutoCAD 2026\R25...."						
+XCOMPAREBAKSIZE	500						
+XCOMPARECOLORMODE	ON						
+XCOMPAREENABLE	1						
+XDWGFADECTL	50						
+XEDIT	1		Controls whether the current drawing can be edited in-place when referenced: 0=no 1=yes	Integer (0-1)	SET	Present since 2000	
+XFADECTL	70		Controls fading intensity percentage for references being edited in-place (0-90)	Integer	SET	Present since 2000	
+XLOADCTL	2		Turns xref demand loading on and off: 0=disabled 1=opens xref directly 2=opens copy	Integer (0-2)	SET	Present since 2000	
+XLOADPATH	"C:\Users\NIGHTM~1\AppData\Local\Temp\"		Specifies the path for temporary copies of demand-loaded xref files	String	SET	Present since 2000	
+XREFCTL	0		Controls whether external reference log (.XLG) files are written: 0=no 1=yes	Integer (0-1)	SET	Present since 2000	
+XREFLAYER	"use current"						
+XREFNOTIFY	2		Controls notification for updated or missing xrefs: 0=none 1=tray icon 2=tray icon + alert dialog	Integer (0-2)	SET	Added 2004	
+XREFOVERRIDE	0						
+XREFREGAPPCTL	2						
+XREFTYPE	0		Controls default reference type when attaching xrefs: 0=attach 1=overlay	Integer (0-1)	SET	Added 2015	
+ZOOMFACTOR	60		Controls the incremental change in zoom per IntelliMouse wheel action (3-100)	Integer	SET	Present since 2000	
+ZOOMWHEEL	0						

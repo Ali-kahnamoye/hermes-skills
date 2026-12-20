@@ -1,0 +1,44 @@
+key	command	name	macro
+ALT+F11	VBAIDE	VBA, Visual Basic Editor	^C^C_vbaide
+ALT+F8	VBARUN	VBA, Macros...	^C^C_vbarun
+CTRL+0	CLEANSCREENON	Clean Screen	$M=$(if,$(and,$(getvar,CleanScreenState),1),^C^C_CleanScreenOFF,^C^C_CleanScreenON)
+CTRL+1	PROPERTIES	Properties	$M=$(if,$(and,$(>,$(getvar,opmstate),0)),^C^C_propertiesclose,^C^C_properties)
+CTRL+2	ADCENTER	DesignCenter	$M=$(if,$(and,$(getvar,adcstate),1),'_adcclose,'_adcenter)
+CTRL+3	TOOLPALETTES	Tool Palettes	$M=$(if,$(and,$(getvar,tpstate),1),'_ToolPalettesClose,'_ToolPalettes)
+CTRL+4	SHEETSET	Sheet Set Manager	$M=$(if,$(and,$(getvar,ssmstate),1),'_SheetSetHide,^C^C_SheetSet)
+CTRL+6	DBCONNECT	dbConnect	$M=$(if,$(and,$(getvar,dbcstate),1),^C^C_dbcClose,^C^C_dbConnect)
+CTRL+7	MARKUP	Markup Set Manager	$M=$(if,$(and,$(>,$(getvar,msmstate),0)),^C^C_markupclose,^C^C_markup)
+CTRL+8	QUICKCALC	QuickCalc	$M=$(if,$(eq,$(getvar,qcstate),0),'_quickcalc,'_qcclose)
+CTRL+9	COMMANDLINE	Command Line	$M=$(if,$(and,$(>,$(getvar,clistate),0)),^C^C_commandlinehide,^C^C_commandline)
+CTRL+A	AI_SELALL	Select All	^C^C_ai_selall
+CTRL+C	COPYCLIP	Copy Clip	^C^C_copyclip
+CTRL+D		Toggle Dynamic UCS	^D
+CTRL+F2	TEXTSCR	Text Window	^P'_textscr
+CTRL+H		CTRL+H	'_setvar;pickstyle;$M=$(if,$(eq,$(getvar,pickstyle),0),1,$(if,$(eq,$(getvar,pickstyle),1),0,$(if,$(eq,$(getvar,pickstyle),2),3,2)))
+CTRL+HOME		CTRL+HOME	^C^C_gotostart
+CTRL+I		Toggle Coords	'_.coords $M=$(if,$(and,$(getvar,coords),2),0,$(+,$(getvar,coords),1))
+CTRL+K	HYPERLINK	Hyperlink...	^C^C_hyperlink
+CTRL+L		Toggle Ortho	^O
+CTRL+N	NEW	New...	^C^C_new
+CTRL+O	OPEN	Open...	^C^C_open
+CTRL+P	PLOT	Plot...	^C^C_plot
+CTRL+Q	QUIT	Exit	^C^C_quit
+CTRL+R		CTRL+R	^V
+CTRL+S	QSAVE	Save	^C^C_qsave
+CTRL+V	PASTECLIP	Paste	^C^C_pasteclip
+CTRL+X	CUTCLIP	Cut	^C^C_cutclip
+CTRL+Y	MREDO	Redo	^C^C_mredo 1
+CTRL+Z	U	Undo	_u
+SHIFT+CTRL+C	COPYBASE	Copy with Base Point	^C^C_copybase
+SHIFT+CTRL+H	Show/Hide Palette	Toggle HIDEPALETTES	$M=$(if,$(and,$(getvar,ShowPaletteState),1),^C^C_HIDEPALETTES,^C^C_SHOWPALETTES)
+SHIFT+CTRL+I	CONSTRAINTINFER	Toggles Infer Constraints	^P'_.CONSTRAINTINFER;$M=$(if,$(eq,$(getvar,CONSTRAINTINFER),0),1,$(if,$(eq,$(getvar,CONSTRAINTINFER),1),0))
+SHIFT+CTRL+L		Select Previous	$M=$(if,$(getvar,cmdactive),,_select;)_p
+SHIFT+CTRL+P	TOGGLEQPMODE	Toggle QPMODE	^P'_.qpmode $M=$(if,$(eq,$(getvar,qpmode),0),1,$(*,$(getvar,qpmode),-1))
+SHIFT+CTRL+S	SAVEAS	Save As...	^C^C_saveas
+SHIFT+CTRL+V	PASTEBLOCK	Paste as Block	^C^C_pasteblock
+SHIFT+CTRL+X	CUTBASE	Cut with Base Point	^C^C_cutbase
+SHIFT+F1	SUBOBJSELECTIONMODE (0)	Subobject Selection, No Filter	'_setvar;SubObjSelectionMode;0
+SHIFT+F2	SUBOBJSELECTIONMODE (1)	Subobject Selection, Vertex	'_setvar;SubObjSelectionMode;1
+SHIFT+F3	SUBOBJSELECTIONMODE (2)	Subobject Selection, Edge	'_setvar;SubObjSelectionMode;2
+SHIFT+F4	SUBOBJSELECTIONMODE (3)	Subobject Selection, Face	'_setvar;SubObjSelectionMode;3
+SHIFT+F5	SUBOBJSELECTIONMODE (4)	Solid History	'_setvar;SubObjSelectionMode;4

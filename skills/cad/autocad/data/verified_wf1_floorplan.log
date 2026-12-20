@@ -1,0 +1,77 @@
+linetypes => OK
+layer A-WALL => OK
+layer A-DOOR => OK
+layer A-DIMS => OK
+layer A-HATCH => OK
+layer A-TEXT => OK
+layer A-FURN => OK
+layer set A-WALL => OK
+rect outer => OK
+offset inner => OK
+entities after wall offset: 2
+set A-DOOR => OK
+door jamb 1 => OK
+door jamb 2 => OK
+door leaf => OK
+door swing arc => OK
+set A-FURN => OK
+table circle => OK
+chair pline => OK
+sofa ellipse => OK
+hex polygon => OK
+spline => OK
+donut => OK
+xline => OK
+point => OK
+set A-TEXT => OK
+-text => OK
+-mtext => OK
+set A-HATCH => OK
+-hatch => OK
+set A-DIMS => OK
+dimstyle save => OK
+dimstyle ARCH-MM exists: yes
+dim linear h => OK
+dim continue => OK
+dim linear v => OK
+dim aligned => OK
+revcloud rect => OK
+revcloud => OK
+set A-DOOR(blk) => OK
+-attdef => OK
+block source objects: 4
+-block => OK
+-insert w/ attrib => OK
+-insert plain => OK
+saveas 2018 => OK
+DWGNAME=wf1.dwg
+ENT LWPOLYLINE layer=A-WALL handle=2D5
+ENT LWPOLYLINE layer=A-WALL handle=2D6
+ENT LINE layer=A-DOOR handle=2D8
+ENT LINE layer=A-DOOR handle=2D9
+ENT LINE layer=A-DOOR handle=2DA
+ENT ARC layer=A-DOOR handle=2DB
+ENT CIRCLE layer=A-FURN handle=2DC
+ENT LWPOLYLINE layer=A-FURN handle=2DD
+ENT ELLIPSE layer=A-FURN handle=2DE
+ENT LWPOLYLINE layer=A-FURN handle=2DF
+ENT SPLINE layer=A-FURN handle=2E0
+ENT LWPOLYLINE layer=A-FURN handle=2E1
+ENT XLINE layer=A-FURN handle=2E2
+ENT POINT layer=A-FURN handle=2E3
+ENT TEXT layer=A-TEXT handle=2E4
+ENT MTEXT layer=A-TEXT handle=2E5
+ENT HATCH layer=A-HATCH handle=2E9
+ENT DIMENSION layer=A-DIMS handle=2EB
+ENT DIMENSION layer=A-DIMS handle=2F9
+ENT DIMENSION layer=A-DIMS handle=306
+ENT DIMENSION layer=A-DIMS handle=313
+ENT LWPOLYLINE layer=A-DIMS handle=321
+ENT INSERT layer=0 handle=32D
+ENT ATTRIB layer=0 handle=32F
+ENT SEQEND layer=0 handle=32E
+ENT INSERT layer=0 handle=330
+ENT ATTRIB layer=0 handle=332
+ENT SEQEND layer=0 handle=331
+TOTAL entities: 28
+ssget _X: 24

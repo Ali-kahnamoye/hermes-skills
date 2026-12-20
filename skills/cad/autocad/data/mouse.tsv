@@ -1,0 +1,16 @@
+group	item	command	name	macro
+AUX1	BI_0011		Grips Menu	$M=$(if,$(eq,$(substr,$(getvar,cmdnames),1,5),GRIP_),$P0=ACAD.GRIPS $P0=*);
+AUX1	BI_0012		Snap Menu	$P0=SNAP $p0=*
+AUX1	BI_0013		Cancel	^C^C
+AUX1	BI_0014		Toggle Snap	^B
+AUX1	BI_0015		Toggle Ortho	^O
+AUX1	BI_0016		Toggle Grid	^G
+AUX1	BI_0017		Toggle Coords	'_.coords $M=$(if,$(and,$(getvar,coords),2),0,$(+,$(getvar,coords),1))
+AUX1	BI_0018		Toggle Isoplane	^E
+AUX1	BI_0019		Toggle Tablet	^T
+AUX2	BI_0021		Snap Menu	$P0=SNAP $p0=*
+AUX2	BI_0020	3DORBITTRANSPARENT	Transparent Orbit	^P'_3DORBITTRANSPARENT ^P
+AUX3	BI_0022		Snap Menu	$P0=SNAP $p0=*
+AUX3	BI_0024	3DSWIVELTRANSPARENT	Transparent Swivel	^P'_3DSWIVELTRANSPARENT ^P
+AUX4	BI_0023		Snap Menu	$P0=SNAP $p0=*
+AUX4	BI_0025	3DORBITTRANSPARENT	Transparent Orbit	^P'_3DORBITTRANSPARENT ^P

@@ -1,0 +1,13 @@
+rename layout => OK
+mview => OK
+vp entity=VIEWPORT
+mspace => OK
+zoom 1/50xp => OK
+pspace => OK
+vp41=170 vp45=8500 scale=50
+border => OK
+title line => OK
+title text => OK
+scale text => OK
+plot => OK
+saveas wf2 => OK

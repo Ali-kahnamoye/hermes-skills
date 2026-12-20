@@ -1,0 +1,13 @@
+Autodesk-Color.stb
+Autodesk-MONO.stb
+DWF Virtual Pens.ctb
+Fill Patterns.ctb
+Grayscale.ctb
+Screening 100%.ctb
+Screening 25%.ctb
+Screening 50%.ctb
+Screening 75%.ctb
+acad.ctb
+acad.stb
+monochrome.ctb
+monochrome.stb

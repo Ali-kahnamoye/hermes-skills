@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anatomy of a 2026 top-cited AI paper</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: var(--app-font, system-ui, sans-serif); color: var(--foreground); }
+  .wrap { display: grid; grid-template-columns: minmax(280px, 380px) 1fr; gap: 28px; align-items: start; }
+  @media (max-width: 780px) { .wrap { grid-template-columns: 1fr; } }
+  h1 { font-size: 17px; margin: 0 0 4px; letter-spacing: -0.01em; }
+  .sub { color: var(--muted-foreground); font-size: 12.5px; margin-bottom: 18px; }
+  .page { position: relative; aspect-ratio: 8.5 / 11; border: 1px solid var(--border); border-radius: 3px;
+          background: var(--card); overflow: hidden; }
+  .page-inner { position: absolute; inset: 9% 11.5%; display: flex; flex-direction: column; gap: 6px; }
+  .title-bar { height: 9px; width: 82%; margin: 0 auto; background: var(--foreground); opacity: .75; border-radius: 1px; }
+  .title-bar.two { height: 7px; width: 58%; }
+  .authors { height: 3px; width: 46%; margin: 2px auto 8px; background: var(--muted-foreground); opacity: .7; }
+  .abstract { border-left: 2px solid var(--accent); padding-left: 6px; }
+  .ln { height: 2.5px; background: var(--muted-foreground); opacity: .35; border-radius: 1px; margin-bottom: 3px; }
+  .ln.s { width: 62%; }
+  .h { height: 4px; width: 34%; background: var(--accent); opacity: .85; border-radius: 1px; margin: 7px 0 4px; }
+  .fig { border: 1px solid var(--border); border-radius: 2px; height: 58px; display: flex; align-items: center;
+         justify-content: center; color: var(--muted-foreground); font-size: 9px; background: var(--accent);
+         opacity: .10; }
+  .cap { height: 2px; width: 88%; background: var(--muted-foreground); opacity: .5; margin-top: 3px; border-radius: 1px; }
+  .tab-cap { height: 2px; width: 70%; background: var(--muted-foreground); opacity: .6; margin-bottom: 3px; border-radius: 1px; }
+  .tab { border-top: 1.5px solid var(--foreground); border-bottom: 1.5px solid var(--foreground);
+         height: 34px; position: relative; }
+  .tab::after { content: ''; position: absolute; left: 0; right: 0; top: 45%; border-top: 1px solid var(--border); }
+  .refs { margin-top: auto; }
+  .callout { position: absolute; font-size: 10.5px; color: var(--accent); white-space: nowrap; }
+  .legend { display: flex; flex-direction: column; gap: 14px; }
+  .card { border: 1px solid var(--border); border-radius: 8px; padding: 12px 14px; background: var(--card); }
+  .card h2 { font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted-foreground); margin: 0 0 8px; font-weight: 600; }
+  .row { display: flex; justify-content: space-between; gap: 12px; font-size: 13px; padding: 3px 0; }
+  .row b { font-variant-numeric: tabular-nums; }
+  .row span:first-child { color: var(--muted-foreground); }
+  .bar { display: flex; height: 26px; border-radius: 4px; overflow: hidden; margin-top: 6px; }
+  .bar div { display: flex; align-items: center; justify-content: center; font-size: 10px; color: var(--card); font-weight: 600; }
+  .b1 { background: #6b7280; } .b2 { background: #8b8f98; } .b3 { background: #0f766e; }
+  .b4 { background: #b45309; } .b5 { background: #7c3aed; } .b6 { background: #9ca3af; }
+  .b7 { background: #1f2937; }
+  .note { font-size: 11.5px; color: var(--muted-foreground); margin-top: 8px; line-height: 1.45; }
+  .rtl { direction: rtl; text-align: right; font-size: 12.5px; line-height: 1.7; }
+  .tight { margin: 0; padding-left: 16px; }
+  .tight li { font-size: 12.5px; line-height: 1.6; margin-bottom: 3px; }
+</style>
+</head>
+<body>
+<h1>Anatomy of a 2026 top-cited AI paper</h1>
+<div class="sub">Measured from 138 papers in the Artificial Intelligence subfield, ranked by citations (median 302, max 9,218). PyMuPDF geometry, not a style guide.</div>
+
+<div class="wrap">
+  <div>
+    <div class="page">
+      <div class="page-inner">
+        <div class="title-bar"></div>
+        <div class="title-bar two"></div>
+        <div class="authors"></div>
+        <div class="abstract">
+          <div class="ln"></div><div class="ln"></div><div class="ln"></div><div class="ln s"></div>
+        </div>
+        <div class="h"></div>
+        <div class="ln"></div><div class="ln"></div><div class="ln s"></div>
+        <div class="fig" style="height:72px">Figure 1</div>
+        <div class="cap"></div>
+        <div class="h"></div>
+        <div class="ln"></div><div class="ln s"></div>
+        <div class="tab-cap"></div>
+        <div class="tab"></div>
+        <div class="refs">
+          <div class="h" style="background:var(--foreground);opacity:.5"></div>
+          <div class="ln"></div><div class="ln"></div><div class="ln s"></div>
+        </div>
+      </div>
+    </div>
+    <div class="note">Letter page · 1.5 in side margins · 5.5 in text · 10 pt serif · ~94 chars/line · ~40 lines/page</div>
+  </div>
+
+  <div class="legend">
+    <div class="card">
+      <h2>Front matter</h2>
+      <div class="row"><span>Title centred</span><b>82%</b></div>
+      <div class="row"><span>Abstract length</span><b>176 words</b></div>
+      <div class="row"><span>Abstract starts at</span><b>35% of page height</b></div>
+      <div class="row"><span>Table of contents</span><b>4%</b></div>
+      <div class="row"><span>Keywords line</span><b>12%</b></div>
+      <div class="note">No TOC, no keywords. That is the norm, not an omission.</div>
+    </div>
+
+    <div class="card">
+      <h2>Floats</h2>
+      <div class="row"><span>Figures per paper</span><b>7</b></div>
+      <div class="row"><span>Tables per paper</span><b>5</b></div>
+      <div class="row"><span>Figure caption</span><b>below the graphic · 94%</b></div>
+      <div class="row"><span>Table caption</span><b>above the body · 80%</b></div>
+      <div class="row"><span>Placed inline in the flow</span><b>66% / 77%</b></div>
+      <div class="row"><span>Caption length</span><b>22 w fig · 18 w tab</b></div>
+    </div>
+
+    <div class="card">
+      <h2>Body page budget</h2>
+      <div class="bar">
+        <div class="b1" style="width:13%">Intro 13</div>
+        <div class="b2" style="width:8%">RW 8</div>
+        <div class="b3" style="width:26%">Method 26</div>
+        <div class="b4" style="width:33%">Experiments 33</div>
+        <div class="b5" style="width:11%">Analysis 11</div>
+        <div class="b6" style="width:6%">Concl 2</div>
+        <div class="b7" style="width:3%"></div>
+      </div>
+      <div class="note">Experiments is the largest section in the most-cited papers. If your introduction is the longest, the shape is wrong.</div>
+    </div>
+
+    <div class="card">
+      <h2>Whole document</h2>
+      <div class="bar" style="height:22px">
+        <div class="b3" style="width:47%">body ~11 pages</div>
+        <div class="b1" style="width:3%" title="conclusion"></div>
+        <div class="b7" style="width:27%">references 73</div>
+        <div class="b2" style="width:26%">appendix 26%</div>
+      </div>
+      <div class="note">References begin halfway through the PDF (median 47%). Total median 30 pages — the tail is references + appendix, not body text.</div>
+    </div>
+
+    <div class="card rtl">
+      <h2 style="text-align:right">خلاصه</h2>
+      یک‌ستونه، Letter، فونت سریف ۱۰، عرض متن ۵.۵ اینچ، ~۴۰ خط در صفحه. بدنه ~۱۱ صفحه تا منابع؛ کل فایل ~۳۰ صفحه.
+      اسکلت: چکیده (~۱۷۶ کلمه) ← مقدمه ← کارهای مرتبط ← روش ← آزمایش ← تحلیل ← نتیجه ← محدودیت‌ها ← منابع ← اپندیکس.
+      ~۷ شکل با زیرنویس زیر شکل و ~۵ جدول با عنوان بالای جدول، همه داخل متن و نزدیک اولین ارجاع.
+      فهرست مطالب و کلیدواژه ندارد.
+    </div>
+  </div>
+</div>
+</body>
+</html>

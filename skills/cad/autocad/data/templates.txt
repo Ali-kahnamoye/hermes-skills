@@ -1,0 +1,18 @@
+SheetSets/Architectural Imperial.dwt
+SheetSets/Architectural Metric.dwt
+SheetSets/Civil Imperial.dwt
+SheetSets/Civil Metric.dwt
+SheetSets/Manufacturing Imperial.dwt
+SheetSets/Manufacturing Metric.dwt
+Tutorial-iArch.dwt
+Tutorial-iMfg.dwt
+Tutorial-mArch.dwt
+Tutorial-mMfg.dwt
+acad -Named Plot Styles.dwt
+acad -Named Plot Styles3D.dwt
+acad.dwt
+acad3D.dwt
+acadISO -Named Plot Styles.dwt
+acadISO -Named Plot Styles3D.dwt
+acadiso.dwt
+acadiso3D.dwt

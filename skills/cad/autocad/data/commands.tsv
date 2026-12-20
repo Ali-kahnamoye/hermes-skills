@@ -1,0 +1,999 @@
+command	name	description	category	aliases	scriptable	hyphen_variant	status	notes	console
+3DALIGN	3D Align	Aligns objects with other objects in 2D and 3D	3D Basics - Modify	3AL					
+3DARRAY	3D Array	Creates a 3D matrix of objects in a rectangular or polar arrangement	3D Basics - Modify	3A					
+3DCLIP	3D Adjust Clip Planes	Starts 3DORBIT and opens the Adjust Clipping Planes window	Uncategorized						1
+3DCONFIG	Visual Styles, Tuning Dialog	Sets options that affect 3D display performance	Uncategorized						
+3DCORBIT	3D Continuous Orbit	Rotates the view in 3D space with continuous motion	View - Navigate 2D						1
+3DDISTANCE	3D Adjust Distance	Starts the 3DORBIT command and makes objects appear closer or farther away	Menu: &Camera						1
+3DDWF	3DDWF	Launches 3D DWF Publish Interface	Output - Export to DWF/PDF 3D						1
+3DEDITBAR	Surface CV Edit Bar	Adds and edits control vertices on a NURBS surface or spline	Surface - Control Vertices						1
+3DFACE	Modeling, Meshes, 3D Face	Creates a three-sided or four-sided surface in 3D space	Menu: &Meshes	3F					1
+3DFLY	3D Fly	Changes the 3D view in a drawing interactively to create the appearance of flying around the model	Render - Animations						1
+3DFORBIT	3D Free Orbit	Rotates the view in 3D space without constraining roll	View - Navigate 2D						1
+3DMESH	Modeling, Meshes, 3D Mesh	Creates a free-form polygon mesh	Uncategorized						1
+3DMOVE	3D Move	In a 3D view, displays the 3D Move gizmo to aid in moving 3D objects a specified distance in a specified direction	Modify	3M					1
+3DORBIT	3D Constrained Orbit	Rotates the view in 3D space, but constrained to horizontal and vertical orbit only	View - Navigate 2D	3DO ORBIT					1
+3DORBITTRANSPARENT	Transparent Orbit		Uncategorized						1
+3DOSNAP	3D Osnap Settings...	Sets running 3D object snap modes	Menu: &3D Osnap						1
+3DPAN	3D Pan	Starts the 3DORBIT command and enables you to drag the view horizontally and vertically	Uncategorized						1
+3DPOLY	3D Polyline	Creates a 3D polyline	Draw	3P					1
+3DPRINT	Publish, Print Studio	Sends solid objects and watertight meshes to Autodesk Print Studio (available only for 64-bit systems).	Output - 3D Print	3DP 3DPLOT RAPIDPROTOTYPE					
+3DPRINTSERVICE	Publish, Send to 3D Print Service	Sends solid objects and watertight meshes to a 3D print service	Output - 3D Print						
+3DROTATE	3D Rotate	In a 3D view, displays the 3D Rotate gizmo to aid in revolving 3D objects around a base point	Modify	3R					1
+3DSCALE	3D Scale	In a 3D view, displays the 3D Scale gizmo to aid in scaling 3D objects	Modify	3S					1
+3DSIN	3D Studio...	Imports an Autodesk 3ds MAX (3DS) file	Menu: &Insert						
+3DSWIVEL	3D Swivel	Starts the 3DSWIVEL command and simulates the effect of turning the camera	Coordination Model - Display						1
+3DSWIVELTRANSPARENT	Transparent Swivel		Uncategorized						1
+3DWALK	3D Walk	Changes the 3D view in a drawing interactively to create the appearance of walking through the model	Coordination Model - Display	3DNAVIGATE 3DW					1
+3DWALKTRANSPARENT	Transparent Walk		Uncategorized						
+3DZOOM	3D Zoom	Starts the 3DORBIT command and allows you to zoom in and out on the view	Uncategorized						1
+ABOUT	About	Displays information about this product	Menu: &Help		NO	None	Present	Opens About dialog; requires dismissal; no scripting use	1
+ACAD_COLORDLG	ColorDlg		Uncategorized						
+ACCESS_SUBCTR	Create Support Request	Connects to the Subscription Center and provides self-paced, interactive lessons to subscription customers	Uncategorized						1
+ACET-LOAD-EXPRESSTOOLS	About Express Tools	Displays Help for the AutoCAD Express Tools	Express Tools						
+ACISIN	ACIS File...	Imports an ACIS (SAT) file and creates 3D solid, body, or region objects	Menu: &Insert		FILEDIA=0	None	Present	Set FILEDIA 0 before command to use a command-line filename instead of a dialog	1
+ACISOUT		Exports solid objects to an ACIS file	Uncategorized		FILEDIA=0	None	Present	Set FILEDIA 0 before command	1
+ACTIVITYINSIGHTSCLOSE		Closes the Activity Insights panel	Uncategorized	AICLOSE DWGHISTORYCLOSE	YES	None	Present (2024+)		
+ACTIVITYINSIGHTSOPEN	Activity Insights	Open the Activity Insights palette.	Uncategorized	AIOPEN DWGHISTORY	NO	None	Present (2024+)	Shows who accessed and edited the drawing (Autodesk cloud feature)	
+ACTIVITYINSIGHTSSTARTPAGEOPEN	Activity Insights StartPage	Open the Activity Insights palette on the StartPage.	Uncategorized						
+ACTRECORD	Action Recorder, Record	Creates an action macro	Menu: Ac&tion Recorder	ARR	YES	None	Present (2009+)	Records user actions as reusable macros	
+ACTSTOP	Action Recorder, Stop	Stops the recording or playback of an action macro	Menu: Ac&tion Recorder	ARS	YES	None	Present (2009+)		
+ADCCLOSE	Closes Design Center	Closes Design Center	Uncategorized		YES	None	Present	DesignCenter still available as a palette	
+ADCENTER	DesignCenter	Manages and inserts content such as blocks, xrefs, and hatch patterns	Menu: Palettes	ADC ADCENTER CONTENT DC DCENTER	NO	None	Present	Opens DesignCenter palette; interactive only	
+ADCNAVIGATE		Directs DesignCenter to a specified path	Uncategorized		YES	None	Present	Takes a path as a command-line argument	
+ADD	Add		Uncategorized						
+ADDPLWIZ	Add Plotter...	Adds and configures plotters	Menu: Wi&zards						
+ADDSELECTED	Add Selected	Starts a draw command based on the object type of the selected object.	Menu: Edit Menu						
+ADJUST	Adjust	Adjust the fade, contrast, brightness and monochrome settings of an image or underlay (DWF, DWFx, PDF, or DGN)	Insert - Reference						
+AIDIMFLIPARROW	Dimension, Flip Arrow	Flips the dimension arrow to the adjacent side of an extension line	Uncategorized						1
+AIDIMPREC	Dimension Precision	Change the dimension precision	Menu: P&recision						1
+AIDIMSTYLE	Dim Style, MRU1	Saves the properties of the selected dimension as a new dimension style	Menu: &Dimension Style						1
+AIDIMTEXTMOVE	Dimension, Text, Move text alone	Move dimension text alone	Menu: Te&xt position						1
+AIOBJECTSCALEADD	Annotation Scale	Adds an annotation scale to the selected annotative objects	Uncategorized						
+AI_BROWSE	Autodesk User Group International	Starts a web browser and displays user group information	Menu: Additional &Resources						
+AI_CUSTOM_SAFE	Online Developer Center	Starts a web browser and displays links to product-specific customization information	Menu: Additional &Resources						
+AI_DESELECT	Deselect All	Removes all objects from the selection set	Menu: Edit Menu						
+AI_DIM_TEXTABOVE	Dimension, Text, Above dim line	Move dimension text above dimension line	Menu: Te&xt position						
+AI_DIM_TEXTCENTER	Dimension, Text, Centered	Moves dimension text to center position	Menu: Te&xt position						
+AI_DIM_TEXTHOME	Dimension, Text, Home text	Move dimension text back to its default position	Menu: Te&xt position						
+AI_DOWNLOAD_OFFLINEHELP	Download Offline Help		Menu: &Help						
+AI_EDITCUSTFILE	Customize, Edit AutoCorrect List	Opens the Program Parameters (PGP) text file that defines command abbreviations	Manage - Customization						
+AI_PRODUCT_SUPPORT_SAFE	Support Knowledge Base	Starts a web browser and displays product support information	Menu: Additional &Resources						
+AI_ROOTMENUS	AutoCAD		Uncategorized						
+AI_SELALL	Select All	Selects all objects in either model space or the current layout, except those objects on frozen or on locked layers	Utilities						
+AI_SEND_FEEDBACK	Send Feedback	Submit feedback to us through Autodesk.com	Menu: &Help						
+AI_TILEDVP	Tiled Viewports, Four:  Equal		View - Viewports						
+AI_TILEDVP_CHK	Layout		Uncategorized						
+AI_TRAINING_SAFE	Online Training Resources	Starts a web browser and displays links related to training for this product	Menu: Additional &Resources						
+ALIASEDIT	Command Alias Editor...	Launches an editor for aliases stored in the acad.pgp file	Express Tools						
+ALIGN	Align	Aligns objects with other objects in 2D and 3D	Modify	AL	YES	None	Present		
+ALIGNSPACE	Align Space	Aligns model space objects in different viewports with each other or with objects in paper space	Express Tools						
+ALL	All	Selects all objects on thawed layers	Uncategorized						
+ANALYSISCURVATURE	Analysis Curvature	Displays a color gradient onto surface parts so that you can evaluate the high and low areas of curvature	3D Tools - Surfaces	CURVATUREANALYSIS					
+ANALYSISDRAFT	Analysis Draft	Displays a color gradient onto surfaces so that you evaluate if a model has adequate draft between a part and its mold	3D Tools - Surfaces						
+ANALYSISOPTIONS	Analysis Options	Displays the Analysis Options dialog box	3D Tools - Surfaces						
+ANALYSISZEBRA	Analysis Zebra	Projects parallel lines onto a model to help you analyze surface continuity	3D Tools - Surfaces	ZEBRA					
+ANIPATH	Animation Motion Path	Saves an animation file of a camera moving or panning in a 3D model	Render - Animations						
+ANNOALLVISIBLE	View, AllScale	Show current scale only	Menu: Show Annotat&ive Objects						1
+ANNORESET	Synchronize Multiple-scale Positions	Resets the locations of all alternate scale representations of the selected annotative objects	Annotate - Annotation Scaling						
+APERTURE		Controls size of the object snap target box	Uncategorized		YES	None	Present	Prompts on the command line	1
+APPINT	App Int	Snaps to the apparent intersection of two objects	Menu: &Object Snap Cursor Menu						
+APPLOAD	Appload	Loads and unloads applications and defines which applications to load at startup	Manage - Applications	AP	NO	None	Present	Always opens Load/Unload Applications dialog	
+ARC	Arc	Creates an arc (3-point, center/start/end, start/center/end, start/end/angle, radius, chord, length, Continue)	Draw	A	YES	None	Present		1
+ARCTEXT	Arc-Aligned Text	Creates text following a selected arc	Express Tools						
+AREA	Area:	Calculates area and perimeter of objects or areas	Uncategorized	AA	YES	None	Present	MEASUREGEOM (2010+) is an enhanced replacement; AREA still works	1
+ARRAY	Array	Creates multiple copies of objects in a pattern	3D Basics - Modify	AR	HYPHEN	-ARRAY	CHANGED 2012	Pre-2012: command line. 2012+: opens ribbon/dialog. Use -ARRAY for scripts. Now has Rectangular, Polar, and Path types. 3DARRAY was removed and folded in.	1
+ARRAYCLASSIC		Creates non-associative rectangular/polar arrays through the classic dialog	Modify						
+ARRAYCLOSE	ArrayEditClose Discard	Discards changes made to an array's source objects and exits the array editing state.	Associative Array Edit						
+ARRAYEDIT	Array Align Items	Maintains current item spacing when the path is edited, or when the number of items is edited through grips or the Properties palette.	Modify						
+ARRAYPATH	Path Array	Evenly distributes object copies along a path or a portion of a path.	Modify						
+ARRAYPOLAR	Polar Array	Evenly distributes object copies in a circular pattern around a center point or axis of rotation.	Modify						
+ARRAYRECT	Rectangular Array	Distributes object copies into any combination of rows, columns, and levels.	Modify						
+ARX	Arx	Loads, unloads, and provides information about ObjectARX applications	Uncategorized		YES	None	Present		1
+ASSISTANTOPEN	Autodesk Assistant	Open the Autodesk Assistant palette.	Uncategorized	ASOPEN					
+ATTACH	Attach	Inserts references to external files such as other drawings, raster images, and underlays.	Insert - Reference						
+ATTDEF	Attdef	Creates an attribute definition for storing data in a block	Block	ATT DDATTDEF	HYPHEN	-ATTDEF	Present	Attribute Definition dialog by default; -ATTDEF uses the command line	1
+ATTDISP	Attdisp	Restores the original visibility settings for all attributes in a drawing	Menu: &Attribute Display		YES	None	Present		1
+ATTEDIT	-Attedit	Changes attribute information	Uncategorized	ATE DDATTE	HYPHEN	-ATTEDIT	Present	Opens attribute edit dialog; -ATTEDIT uses the command line	1
+ATTEXT	Extract Attribute	Extracts attribute data, informational text associated with a block, into a file	Uncategorized	DDATTEXT	HYPHEN	-ATTEXT	Present (deprecated)	Superseded by DATAEXTRACTION (2008+); still works in most versions	1
+ATTIN	Import Attribute Information	Inserts attribute information into the drawing	Express Tools						
+ATTIPEDIT	ATTIPEDIT		Uncategorized	ATI					
+ATTOUT	Export Attribute Information	Extracts attribute information from the drawing	Express Tools						
+ATTREDEF		Redefines a block and updates associated attributes	Uncategorized		YES	None	Present		
+ATTSYNC	Synchronize Attributes	Updates block references with new and changed attributes from a specified block definition	Block						
+AUDIT	Audit	Evaluates the integrity of a drawing and corrects some errors	Manage - Cleanup		YES	None	Present	Core maintenance command; works perfectly in Hurricane scripts	1
+AUDITCTL	Auditct:		Uncategorized						1
+AUTOCONSTRAIN	AutoConstrain	Applies multiple geometric constraints to the selected objects	Parametric - Geometric						
+AUTOPUBLISH	Publish Drawing	Publishes drawings to DWF, DWFx, or PDF files automatically to a specified location	Uncategorized						1
+AUTOSNAP	Toggle Polar Mode		Uncategorized						1
+BACTION	Action	Action	Uncategorized	AC					
+BACTIONBAR	Hide All Actions	Displays action bars for selected parameter objects	Block Editor - Action Parameters						
+BACTIONTOOL	Block Action, Array	Adds a polar stretch action to the block definition	Block Editor - Action Parameters						
+BASE	Base Point	Sets the insertion base point for the current drawing	Block		YES	None	Present		1
+BATTMAN	Attribute, Block Attribute Manager...	Manages the attributes for a selected block definition	Block						
+BC	Bot Cent		Uncategorized						
+BCLOSE	Close	Exit Block Editor and Return to Drawing	Block Editor - Close	BC					
+BCONSTRUCTION	Construction Geometry	Converts objects to construction geometry	Block Editor - Manage						
+BCONVERT		Converts selected objects into a block definition	Uncategorized		HYPHEN	-BCONVERT	Present (2025+)	Smart Block conversion; use -BCONVERT for command-line scripting	
+BCPARAMETER	Block Constraint Parameter, Aligned	Constrains the length of a line, or the distance between two lines, a point on an object and a line, or two points on different objects	Block Editor - Dimensional	CPARAM					
+BDETECT	Detect and Convert	Identifies objects in the drawing that can be converted into blocks.	Block	DETECT	NO	None	Present (2026+)	Replaces and enhances the 2025 DETECT command	
+BEDIT	Block Editor	Opens the block definition in the Block Editor	Block	BE	NO	None	Present (2006+)	Block Editor environment; interactive only	
+BESETTINGS	Block Editor, Settings	Manages Block Editor settings	Block Editor - Manage						
+BEXTEND	Extend to Nested Objects	Extends to objects nested in blocks and external references	Express Tools						
+BHATCH	Hatch...	Fills an enclosed area or selected objects with a hatch pattern or fill	Uncategorized		HYPHEN	-HATCH	ALIAS for HATCH	BHATCH is now an alias for HATCH. Use -HATCH for command-line scripting.	1
+BIND		Binds xref names/definitions into the current drawing	Insert - Reference						
+BL	Bot Left		Uncategorized						
+BLEND	Blend Curves	Creates a tangent or smooth spline between the endpoints of two open curves	Modify						1
+BLOCK	Block	Creates a block definition from selected objects	Block	ACADBLOCKDIALOG B BMAKE BMOD	HYPHEN	-BLOCK	Present	-BLOCK uses the command line; main BLOCK command opens the Block Definition dialog	1
+BLOCKICON	Update Block Icons	Generates preview images for blocks displayed in DesignCenter	Menu: Drawing &Utilities		YES	None	Present	Mostly irrelevant for modern drawings	
+BLOCKREPLACE	Replace block with another block	Replaces all inserts of one block with inserts of another	Express Tools						
+BLOCKSPALETTE	Blocks	Opens or closes the Blocks palette	Menu: Palettes		NO	None	Present (2020+)	New Blocks palette replaced the INSERT dialog. Use -INSERT or CLASSICINSERT for scripting.	
+BLOCKSPALETTECLOSE	Close Blocks Palette	Closes the Blocks palette	Uncategorized		YES	None	Present (2020+)		
+BLOCKTOXREF	Convert block to xref	Converts a specified block and all of its inserts to an xref	Express Tools						
+BMPOUT	Save to BMP	Saves selected objects to a file in device-independent bitmap format	Uncategorized		FILEDIA=0	None	Present	Opens file save dialog; FILEDIA 0 allows command-line filename	
+BOUNDARY	Boundar:	Creates a region or a polyline from an enclosed area	Draw	BO BPOLY	HYPHEN	-BOUNDARY	Present	-BOUNDARY provides command-line prompts	1
+BOX	Box	Creates a 3D solid box	Modeling		YES	None	Present		1
+BPARAMETER	Block Parameter, Alignment	Adds an alignment parameter to the block definition	Block Editor - Action Parameters	PARAM					
+BR	Bot Rght		Uncategorized						
+BREAK	Break	Breaks the selected object between two points	Modify	BR	YES	None	Present		1
+BREAKATPOINT	Break at Point	Breaks the selected object at a single point	Modify						
+BREAKLINE	Break-line Symbol	Creates polylines and inserts break-line symbol	Express Tools						
+BREPLACE	Replace	Replaces an existing block with a specified block.	Block		HYPHEN	-BREPLACE	Present (2024+)	-BREPLACE is the command-line version; useful for batch block replacement in Hurricane scripts	
+BSAVE	Save	Save Block Definition	Block Editor - Open/Save	BS					
+BSAVEAS	Save Block As	Saves a copy of the block definition under a new name	Block Editor - Open/Save						
+BSEARCH	Search and Convert	Identifies matching instances of an object to convert to blocks.	Block	BCONVERT	HYPHEN	-BSEARCH	Present (2026+)	Smart block conversion from selected geometry	
+BTABLE	Block Table	Creates a Block Properties table and grip	Block Editor - Dimensional						
+BTESTBLOCK	Test Block	Opens a window to test the block	Block Editor - Open/Save						
+BTRIM	Trim to Nested Objects	Trims to objects nested in blocks and external references	Express Tools						
+BURST	Explode Attributes to Text	Explodes block and converts attributes to text	Express Tools						
+BVHIDE	Make Invisible	Makes objects invisible for the current visibility state or all visibility states	Uncategorized						
+BVMODE	Visibility Mode	Controls how objects that are made invisible for the current visibility state are displayed in the Block Editor	Uncategorized						1
+BVSHOW	Make Visible	Makes objects visible for the current visibility state or all visibility states	Uncategorized						
+BVSTATE	Visibility States	Creates, sets, or deletes a visibility state in a dynamic block	Uncategorized	BVS					
+CA	Camera		Uncategorized						
+CAL	Calibrat	Evaluates mathematical and geometric expressions	Uncategorized		YES	None	Present		
+CAMERA	Create Camera	Creates a camera object in model space	Render - Camera	CAM	YES	None	Present	Sets camera via command-line prompts and 3D gizmo	
+CAMERADISPLAY	Camera Display	Shows or hides the camera objects in the drawing	Menu: Disp&lay						1
+CDORDER	DrawOrder by color	Arranges draw order of objects based on color	Express Tools						
+CE	Center		Uncategorized						
+CEN	Snap, Center	Snaps to the center of an arc, circle, ellipse, or elliptical arc	Menu: &Object Snap Cursor Menu						
+CENTER	TABLET4_center		Uncategorized						1
+CENTERDISASSOCIATE	Center Disassociate	Removes associativity of center marks or centerlines from objects they define.	Uncategorized						
+CENTERLINE	Centerline	Creates centerline geometry of a specified linetype in association with selected lines and polylines.	Annotate - Centerlines	CL					
+CENTERMARK	Center Mark	Creates an associative, cross-shaped mark at the center of a selected circle, arc, or polygonal arc.	Annotate - Centerlines	CM					
+CENTERREASSOCIATE	Center Reassociate	Associates or reassociates a center mark or centerline object to selected objects.	Uncategorized						
+CENTERRESET	Center Reset	Resets the centerlines to the current value specified in the CENTEREXE system variable.	Uncategorized						
+CETRANSPARENCY	Transparency	Sets the current transparency	Menu: F&ormat						1
+CFG	Config		Uncategorized						
+CHAMFER	Chamfer	Bevels the edges of objects	Modify	CHA	YES	None	Present		1
+CHAMFEREDGE	Chamfer Edge	Bevels the edges of solid objects	3D Basics - Edit						1
+CHANGE	Change	Controls properties of existing objects	Uncategorized	-CH	YES	None	Present	Legacy command; CHPROP and PROPERTIES are preferred	1
+CHECKSTANDARDS	CAD Standards, Check...	Checks the current drawing for standards violations	Manage - CAD Standards	CHK	NO	None	Present (2004+)	CAD Standards checking dialog	
+CHPROP	Chprop	Controls properties of existing objects	Uncategorized		YES	None	Present		1
+CHSPACE	Change Space	Moves objects between model space and paper space	Modify						
+CHURLS	Change URLs	Modifies URL addresses	Express Tools						
+CIRCLE	Circle	Creates a circle (center + radius/diameter, 3P, 2P, TTR, DOR)	Draw	C	YES	None	Present		1
+CIRCLERAD	CopyRad:		Uncategorized						1
+CL	Clip		Uncategorized						
+CLASSICGROUP	Group Manager	Displays group dialog to manage named groups	Groups						1
+CLASSICINSERT	Insert Block - Classic	Inserts a block or a drawing into the current drawing	Uncategorized	DDINSERT	NO	None	Present (2020+)	Restores the AutoCAD 2019 INSERT dialog. Use -INSERT for scripting.	
+CLASSICLAYER	Layer Properties Manager	Opens the legacy Layer Properties Manager	Uncategorized						
+CLASSICXREF	XREF	Manages referenced drawing files in the current drawing	Uncategorized						1
+CLEANSCREENON	Clean Screen	Toggles clean screen mode on and off	Menu: &Tools						1
+CLIP	Clip	Clip a block, externally referenced file, or viewport to a specified boundary	Insert - Reference						
+CLIPIT	Extended Clip	Adds arc, circle, and polyline capability to XCLIP	Express Tools						
+CLOSE	Close	Closes the current drawing	Menu: &File		YES	None	Present	May prompt to save if there are unsaved changes; precede with QSAVE in scripts	1
+CLOSEALL	Close All	Closes all open drawings	Express Tools						1
+CLOSEALLOTHER	Close All Other		Uncategorized						1
+COLOR	Color	Sets the color for new objects	Menu: F&ormat	COL COLOUR DDCOLOR	HYPHEN	-COLOR	Present	-COLOR accepts a color number or name on the command line (e.g. -COLOR 3 or -COLOR Red)	1
+COMMANDLINE	Command Line	Displays or hides the Command Line window	Menu: &Tools	CLI					
+COMMANDLINEHIDE	Hide Command Line	Hides the Command Line window	Uncategorized						
+COMMANDMACROS	Command Macros	Open the Command Macros palette.	Uncategorized						
+COMPARE	DWG Compare	Allows you to highlight the differences between two revisions of the same drawing or different drawings	Collaborate - DWG Compare						
+COMPARECLOSE		Closes the DWG Compare session	Uncategorized		YES	None	Present (2020+)		
+COMPAREEXPORT		Exports DWG Compare results to a new drawing	Uncategorized		NO	None	Present (2020+)		
+COMPAREIMPORT		Imports a drawing for DWG Compare	Uncategorized		NO	None	Present (2020+)		
+COMPARETOGGLEREFERENCE		Toggles the display of the reference drawing in DWG Compare	Uncategorized		YES	None	Present (2020+)		
+CONE	Cone	Creates a 3D solid cone	Modeling		YES	None	Present		1
+CONFIG	Config		Uncategorized						
+CONSTRAINTBAR	Hide All Geometric Constraints	Displays or hides geometric constraints for selected objects	Parametric - Geometric	CBAR					
+CONSTRAINTINFER	Toggles Infer Constraints		Uncategorized						1
+CONSTRAINTNAMEFORMAT	Name	Display name and expression for dimensional constraints	Menu: Dimension Name Format						1
+CONSTRAINTSETTINGS	Constraint Settings, Dimensional	Opens the Constraint Settings dialog to the Geometric tab.	Parametric - Geometric	CSETTINGS					
+CONVERT		Optimizes 2D polylines and hatches from Release 13 or earlier	Uncategorized		YES	None	Present (legacy)	Largely irrelevant for modern drawings	1
+CONVTOMESH		Converts 3D objects to mesh objects	Mesh						
+CONVTONURBS	Convert to NURBS	Converts a surface, solid, or mesh to a NURBS surface	Surface - Control Vertices						1
+CONVTOSOLID	Convert to Faceted Solid	Converts meshes and objects with thickness to faceted 3D solids	Solid Editing						1
+CONVTOSURFACE	Convert to Faceted Surface	Converts meshes and objects with thickness to faceted surfaces	Solid Editing						1
+COORDS	Toggle Coords		Uncategorized						1
+COPY	Copy	Copies objects a specified distance in a specified direction	Modify	CO CP	YES	None	Present		1
+COPYBASE	Copy with Base Point	Copies selected objects to the Clipboard along with a specified base point	Clipboard		YES	None	Present		1
+COPYCLIP	Copy	Copies selected objects to the Clipboard	Clipboard		YES	None	Present		1
+COPYFROMTRACE		Copies objects from a Trace into the current drawing	Uncategorized		YES	None	Present (2024+)		
+COPYHIST		Copies command line history to the Clipboard	Uncategorized		YES	None	Present		1
+COPYLINK	Copy Link	Copies the current view to the Clipboard for linking to other OLE applications	Menu: &Edit		YES	None	Present		1
+COPYM	Multiple Copy	Copies objects multiple times with options to repeat, divide, measure, and array	Express Tools						
+COPYTOLAYER	Layer, Copy Objects to New Layer	Copies one or more objects to another layer	Layers						
+COUNT	Count	count selected objects	Menu: Default Menu						
+COUNTLIST	Count...	Count palette	Uncategorized						
+CP	Cpolygon		Uncategorized						
+CUI	Customize, Interface...	Manages customized user interface elements in the product	Manage - Customization						
+CUIEXPORT	Customize, Export Customizations...	Exports customized settings from the main CUI file to an enterprise or partial CUI file	Manage - Customization						
+CUIIMPORT	Customize, Import Customizations...	Imports customized settings from an enterprise or partial CUI file to the main CUI file	Manage - Customization						
+CUILOAD	Cuiload		Uncategorized						
+CUIUNLOAD	Unload CUI	Unloads a CUIx file	Uncategorized						
+CURVATURE		Applies curvature analysis to a surface	Surface						
+CUSTOMIZE	Customize, Tool Palettes...	Customizes tool palettes and tool palette groups	Manage - Customization						
+CUTBASE	Cut with Base Point	Copies selected objects to the Clipboard along with a specified base point and removes them from the drawing	Clipboard						1
+CUTCLIP	Cut	Copies selected objects to the Clipboard and removes them from the drawing	Clipboard		YES	None	Present		1
+CVADD	Surface CV - Add	Adds control vertices to a NURBS surface or spline	Surface - Control Vertices	INSERTCONTROLPOINT					1
+CVHIDE	Surface CV - Hide	Hides the control vertices for NURBS surfaces or splines	Surface - Control Vertices	POINTOFF					1
+CVPORT	Parallel Projection	Turns on and off a preset level of transparency for 3D solids and surfaces	Menu: $(if,$(and,$(eq,$(getvar,tilemode),0),$(eq,$(getvar,cvport),1)),~,)Visual &Styles						1
+CVREBUILD	Surface CV - Rebuilt	Allows you to rebuild the control vertices of a NURBS surface or spline	Surface - Control Vertices	REBUILD					1
+CVREMOVE	Surface CV - Remove	Removes control vertices from a NURBS surface or spline	Surface - Control Vertices	REMOVECONTROLPOINT					1
+CVSHOW	Surface CV - Show	Displays the control vertices of a NURBS surface or spline	Surface - Control Vertices	POINTON					1
+CYLINDER	Cylinder	Creates a 3D solid cylinder	Modeling	CYL	YES	None	Present		1
+DARRAY	3Darray		Uncategorized						
+DATAEXTRACTION	Data Extraction...	Extracts drawing data and merges data from an external source to a data extraction table or external file	Annotate - Tables	DX	NO	None	Present (2008+)	Data Extraction wizard; replaces ATTEXT for modern workflows	
+DATALINK	Data Link Manager	Displays the Data Link Manager	Annotate - Tables	DL					
+DATALINKUPDATE	Update Data Links	Updates linked data from an external data file to a table in the current drawing	Annotate - Tables	DLU					
+DBLIST		Lists database information for each object in the drawing	Uncategorized		YES	None	Present	Outputs to the command line / text window	1
+DCDISPLAY	Hide All Dynamic Constraints	Displays or hides dynamic dimensional constraints for selected objects	Parametric - Dimensional						
+DCLINEAR	Dimensional Constraint, Linear	Constrains the horizontal or vertical distance between points	Parametric - Dimensional						
+DDEDIT		Edits text and attribute definitions	Uncategorized		NO	None	CHANGED ~2016	Replaced by TEXTEDIT in newer versions; opens the in-place text editor	
+DDPTYPE		Specifies the display mode and size of point objects	Uncategorized		NO	None	Present	No hyphen variant; dialog only. PTYPE is an alternative (also dialog-based).	
+DDVPOINT		Sets the 3D viewing direction	Uncategorized		NO	None	CHANGED ~2006	Largely replaced by ViewCube and 3DORBIT; dialog only	
+DE	Delta		Uncategorized						
+DEFAULTLIGHTING	Default Lighting	Turns on and off default lighting in place of other lighting	Uncategorized						1
+DELAY	Delay	Provides a timed pause within a script	Uncategorized		YES	None	Present	Essential script command for pacing operations	1
+DELCONSTRAINT	Delete Constraints	Removes all constraints from the selected objects	Parametric - Manage	DELCON					
+DELETE	Delete		Uncategorized						
+DESKTOPANALYTICS	Desktop Analytics...	Displays the Desktop Analytics dialog	Menu: &Help						
+DETECT		Smart Block detection, Tech Preview in 2025, renamed BDETECT in 2026	Uncategorized		NO	None	Present (2025)	Renamed to BDETECT in AutoCAD 2026	
+DETECTCLOSE		Closes the Smart Block detection panel	Uncategorized		YES	None	Present (2025+)		
+DETECTCONVERT		Converts detected Smart Block candidates	Uncategorized		YES	None	Present (2025+)		
+DETECTPALETTE	DetectPalette	Opens the Detection palette.	Uncategorized						
+DFACE	3Dface		Uncategorized						
+DGNATTACH	DGN Underlay...	Inserts a reference to a DGN file as an underlay	Menu: &Insert						
+DGNCLIP	DGN Clip...	Clips the display of a selected DGN underlay to a specified boundary	DGN Underlay - Clipping						
+DGNIMPORT	Import DGN file	Imports data from a DGN file into the current drawing as AutoCAD objects.	Insert - Import						
+DGNLAYERS	DGN Layers...	Controls the display of layers in a DGN underlay	Menu: DGN Underlay Menu						
+DGNOSNAP	DGN Object Snap	Enable snapping to objects in a DGN underlay	Menu: DGN Underlay Menu						1
+DIM	Dim	Creates multiple types of dimensions within a single command session.	Annotation		YES	None	Present	Legacy dim mode; individual DIM* commands are preferred	1
+DIMALIGNED	DimAlin:	Creates an aligned linear dimension	Annotation	DAL DIMALI	YES	None	Present		1
+DIMANGULAR	DimAngl:	Creates an angular dimension	Annotation	DAN DIMANG	YES	None	Present		1
+DIMARC	Arc Len	Creates an arc length dimension	Annotation	DAR					1
+DIMBASELINE	Dimension, Baseline	Continues a linear, angular, or ordinate dimension from the baseline of the previous or selected dimension	Annotate - Dimensions	DBA DIMBASE	YES	None	Present		1
+DIMBREAK	Dimension, Dimbreak	Breaks or restores dimension and extension lines where they cross other objects	Annotate - Dimensions						1
+DIMCENTER	Center	Creates the center mark or the centerlines of circles and arcs	Menu: Dime&nsion	DCE	YES	None	Present		1
+DIMCONSTRAINT	Dimensional Constraint, Aligned	Constrains the angle between line or polyline segments, the angle swept out by an arc or a polyline arc segment, or the angle between three points on objects	Parametric - Dimensional	DCON					
+DIMCONTINUE	Dimension, Continue	Creates a dimension that starts from an extension line of a previously created dimension	Annotate - Dimensions	DCO DIMCONT	YES	None	Present		1
+DIMDIAMETER	Dimension, Diameter	Creates a diameter dimension for a circle or an arc	Annotation	DDI DIMDIA	YES	None	Present		1
+DIMDISASSOCIATE	Removes associativity	Removes associativity from selected dimensions	Uncategorized	DDA					1
+DIMEDIT	DimEdit:	Makes the extension lines of linear dimensions oblique	Annotate - Dimensions	DED DIMED	YES	None	Present		1
+DIMEX	Dimstyle Export...	Saves dimension styles to a file	Express Tools						
+DIMIM	Dimstyle Import...	Imports dimension styles saved to a file using DIMEX	Express Tools						
+DIMINSPECT	Dimension, Diminspect	Adds or removes inspection information for a selected dimension	Annotate - Dimensions						1
+DIMJOGGED	Dimension, Jogged	Creates jogged dimensions for circles and arcs	Annotation	DJO JOG					1
+DIMJOGLINE	Dimension, Dimjogline	Adds or removes a jog line on a linear or aligned dimension	Annotate - Dimensions	DJL					1
+DIMLINEAR	DimLinr:	Creates a linear dimension	Annotation	DIMHORIZONTAL DIMLIN DIMROTATED DIMVERTICAL DLI	YES	None	Present		1
+DIMORDINATE	DimOrdin	Creates ordinate dimensions	Annotation	DIMORD DOR	YES	None	Present		1
+DIMOVERRIDE	DimOver:	Controls overrides of system variables used in selected dimensions	Annotate - Dimensions	DIMOVER DOV	YES	None	Present		1
+DIMRADIUS	Dimension, Radius	Creates a radius dimension for a circle or an arc	Annotation	DIMRAD DRA	YES	None	Present		1
+DIMREASSOC	Reset Dim Text Value	Re-associates dimensions	Express Tools						
+DIMREASSOCIATE	Dimension, Reassociate Dimensions	Associates or reassociates selected dimensions to objects or points on objects	Annotate - Dimensions	DRE					1
+DIMREGEN		Regenerates associative dimension geometry	Annotate - Dimensions						
+DIMSPACE	Dimension, Dimspace	Adjusts the spacing between linear dimensions or angular dimensions	Annotate - Dimensions						1
+DIMSTYLE	Ddim	Creates and modifies dimension styles	Annotation	D DDIM DIMSTY DST	HYPHEN	-DIMSTYLE	Present	-DIMSTYLE provides command-line dimension style management	1
+DIMTEDIT	DimTedt:	Moves and rotates dimension text and relocates the dimension line	Annotate - Dimensions	DIMTED	YES	None	Present		1
+DIST	Dist	Measures the distance and angle between two points	Uncategorized	DI	YES	None	Present	MEASUREGEOM (2010+) is an enhanced version; DIST still works	1
+DISTANTLIGHT	Light, New Distant Light	Creates a distant light	Render - Lights						
+DIVIDE	Divide	Creates evenly spaced point objects or blocks along the length or perimeter of an object	Draw	DIV	YES	None	Present		1
+DMESH	3Dmesh:		Uncategorized						
+DONUT	Donut	Creates a filled circle or a wide ring	Draw	DO DOUGHNUT	YES	None	Present		1
+DORBIT	3dorbit		Uncategorized						
+DPOLY	3Dpoly		Uncategorized						
+DRAGMODE		Controls how AutoCAD displays dragged objects	Uncategorized		YES	None	Present	System variable, still in AutoCAD 2026: 0=off 1=on when you enter DRAG 2=auto (default)	1
+DRAWINGRECOVERY	Drawing Recovery Manager...	Displays a list of drawing files that can be recovered after a program or system failure	Menu: Drawing &Utilities	DRM					
+DRAWORDER	Draw Order	Forces selected objects to be displayed in front of specified reference objects	Modify	DR	YES	None	Present	Works well in scripts	
+DSETTINGS	Ddrmodes	Sets grid and snap, polar tracking, and object snap modes	Menu: &Tools	DDRMODES DS SE	NO	None	Present	Drafting Settings dialog; no hyphen variant. Use system variables directly instead.	
+DSIN	3DSin		Uncategorized						
+DTEXT	Dtext		Uncategorized						1
+DVIEW	Back Clip On/Off	Toggles the front clipping plane on or off in the 3D Orbit Adjust Clipping Planes window	Uncategorized	DV	YES	None	Present (legacy)	Largely replaced by ViewCube / 3DORBIT; still functional	1
+DWFATTACH	DWF Underlay...	Inserts a reference to a DWF or DWFx file as an underlay	Menu: &Insert						
+DWFCLIP	DWF Clip...	Clips the display of a selected DWF or DWFx underlay to a specified boundary	DWF Underlay - Clipping						
+DWFLAYERS	Edit Layers	Controls the display of layers in a DWF underlay	Menu: DWF Underlay Menu						
+DWFOSNAP	DWF Object Snap	Enable snapping to objects in DWF underlay	Menu: DWF Underlay Menu						1
+DWGCOMPARE		Compares two drawings and marks differences	Collaborate						
+DWGCONVERT	DWG Convert	Converts drawing format version for selected drawing files	Menu: &File						
+DWGPROPS	Drawing Properties...	Sets and displays the file properties of the current drawing	Menu: &File		NO	None	Present	Drawing Properties dialog; no hyphen variant	
+DXBIN	DXBin	Imports an AutoCAD DXB (drawing interchange binary) file	Menu: &Insert		FILEDIA=0	None	Present (legacy)		1
+DXFOUT	Dxfout	Saves a copy of the current drawing under a new file name	Uncategorized						1
+DY	Dynamic		Uncategorized						
+DYNMODE	Suppress Dynamic Input	Holding down the assigned Temporary Override shortcut will temporarily suppress Dynamic Input (i.e. DYNMODE=0).  For example, if the DYNMODE sysvar is set to 1, then it will be temporarily reset to 0.	Uncategorized						1
+EATTEDIT	Attribute, Single...	Edits attributes in a block reference	Block						
+EDGE	Edge:	Changes the visibility of 3D face edges	3D Basics - Create		YES	None	Present		
+EDGESURF	Edgsurf:	Creates a mesh between four contiguous edges or curves	3D Basics - Create		YES	None	Present		1
+EDITPRIMARY		Edits the primary block definition	Uncategorized		PARTIAL	None	Present (2026+)		
+EDITTABLECELL	Merge All	Merges all cells in a table	Table Cells - Merge						
+EDITTIME	Dwg Editing Time	Tracks total active editing time in drawing	Express Tools						
+ELEV	Elevation	Sets elevation and extrusion thickness of new objects	Uncategorized		YES	None	Present		1
+ELLIPSE	Ellipse	Creates an ellipse or elliptical arc (axis endpoints, Center, Rotation, Arc, included angle)	Draw	EL	YES	None	Present		1
+ENDP	Snap, Endpoint	Snaps to the closest endpoint of an object	Menu: &Object Snap Cursor Menu						
+ENDPOINT	TABLET4_endpoint		Uncategorized						
+ERASE	Delete\tDel	Removes objects from a drawing	Modify	DELETE E	YES	None	Present	Core edit command	1
+ERECEIVE		Receives eTransmit packages	Uncategorized		NO	None	Present (2020+)		
+ETRANSMIT	eTransmit	Creates a transmittal set of a drawing and related files	Menu: &File		NO	None	Present (2001+)	eTransmit wizard dialog	
+EXIT	Grips, Exit	Cancels grip edit mode and returns to the command line	Menu: &Grips Cursor Menu						1
+EXOFFSET	Extended Offset	Enhances OFFSET	Express Tools						
+EXPLAN	Extended Plan	Enhances PLAN	Express Tools						
+EXPLODE	Explode	Breaks a compound object into its component objects	Modify	X	YES	None	Present		1
+EXPORT	Export	Saves the objects in a drawing to a different file format	Menu: &File	EXP	FILEDIA=0	None	Present	Set FILEDIA 0 to suppress; then specify format and filename on the command line	1
+EXPORTDWF	Export to DWF	Export to DWF	Uncategorized	EDWF					1
+EXPORTDWFX	Export to DWFx	Export to DWFx	Uncategorized	EDWFX					1
+EXPORTLAYOUT	Export Layout to Model...	Creates a visual representation of the current layout in the model space of a new drawing	Menu: &File						
+EXPORTPDF	Export to PDF	Export to PDF	Uncategorized	EPDF					1
+EXPORTSETTINGS	Publish Preview	Opens the drawing in a preview window	Output - Export to DWF/PDF 2D						1
+EXPRESSTOOLS		Activates Express Tools if currently unavailable	Uncategorized		YES	None	Present		
+EXT	Extens	Snaps to the phantom extension of an arc or line	Menu: &Object Snap Cursor Menu						
+EXTEND	Extend	Extends objects to meet the edges of other objects	Modify	EX	YES	None	Present		1
+EXTENSION	TABLET4_extension		Uncategorized						
+EXTERNALREFERENCES	External References	Opens or closes the External References palette	Insert - Reference	ER	NO	None	Present (2007+)	Replaces the old XREF dialog; use -XREF for command-line xref management	
+EXTRUDE	Extrude	Creates a 3D solid or surface by extruding a 2D or 3D curve	Modeling	EXT	YES	None	Present		1
+FIELD	Field...	Inserts a string of text that can be updated automatically as the field value changes	Insert - Data						
+FILL	Fill	Controls the filling of objects such as hatches, 2D solids, and wide polylines	Uncategorized		YES	None	Present		1
+FILLET	Fillet	Rounds and fillets the edges of objects	Modify	F	YES	None	Present		1
+FILLETEDGE	Fillet Edge	Rounds and fillets the edges of solid objects	3D Basics - Edit						1
+FILTER	Filter	Creates a list of requirements that an object must meet to be included in a selection set	Uncategorized	FI	NO	None	Present	Object Selection Filter dialog; no hyphen variant	
+FIND	Find...	Finds, replaces, selects, or zooms to specified text	Menu: &Edit		HYPHEN	-FIND (2026+)	CHANGED, 2026 added -FIND	Dialog only through AutoCAD 2025. AutoCAD 2026 added -FIND for command-line text find and replace, a major addition for Hurricane batch scripting.	
+FINDINCLUDE		Includes objects in the Find/Replace scope	Uncategorized		YES	None	Present (2026+)		
+FINDMATCH		Finds objects matching the current Find criteria	Uncategorized		YES	None	Present (2026+)		
+FIRST	Sel, 1st		Uncategorized						
+FIT	Fit		Uncategorized						
+FLATSHOT	Flatshot	Creates a 2D representation of all 3D objects based on the current view	Section	FSHOT	NO	None	Present (2007+)	Flatshot dialog	
+FLATTEN	Flatten objects	Converts 3D geometry to 2D	Express Tools						
+FRAME	Frame DispalyNoPlot	Determines the display status of all frames including Image frames, XClip frames and Underlay frames	Uncategorized						1
+FROM	Snap, From	Locates a point offset from a reference point within a command	Menu: &Object Snap Cursor Menu						
+FS	Fast Select	Selects objects that touch a specified object	Express Tools						
+GCE	Snap, Geometric Center	Snaps to the geometric center point of polyline, 2d polyline and 2d spline	Menu: &Object Snap Cursor Menu						
+GEOGRAPHICLOCATION	Geographic Location from Bing Maps	Assigns geographic location using Esri maps from Esri online map service	Geolocation - Location	GEO NORTH NORTHDIR					
+GEOMAP	Map Type	Selects the map type	Uncategorized						
+GEOMAPIMAGE	Geo Map Image	Creates an image object from the background map based on the extents of the current viewport	Uncategorized						
+GEOMAPIMAGEUPDATE	Geo Map Image Update	Updates image with latest map imagery and optimizes resolution	Geolocation GeoMap - Update						
+GEOMARKLATLONG	Lat-Long	Places a position marker for a location defined by latitude and longitude coordinates	Geolocation - Tools						
+GEOMARKME	My Location	Places a position marker corresponding to your current location	Geolocation - Tools						
+GEOMARKPOINT	Point	Places a position marker at a specified point	Geolocation - Tools						
+GEOMARKPOSITION	Place a Marker	Places a position marker in the current drawing.	Uncategorized						
+GEOMCONSTRAINT	Geometric Constraint, Coincident	Constrains two lines or polyline segments to maintain equal lengths, or arcs and circles to maintain equal radius values	Parametric - Geometric	GCON					
+GEOREMOVE	Remove Location	Removes all geographic location information from a drawing file	Geolocation - Location						
+GEOREORIENTMARKER	Reorient Marker	Changes the location and north direction property of the geographic marker, which identifies the latitude and longitude coordinates	Geolocation - Location						
+GEOREPOSITION		Repositions the geographic location marker	Geolocation						
+GETSEL	Get Selection Set	Selects specific types of objects	Express Tools						
+GOTOSTART	CTRL+HOME		Uncategorized						
+GRADIENT	Gradient...	Fills an enclosed area or selected objects with a gradient fill	Draw	GD					1
+GRID		Displays a dot grid in the current viewport	Uncategorized		YES	None	Present		1
+GRIP	TABLET4$M=$(if,$(eq,$(substr,$(getvar,cmdnames),1,4),GRIP),_copy,^C^C_copy)		Uncategorized						
+GRIP_	Grips Menu		Uncategorized						
+GROUP	Group	Creates a group of objects	Groups	G	HYPHEN	-GROUP	CHANGED 2012	Pre-2012: command line only. 2012+: opens Object Grouping dialog. Use -GROUP for scripts.	1
+GROUPDISPLAYMODE	Group Bound Box	Turns group bounding box on and off	Uncategorized						1
+GROUPEDIT	Add to Group	Adds or removes objects from a group	Groups						1
+HATCH	Hatch	Fills an enclosed area or selected objects with a hatch pattern or fill	Draw	BH H	HYPHEN	-HATCH	CHANGED 2011	Pre-2011: command line. 2011+: opens Hatch Creation ribbon tab. Use -HATCH for scripts. Much enhanced pattern library.	1
+HATCHEDIT	Edit Hatch	Modifies an existing hatch object	Modify	HE	NO	None	CHANGED 2011	Opens Hatch Editor; no hyphen variant for silent scripting	1
+HATCHGENERATEBOUNDARY	Generate Boundary		Menu: Hatch Object Menu						1
+HATCHSETBOUNDARY	Set Boundary		Menu: Hatch Object Menu						1
+HATCHSETORIGIN	Set Origin		Menu: Hatch Object Menu						1
+HATCHTOBACK	Draw Order, Hatch to Back	Forces all hatches to be displayed behind all other objects	Modify	HB					
+HELIX	Helix	Creates a 2D spiral or 3D spring	Draw		YES	None	Present (2007+)		1
+HELP	Developer Help	Opens the Help window	Menu: &Help		NO	None	Present	Opens help documentation	1
+HIDE	Hide	Regenerates a 3D model with hidden lines suppressed	View - Visual Styles	HI	YES	None	Present		1
+HIDEOBJECTS	Hide Objects	Temporarily hides selected objects for the current drawing session.	Menu: &Isolate						
+HYPERLINK	Hyperlink...	Attaches a hyperlink to an object or modifies an existing hyperlink	Insert - Data		NO	None	Present	Hyperlink dialog; no hyphen variant	
+HYPERLINKBACK	Go Back	Navigates to the previous hyperlinked document	Uncategorized						
+HYPERLINKFWD	Go Forward	Navigates to the next hyperlinked document	Uncategorized						
+HYPERLINKOPTIONS		Controls visibility of the hyperlink cursor and tooltips	Uncategorized		NO	None	Present		
+HYPERLINKSTOP	Stop Navigation	Cancels the current navigation selection	Uncategorized						
+ID	ID	Displays the UCS coordinate values of a specified location	Utilities		YES	None	Present		1
+IMAGE	Attach Image	Inserts images in many formats into an AutoCAD drawing file	Uncategorized	IM	HYPHEN	-IMAGE	CHANGED	IMAGE opens References Manager; -IMAGE provides command-line image management	
+IMAGEADJUST	Image, Adjust...	Controls the image display of the brightness, contrast, and fade values of images	Menu: &Image	IAD	NO	None	Present	Image Adjust dialog; no hyphen variant	
+IMAGEASYNCWAIT		Waits for background raster image loading to complete before proceeding	Uncategorized		YES	None	Present (2026+)	Useful in scripts that manipulate images immediately after opening a file	
+IMAGEATTACH	Raster Image Reference...	Inserts a reference to an image file	Menu: &Insert	IAT	NO	None	Present	File attach dialog; cannot be scripted silently	
+IMAGECLIP	Clip, Image	Allows you to delete the old clipping boundary and create a new one	Image - Clipping	ICL	YES	None	Present	Works on the command line with interactive prompts	
+IMAGEEDIT	Edit Image	Launches an image editor application for editing a selected image	Express Tools						
+IMAGEFRAME	Image, Frame	Controls whether image frames are displayed or hidden from view	Menu: &Image		YES	None	Present	System variable IMAGEFRAME is also settable via SETVAR	1
+IMAGEQUALITY	Image, Quality	Controls the display quality of images	Menu: &Image		YES	None	Present		
+IMPORT	Import	Imports files of different formats such as PDF and DGN into the current drawing.	Insert - Import	IMP	FILEDIA=0	None	Present	File open dialog; FILEDIA 0 allows format and filename specification on the command line	1
+IMPRINT	Imprint	Imprints 2D geometry on a 3D solid, creating additional edges on planar faces	Solid Editing						1
+INS	Snap, Insert	Snaps to the insertion point of objects such as text, blocks, or attributes	Menu: &Object Snap Cursor Menu						
+INSERT	Block...	Inserts a block or a drawing into the current drawing	Menu: &Insert	I INSERTURL	HYPHEN	-INSERT	CHANGED 2020	2020+ opens the Blocks palette instead of the classic dialog. CLASSICINSERT (2020+) restores the old dialog. -INSERT always uses the command line, critical for Hurricane scripts.	1
+INSERTOBJ	Insertob	Inserts a linked or embedded object	Insert - Data	IO	NO	None	Present	OLE Insert dialog; no scripting equivalent	
+INT	Intersec	Snaps to the intersection of two objects	Menu: &Object Snap Cursor Menu						
+INTERFERE	Extract Intersection	Extract edges from a temporary 3D solid from the interferences between two sets of selected 3D solids	Solid Editing	INF	NO	None	CHANGED	Interference detection now shows an interactive results dialog	
+INTERSECT	Intersect	Creates a 3D solid or 2D region from selected overlapping solids or regions	Solid Editing	IN	YES	None	Present		1
+ISOLATEOBJECTS	Isolate Objects	Temporarily hides all objects except the selected objects for the current drawing session.	Menu: &Isolate	ISOLATE	YES	None	Present (2012+)		
+ISOPLANE		Specifies the current isometric plane	Uncategorized		YES	None	Present		1
+JOIN	Join	Joins similar objects to form a single, unbroken object	Modify	J	YES	None	Present (2006+)		1
+JPGOUT		Saves objects to a JPEG image file	Export						
+JUSTIFYTEXT	Text, Justify	Changes the justification point of selected text objects without changing their locations	Annotate - Text						
+LA	Layers		Uncategorized						
+LAYCUR	Layer, Change to Current Layer	Changes the layer property of selected objects to the current layer	Layers						
+LAYDEL	Layer, Layer Delete	Deletes all objects on a layer and purges the layer	Layers						
+LAYER	Layer	Manages layers and layer properties	3D Basics - Layers & View	DDLMODES LA	HYPHEN	-LAYER	Present	-LAYER is essential for Hurricane scripts: create, set, freeze, and thaw layers from the command line without opening the Layer Properties Manager	1
+LAYERCLOSE	Close Layer Properties Manager	Closes the Layer Properties Manager	Uncategorized						
+LAYERP	Layer, Layer Previous	Undoes the last change or set of changes made to layer settings	Layers						
+LAYERSTATE	Layer States Manager	Saves, restores, and manages named layer states	Menu: F&ormat	LAS LMAN					
+LAYERSTATESAVE	Save Layer State	Save a new layerstate	Uncategorized						
+LAYFRZ	Layer, Layer Freeze	Freezes the layer of selected objects	Layers						
+LAYISO	Layer, Layer Isolate	Hides or locks all layers except those of the selected objects	Layers						
+LAYLCK	Layer, Layer Lock	Locks the layer of a selected object	Layers						
+LAYLOCKFADECTL	Locked Layer Fading	Controls whether objects on locked layers are faded	Uncategorized						1
+LAYMCH	Layer, Layer Match	Changes the layer of a selected object to match the destination layer	Layers						
+LAYMCUR	Layer, Make Object's Layer Current	Sets the current layer to that of a selected object	Layers						
+LAYMRG	Layer, Layer Merge	Merges selected layers into a target layer, removing the previous layers from the drawing	Layers						
+LAYOFF	Layer, Layer Off	Turns off the layer of a selected object	Layers						
+LAYON	Layer, Turn All Layers On	Turns on all layers in the drawing	Layers						
+LAYOUT	Layout, Layout from Template...	Inserts a new layout based on an existing layout template	Layout - Layout		HYPHEN	-LAYOUT	Present	-LAYOUT allows command-line layout creation and management	1
+LAYOUTMERGE	Merge Layout	Merges the objects from other layouts into one layout and saves corresponding views	Express Tools						
+LAYTHW	Layer, Thaw All Layers	Thaws all layers in the drawing	Layers						
+LAYTRANS	CAD Standards, Layer Translator...	Translates the layers in the current drawing to specified layer standards	Manage - CAD Standards						
+LAYULK	Layer, Layer Unlock	Unlocks the layer of a selected object	Layers						
+LAYUNISO	Layer, Layer Unisolate	Restores all layers that were hidden or locked with the LAYISO command	Layers						
+LAYVPI	Layer, VP Freeze in All Viewports except Current	Freezes selected layers in all layout viewports except the current viewport	Layers						
+LAYWALK	Layer, Layer Walk...	Displays objects on selected layers and hides objects on all other layers	Layers						
+LEADER		Creates a line connecting annotation to a feature	Uncategorized	LEAD	YES	None	Present (deprecated)	Superseded by MLEADER (2008+); LEADER still works	1
+LENGTHEN	Lengthen	Changes the length of objects and the included angle of arcs	Modify	LEN	YES	None	Present		1
+LIGHT	Light	Manages lights and lighting effects	Uncategorized		NO	None	CHANGED	Render Lights Manager in modern versions; dialog-based	
+LIGHTGLYPHDISPLAY	Light Glyphs	Turns on and off the display of light glyphs	Menu: &Light						1
+LIGHTINGUNITS	Lighting Units, American	Turns on international lighting units (SI) and photometric lighting	Uncategorized						1
+LIGHTLIST	Lights in Model	Turns on and off the Lights in Model palette that lists all lights in the model	Render - Lights						
+LIMITS	Drawing Limits	Sets and controls the limits of the grid display in the current Model or Layout tab	Menu: F&ormat		YES	None	Present		1
+LINE	Line	Creates straight line segments	Draw	L	YES	None	Present		1
+LINETYPE	Linetype	Loads and sets linetypes	Menu: F&ormat	DDLTYPE LT LTYPE	HYPHEN	-LINETYPE	Present	-LINETYPE provides command-line linetype loading and setting	1
+LIST	List	Displays property data for selected objects	Properties	LI LS SHOWMAT	YES	None	Present		1
+LIVESECTION	Live Section	Toggles the live section state on or off for the section object	Section						
+LOAD		Makes shapes available for use by the SHAPE command	Uncategorized		NO	None	Present	Shape file load dialog	1
+LOCKUI	Lock, All, Locked	Unlocks all toolbars and windows	Menu: &All						1
+LOFT	Loft	Creates a 3D solid or surface in the space between several cross sections	Modeling		YES	None	Present (2007+)		1
+LOGFILEOFF		Closes the log file opened by LOGFILEON	Uncategorized		YES	None	Present		1
+LOGFILEON		Writes the text window contents to a file	Uncategorized		YES	None	Present		1
+LT	Ltypes		Uncategorized						
+LTSCALE		Sets the linetype scale factor	Uncategorized	LTS	YES	None	Present	System variable LTSCALE is also settable via SETVAR	1
+LWEIGHT	Lineweight...	Sets the current lineweight, lineweight display options, and lineweight units	Menu: F&ormat	LINEWEIGHT LW	HYPHEN	-LWEIGHT	Present	-LWEIGHT provides command-line lineweight management	1
+M2P	Snap, Mid Between 2 Points	Finds the mid between two points	Menu: &Object Snap Cursor Menu						
+MARKUP	Markup Set Manager	Displays information about loaded markup sets and their status	Menu: Palettes	MSM					
+MARKUPIMPORT	Markup Import	Import markup into a trace
+
+Identifies the markups in your drawing and converts them to AutoCAD objects like text, leaders, and revision clouds.	Collaborate - Traces						
+MASSPROP	Massprop	Calculates the mass properties of regions or 3D solids	Menu: In&quiry		YES	None	Present		1
+MATBROWSEROPEN	Materials Browser	Opens and closes Materials Browser	Menu: $(if,$(and,$(eq,$(getvar,tilemode),0),$(eq,$(getvar,cvport),1)),~,)R&ender	MAT RMAT					
+MATCHCELL	Match Cell	Applies the properties of a selected table cell to other table cells	Uncategorized						
+MATCHPROP	Match Properties	Applies the properties of a selected object to other objects	Properties	MA PAINTER	YES	None	Present		
+MATEDITOROPEN	Materials Editor	Opens and closes Materials Editor	Render - Materials						
+MATERIALASSIGN	Assign Material	Uses the current material defined in the CMATERIAL system variable	Uncategorized						
+MATERIALATTACH	Attach By Layer	Associates materials with layers	Render - Materials						
+MATERIALMAP	Copy Mapping Coordinates	Applies the mapping from the original object or face to the selected objects	Render - Materials	SETUV					
+MATERIALS		Opens the materials library/browser (legacy rendering)	Render						
+MATLIB		Opens the materials library manager	Render						
+MC	Mid Cent		Uncategorized						
+MEASURE	Measure	Creates point objects or blocks at measured intervals along the length or perimeter of an object	Draw	ME	YES	None	Present		1
+MEASUREGEOM	Measure Angle	Displays measurements of the geometry near the cursor in a 2D plan view	Utilities	MEA	YES	None	Present (2010+)	Enhanced replacement for DIST and AREA commands	1
+MENU		Loads a menu file	Uncategorized		HYPHEN	-MENU	Present (limited)	Largely obsolete with the ribbon interface; -MENU for command-line loading	
+MENULOAD	Load Menu	Load acad menu files	Uncategorized		YES	None	Present (limited)		
+MENUUNLOAD	Unload Menu	Unload acad menu files	Uncategorized		YES	None	Present (limited)		
+MESH	Mesh	Creates a 3D mesh primitive cylinder	3D Basics - Create						
+MESHCAP	Close Hole	Creates a mesh face that connects open edges	3D Tools - Mesh						
+MESHCOLLAPSE	Collapse Face or Edge	Merges the vertices of selected mesh faces or edges	Mesh Modeling - Mesh Edit						
+MESHCREASE	Add Crease	Sharpens selected mesh faces, edges, or vertices	3D Basics - Edit	CREASE					
+MESHEXTRUDE	Extrude Face	Extends a mesh face into 3D space	3D Tools - Mesh						
+MESHMERGE	Merge Face	Merges adjacent faces into a single face	3D Tools - Mesh						
+MESHOPTIONS	Mesh Options	Display the Mesh Tessellation Options dialog box	Mesh						
+MESHPRIMITIVEOPTIONS	Mesh Primitive Options	Display the Mesh Primitives Options dialog box	Mesh Modeling - Primitives						
+MESHREFINE	Mesh Refine	Multiplies the number of faces in selected mesh objects or mesh faces	Mesh	REFINE					
+MESHSMOOTH	Smooth Object	Converts 3D object to mesh object	Mesh	CONVTOMESH SMOOTH					
+MESHSMOOTHLESS	Smooth Less	Decreases the level of smoothness for  mesh objects by one level	Mesh	LESS					
+MESHSMOOTHMORE	Smooth More	Increases the level smoothness for mesh objects by one level	Mesh	MORE					
+MESHSPIN	Spin Triangle Face	Spins the adjoining edge of two triangular mesh faces	Mesh Modeling - Mesh Edit						
+MESHSPLIT	Split Mesh Face	Splits a mesh face into two faces	Mesh - Edit Face	SPLIT					
+MESHUNCREASE	Remove Crease	Removes the crease from selected mesh faces, edges, or vertices	3D Basics - Edit	UNCREASE					
+MI	Mirror		Uncategorized						
+MID	Snap, Midpoint	Snaps to the midpoint of an object	Menu: &Object Snap Cursor Menu						
+MIDPOINT	TABLET4_midpoint		Uncategorized						
+MINSERT		Inserts multiple instances of a block in a rectangular array	Uncategorized		YES	None	Present		1
+MIRROR	Grips, Mirror	Creates a mirrored copy of selected objects	Modify	MI	YES	None	Present		1
+MIRROR3D	3D Mirror	Creates a mirrored copy of selected objects across a mirroring plane	3D Basics - Modify	3DMIRROR	YES	None	Present		
+MIRRTEXT	Mirrtex:		Uncategorized						1
+MKLTYPE	Make Linetype	Creates a linetype based on selected objects	Express Tools						
+MKSHAPE	Make Shape	Creates a shape based on selected objects	Express Tools						
+ML	Mid Left		Uncategorized						
+MLEADER	Multileader	Creates a multileader object	Annotation	MLD	YES	None	Present (2008+)	Preferred replacement for LEADER and QLEADER	1
+MLEADERALIGN	Multileader Align	Aligns and spaces selected multileader objects	Annotation	MLA					1
+MLEADERCOLLECT	Collect Horizontal	Organizes selected multileaders that contain blocks into rows or columns, and displays the result with a single leader line	Annotation	MLC					1
+MLEADEREDIT	Add Leader	Removes a leader line from an existing multileader object	Annotation	MLE					1
+MLEADERSTYLE	Multileader Style Manager	Creates and modifies multileader styles	Annotation	MLS	NO	None	Present (2008+)	Multileader Style Manager dialog	
+MLEDIT	Mledit	Edits multiple parallel lines	Menu: &Object		NO	None	Present	Multiline Edit Tools dialog; no hyphen variant. Note: MLINE is largely deprecated.	1
+MLINE	Mline	Creates multiple parallel lines	Menu: &Draw	ML	YES	None	Present (deprecated)	Multilines largely superseded by other methods; MLINE itself is command-line	1
+MLSTYLE	Mlstyle	Manages styles for multiple parallel lines	Menu: F&ormat		NO	None	Present (deprecated)	Multiline Style dialog; no hyphen variant	
+MO	Move		Uncategorized						
+MOCORO	Move/Copy/Rotate	Moves, copies, rotates, and scales objects	Express Tools						
+MODEL	Model	Switches from a named (paper space) layout to the Model layout	Uncategorized		YES	None	Present		1
+MOVE	Grips, Move	Displaces objects a specified distance in a specified direction	Modify	M	YES	None	Present		1
+MOVEBAK	Move Backup Files	Moves saved AutoCAD backup files to a directory	Express Tools						
+MR	Mid Rght		Uncategorized						
+MREDO	Redo	Reverses the effects of the previous UNDO or U command	Menu: &Edit						1
+MSLIDE	MSlide	Creates a slide file of the current model viewport or the current layout	Uncategorized		FILEDIA=0	None	Present (legacy)		
+MSPACE	Mspace	Switches from paper space to a model space viewport	Uncategorized	MS	YES	None	Present		1
+MSTRETCH	Multiple Object Stretch	Stretches objects with multiple selection windows	Express Tools						
+MTEDIT	Mtext Edit...	Opens the Mulitline Text Editor for the selected mtext object	Menu: Mtext Object Menu						
+MTEXT	Mtext	Creates a multiline text object	Annotation	MT T	HYPHEN	-MTEXT	Present (enhanced)	-MTEXT allows command-line text creation; main MTEXT opens the rich text editor	
+MULTIPLE	Multiple	Repeats the next command until canceled	Uncategorized		YES	None	Present	Useful in interactive use; less relevant in scripts	1
+MVIEW	Mview	Creates floating viewports and turns on existing floating viewports	Uncategorized	MV	YES	None	Present		1
+MVSETUP	MVSetup	Sets up the specifications of a drawing	Uncategorized		YES	None	Present	Works via command-line prompts	
+NAVBAR	NavBar Display	Set the visibility of NavBar	Menu: Disp&lay						1
+NAVSMOTION	ShowMotion	Show ShowMotion	Menu: &View	MOTION					
+NAVSWHEEL	Steering Wheel, 2D Navigation wheel	Provides access to the general navigation tools Zoom, Orbit, Pan, and Rewind, and specialized navigation tools Center, Up/Down, Walk, and Look with the mouse cursor-size wheel. The wheel is optimized for experienced 3D users	View - Navigate 3D	WHEEL					1
+NAVVCUBE	ViewCube Display	Controls the visibility of the ViewCube	Menu: &ViewCube	CUBE					1
+NCOPY	Copy Nested Objects	Copies objects nested inside blocks and external references	Modify						
+NEA	Snap, Nearest	Snaps to the nearest point on an object	Menu: &Object Snap Cursor Menu						
+NEAREST	TABLET4_nearest		Uncategorized						
+NETLOAD	Netload	Loads a .NET application	Uncategorized						
+NEW	New	Creates a new drawing file	Menu: &File		NO	None	Present	Always opens the New Drawing dialog or template selector	1
+NEWSHEETSET	New Sheet Set...	Creates a new sheet set	Menu: &File						
+NEWVIEW	New View	Saves a new named view from what's displayed in the current viewport, or by defining a rectangular window	View - Named Views	NVIEW					
+NOD	Snap, Node	Snaps to a point object	Menu: &Object Snap Cursor Menu						
+NODE	TABLET4_node		Uncategorized						
+NON	Back	Suppresses running object snap for the current selection	Menu: &Object Snap Cursor Menu						
+NONE	TABLET4_none		Uncategorized						
+OBJECTSCALE	Add Current Scale	Adds the current annotation scale to the selected annotative objects	Annotate - Annotation Scaling						
+OFF	Off		Uncategorized						
+OFFSET	Offset	Creates concentric circles, parallel lines, and parallel curves	Modify	O	YES	None	Present		1
+OFFSETEDGE	Offset Edge		3D Tools - Solid Editing						1
+OLELINKS	OLE Links...	Updates, changes, and cancels existing OLE links	Menu: &Edit		NO	None	Present	OLE Links dialog	
+OLEOPEN	Open OLE	Open OLE object in its associated application	Uncategorized						
+OLESCALE		Displays the OLE Properties dialog box	Uncategorized		NO	None	Present		
+ON	On		Uncategorized						
+ONLINEAUTOCAD360	AutoCAD 360	Launches AutoCAD web in your default browser.	Uncategorized						
+ONLINEDESIGNSHARE	Share Design Views	Upload design views to a secure cloud location for viewing and sharing from your browser.	Uncategorized						
+OOPS	Oops:	Restores erased objects	Uncategorized		YES	None	Present		1
+OPEN	Open...	Opens an existing drawing file	Menu: &File	DXFIN OPENURL	NO	None	Present	File open dialog; FILEDIA 0 behavior varies. Not suitable for Hurricane scripts.	1
+OPENDWFMARKUP	Load Markup Set...	Loads a DWF file that contains markups	Menu: &File						
+OPENFROMWEBMOBILE	Open from Web and Mobile	Open an existing drawing from AutoCAD Web and Mobile.	Web and Mobile						
+OPENSHEETSET	Open Sheet Set...	Opens a specified sheet set	Menu: &File						
+OPTIONS	Grips	Opens the Options dialog to the Display tab.	View - Interface	OP PREFERENCES	NO	None	Present	Options dialog; no hyphen variant	
+ORTHO		Constrains cursor movement	Uncategorized		YES	None	Present		1
+ORTHOMODE	Disable All Snapping and Tracking		Uncategorized						1
+OSMODE	Object Snap Enforcement		Uncategorized						1
+OSNAP	Osnap:	Sets running object snap modes	Menu: &Object Snap Cursor Menu	DDOSNAP OS	HYPHEN	-OSNAP	Present	-OSNAP allows command-line snap mode setting	1
+OVERKILL	Delete Duplicate Objects	Cleans up overlapping geometry by removing duplicated and/or unneeded objects	Modify						
+P0	Snap Menu		Uncategorized						
+PA	Pan		Uncategorized						
+PAGESETUP	Page Setup	Controls the page layout, plotting device, paper size, and other settings for each new layout	Output - Plot		HYPHEN	-PAGESETUP	Present	-PAGESETUP allows command-line page setup management	1
+PAN	Pan	Moves the view by the specified distance	View - Navigate 2D	P	YES	None	Present	Transparent command ('PAN); interactive panning	1
+PAR	Snap, Parallel	Snaps parallel to a specified line	Menu: &Object Snap Cursor Menu						
+PARALLEL	TABLET4_parallel		Uncategorized						
+PARAMETERS	Parameters Manager	Opens or closes the Parameters Manager	Uncategorized	PAR					
+PARAMETERSCLOSE	Parameters Manager Menu Macro	Opens or closes the Parameters Manager	Menu: &Parametric						
+PARTIALOAD	Partial Load	Loads additional geometry into a partially opened drawing	Menu: &File		NO	None	Present		1
+PARTIALOPEN		Loads geometry from a selected view or layer into a drawing	Uncategorized		NO	None	Present		
+PASTEASHYPERLINK	Paste as Hyperlink	Creates a hyperlink to a file, and associates it with a selected object	Clipboard						
+PASTEBLOCK	Paste as Block	Pastes objects from the Clipboard into the current drawing as a block	Clipboard		YES	None	Present		1
+PASTECLIP	Paste	Pastes objects from the Clipboard into the current drawing	Clipboard		YES	None	Present		1
+PASTEORIG	Paste to Original Coordinates	Pastes objects from the Clipboard into the current drawing using the original coordinates	Clipboard		YES	None	Present		1
+PASTESPEC	Paste Special...	Pastes objects from the Clipboard into the current drawing and controls the format of the data	Clipboard	PA	NO	None	Present	Paste Special dialog	
+PCEXTRACTCENTERLINE	Point Cloud Extract Center Line	Extracts a centerline from a cylindrical segment of a point cloud.	Point Cloud Extension - Extract						
+PCEXTRACTCORNER	Point Cloud Extract Corner	Extracts a corner point from the intersection of 3 planar segments or a point cloud.	Point Cloud Extension - Extract						
+PCEXTRACTEDGE	Point Cloud Extract Edge	Extracts a line from the intersection of 2 planar segments of a point cloud.	Point Cloud Extension - Extract						
+PCEXTRACTSECTION	Extract Section lines	Extracts 2D geometry from point cloud for the active section plane	Point Cloud Extension - Extract						
+PCL	Intersection of 3 planes	Snaps to intersection point of 3 planes	Menu: &3D Osnap						
+PCOR	nearest point on centerline of cylinder	Snaps nearest point on centerline of cylinder	Menu: &3D Osnap						
+PDFATTACH	PDF Underlay...	Attaches a new PDF to the current drawing	Menu: &Insert		NO	None	Present (2010+)	PDF Attach dialog; similar to XATTACH	
+PDFCLIP	PDF, Delete Clipping Boundary	PDFCLIP command - allows the user to specify a clipping boundary for their PDF underlay	PDF Underlay - Clipping						
+PDFIMPORT	Import PDF file	Imports data from a page of a PDF file into the current drawing as AutoCAD objects.	Insert - Import						
+PDFLAYERS	Pdf Layers...	Controls the display of layers in a PDF underlay	Menu: PDF Underlay Menu						
+PDFOSNAP	Pdf Object Snap...	PDFOSNAP command - allows users to toggle on/off the ability to OSNAP to PDF vector geometry.  A check mark is placed next to this item only if PDFOSNAP is 1	Menu: PDF Underlay Menu						1
+PDFSHXTEXT	PDF SHX Recog Settings	Specifies the SHX fonts to compare against when converting imported PDF text geometry to text	Insert - Import						
+PDMODE	Pdmode:		Uncategorized						1
+PDSIZE	Pdsize:		Uncategorized						1
+PEDG	Nearest to edge of point cloud	Snaps to nearest point on intersection line of two planes	Menu: &3D Osnap						
+PEDIT	Edit Polyline	Fits pairs of arcs through and between the vertices of a polyline	Modify	PE	YES	None	Present		1
+PELLIPSE	Pellips:		Uncategorized						1
+PER	Perpend	Snaps to a point perpendicular to an object	Menu: &Object Snap Cursor Menu						
+PERFANALYZER	Record &Analyze	Records and analyzes AutoCAD performance	Manage - Performance						
+PERPEND	TABLET4_perpend		Uncategorized						
+PFACE		Creates a 3D polyface mesh vertex by vertex	Uncategorized		YES	None	Present		1
+PICKSTYLE	Group Selection On/Off	Turns group selection on and off	Uncategorized						1
+PINT	Intersection of point cloud	Snaps to intersection point of section line vectors	Menu: &3D Osnap						
+PLACEBLOCK		Places a Smart Block detected from drawing context	Uncategorized		YES	None	Present (2024+)	AI-driven Smart Block placement	
+PLACEMENTSWITCH	Command7		Uncategorized						1
+PLAN	Plan	Displays the plan view of a previously saved user coordinate system	Menu: &Plan View		YES	None	Present		1
+PLANESURF	Planar Surface	Creates a planar surface	3D Basics - Create						1
+PLINE	Pline	Creates a 2D polyline	Draw	PL	YES	None	Present		1
+PLOT	Plot	Prints a drawing to a plotter, printer, or file	Output - Plot	DWFOUT PRINT	HYPHEN	-PLOT	Present	-PLOT is critical for Hurricane batch plotting: specify the device, paper size, and layout from the command line without the Plot dialog	1
+PLOTSTAMP	Open OLE	Places a plot stamp on a specified corner of each drawing and logs it to a file	Uncategorized	DDPLOTSTAMP					
+PLOTSTYLE	Plot Style...	Sets the current plot style for new objects, or the assigned plot style for selected objects	Menu: F&ormat		NO	None	Present		1
+PLOTTERMANAGER	Plotter Manager...	Displays the Plotter Manager, where you can add or edit a plotter configuration	Output - Plot		NO	None	Present	Opens a file system folder with plotter configuration files	
+PLT2DWG	Convert PLT to DWG	Imports HP-GL files into the current drawing session	Express Tools						
+PMANALYZESTART		Starts Predictive Move analysis	Uncategorized		YES	None	Present (2024+)	AI feature for predicting object moves	
+PMANALYZESTOP		Stops Predictive Move analysis	Uncategorized		YES	None	Present (2024+)		
+PNEA	Nearest plane of point cloud	Snaps to the nearest point on planar segment of point cloud	Menu: &3D Osnap						
+PNGOUT	Export as PNG	Export as a png file	Uncategorized						
+PNOD	Node of point cloud	Snaps to closest point in point cloud	Menu: &3D Osnap						
+PO	Points		Uncategorized						
+POINT	Point	Creates multiple point objects	Draw	PO	YES	None	Present		1
+POINTCLOUDATTACH	Attach Point Cloud	Attaches point cloud scan and project files to a drawing.	Uncategorized	PCATTACH					
+POINTCLOUDAUTOUPDATE	Point Cloud Auto Update		Uncategorized						1
+POINTCLOUDCOLORMAP	Point Cloud Color Map	Customizes color schemes and sets ranges for intensity and elevation stylizations of a point cloud; sets colors for classification properties.	Point Cloud Extension - Visualization						
+POINTCLOUDCROP	Point Cloud Crop Circular	Specifies a 3D cropping boundary for the point cloud.	Menu: Cropping						
+POINTCLOUDCROPSTATE	New Crop State	Saves the current crop state to a name	Point Cloud Extension - Cropping						
+POINTCLOUDDENSITY	Point Cloud Density	Sets the density of points that can be displayed for all point clouds in the drawing, based on a percentage of the current limit.	Uncategorized						1
+POINTCLOUDMANAGER	PointCloud Manager	Opens or closes the Point Cloud Manager to control the visibility of scans and regions.	Menu: Point Clo&ud Editing						
+POINTCLOUDMANAGERCLOSE	PointCloud Manager Close	Opens or closes the Point Cloud Manager to control the visibility of scans and regions.	Uncategorized						
+POINTCLOUDRTDENSITY	Point Cloud Realtime Density	Sets the density of points that are displayed during real-time zooming, panning, or orbiting.	Uncategorized						1
+POINTCLOUDSTYLIZE	Point Cloud Color Map	Sets color stylization for selected point cloud.	Menu: Stylization						
+POINTCLOUDUNCROP	Point Cloud Crop Invert	Toggles between display of points outside the cropped area of a point cloud and points inside the cropped area.	Menu: Cropping						
+POINTLIGHT	Light, New Point Light	Creates a point light that radiates light in all directions from its location	Render - Lights	FREEPOINT					
+POLYGON	Polygon	Creates an equilateral closed polyline	Draw	POL	YES	None	Present		1
+POLYSOLID	Polysolid	Creates a 3D wall-like polysolid	Modeling	PSOLID					1
+PPED	Perpendicular to edge of point cloud	Snaps perpendicular to the intersection line of two planes	Menu: &3D Osnap						
+PPER	Perpendicular to point cloud	Snaps perpendicular to a planar segment of point cloud	Menu: &3D Osnap						
+PRESSPULL	Presspull	Presses or pulls bounded areas	Modeling						1
+PREVIEW	Plot Preview	Displays the drawing as it will be plotted	Output - Plot	PRE	YES	None	Present	Preview window; closes with ESC or Enter	1
+PROJECTGEOMETRY	Surface Projection UCS	Projects a line or curve onto any type of surface from different angles	3D Tools - Surfaces						1
+PROPERTIES	Propchek	Controls properties of existing objects	Properties	CH DDCHPROP DDMODIFY MO PR PROPS	NO	None	Present	Opens Properties palette; use CHPROP or CHANGE for scripting instead	
+PROPERTIESCLOSE	Close Properties Palette	Closes the Properties palette	Uncategorized	PRCLOSE	YES	None	Present		
+PROPULATE	Update Drawing Property Data	Updates, lists, and clears drawing property information	Express Tools						
+PSDRAG		Controls the appearance of a PostScript image as it is dragged with PSIN	Uncategorized		YES	None	Present (legacy)		
+PSETUPIN	Import setup	Imports a user-defined page setup into a new drawing layout	Uncategorized		NO	None	Present		1
+PSFILL		Fills a 2D polyline outline with a PostScript pattern	Uncategorized		YES	None	Present (legacy)		
+PSIN		Imports a PostScript file	Uncategorized		FILEDIA=0	None	Present (legacy)		
+PSOUT		Creates an encapsulated PostScript file	Uncategorized		FILEDIA=0	None	Present (legacy)		1
+PSPACE	Paper Space	In a layout, switches from model space in a viewport to paper space	Uncategorized	PS	YES	None	Present		1
+PTYPE	Point Style...	Specifies the display style and size of point objects	Utilities	DDPTYPE					
+PUBLISH	Publish...	Publishes drawings to an electronic sheet set (DWF, DWFx, or PDF files) or to a  plotter	Output - Plot		HYPHEN	-PUBLISH	Present (2004+)	Batch publishing; -PUBLISH uses a DSD file for command-line publishing. Core of sheet-set publishing workflow.	1
+PURGE	Drawing Utilities Purge	Removes unused named items, such as block definitions and layers, from the drawing	Manage - Cleanup	PU	HYPHEN	-PURGE	CHANGED 2020	-PURGE is critical for Hurricane. Command: -PURGE All * No (purges all unused items, wildcard match, no confirmation). The 2020+ Purge palette UI is enhanced but -PURGE is unchanged.	
+PUSHTODOCSOPEN	Push to Autodesk Docs	Open the Push to Autodesk Docs palette.	Uncategorized	P2D					
+PYRAMID	Pyramid	Creates a 3D solid pyramid	Modeling	PYR					1
+QCCLOSE	Close Quick Calculator	Closes the QuickCalc calculator	Uncategorized						
+QDIM	Dimension, Quick Dimension	Quickly creates a series of dimensions from selected objects	Annotate - Dimensions		YES	None	Present		1
+QLATTACH	Attach Leader to Annotation	Associates a leader to an annotation object	Express Tools						
+QLATTACHSET	Global Attach Leader to Annotation	Associates selected leaders with a likely annotation	Express Tools						
+QLDETACHSET	Detach Leaders from Annotation	Disassociates selected leaders from an annotation	Express Tools						
+QLEADER	Dimension, Leader	Creates a leader and annotation:	Uncategorized	LE	YES	None	Present (deprecated)	Superseded by MLEADER (2008+)	1
+QNEW	QNew	Creates a blank drawing file	Uncategorized						1
+QQUIT	Quick Exit	Closes all drawings and exits	Express Tools						
+QSAVE	Qsave	Saves the current drawing	Menu: &File		YES	None	Present	Critical for Hurricane scripts: save after each drawing operation	1
+QSELECT	Quick Select...	Creates a selection set based on filtering criteria	Utilities		NO	None	Present	Quick Select dialog; no hyphen variant	
+QTEXT		Controls the display and plotting of text and attribute objects	Uncategorized		YES	None	Present		1
+QUA	Snap, Quadrant	Snaps to a quadrant point of an arc, circle, ellipse, or elliptical arc	Menu: &Object Snap Cursor Menu						
+QUADRANT	TABLET4_quadrant		Uncategorized						
+QUICKCALC	QuickCalc	Displays or hides the QuickCalc calculator	Menu: Command Menu	QC					
+QUICKCUI	Customize, Interface...	Manages customized user interface elements in the product	Uncategorized	QCUI					
+QUICKPROPERTIES	Quick Properties	Toggles Quick Properties	Menu: Edit Menu	QP					
+QUIT	Exit	Quit the application; prompts to save documents	Menu: &File	EXIT	YES	None	Present	In scripts: use after QSAVE to ensure a clean exit	1
+QVDRAWING	QVDrawing	Launches quick view drawings	Uncategorized	QVD					
+QVDRAWINGCLOSE	QVDrawingClose	Close quick view drawings	Uncategorized	QVDC					
+QVLAYOUT	QVLayout	Launches quick view layouts	Uncategorized	QVL					
+QVLAYOUTCLOSE	QVLayoutClose	Close quick view layouts	Uncategorized	QVLC					
+Q_EXPORTSETTINGS	Publish Option	Displays the Export to DWF Palette	Output - Export to DWF/PDF 2D						
+R14PENWIZARD	Add Color-Dependent Plot Style Table...	Creates a color-dependent plot style table	Menu: Wi&zards						
+RAY	Ray	Creates a line that starts at a point and continues to infinity	Draw		YES	None	Present		1
+RE	REdispla		Uncategorized						
+RECOVER	Recover	Repairs and then opens a damaged drawing file	Menu: Drawing &Utilities		NO	None	Present	File open dialog; not suitable for batch scripting	1
+RECOVERALL	Recover drawing and xrefs...	Repairs a damaged drawing file along with all attached xrefs	Menu: Drawing &Utilities						
+RECTANG	Rectang	Creates a rectangular polyline	Draw	REC RECTANGLE	YES	None	Present		
+REDEFINE	Redefine	Restores AutoCAD internal commands overridden by UNDEFINE	Uncategorized		YES	None	Present		1
+REDIR	Redefine Path	Redefines the paths in external references, images, shapes, and fonts	Express Tools						
+REDO	Redo	Reverses the effects of the previous UNDO or U command	Uncategorized		YES	None	Present		1
+REDRAW	Redraw	Refreshes the display in the current viewport	Uncategorized	R	YES	None	Present		1
+REDRAWALL	Redraw	Refreshes the display of all viewports	Menu: &View	RA	YES	None	Present		1
+REFCLOSE	Xref and Block, Close Reference	Discards REFEDIT working set changes	Reference Edit - Edit Reference		YES	None	Present		
+REFEDIT	Edit Block In-place	Edits a block or an external reference directly within the current drawing	Insert - Reference		NO	None	Present	Reference Edit dialog; no hyphen variant	
+REFERENCE	Grips, Reference	Sets the reference point	Menu: &Grips Cursor Menu						
+REFSET	Xref and Block, Add to Working set	Transfers objects from the host drawing to the REFEDIT working set	Reference Edit - Edit Reference		YES	None	Present		
+REGEN	Regen	Regenerates the entire drawing from the drawing database	Menu: &View	RE	YES	None	Present		1
+REGENALL	Regen All	Regenerates the drawing and refreshes all viewports	Menu: &View	REA	YES	None	Present		1
+REGENAUTO	Regeneration	Controls automatic regeneration of a drawing	Uncategorized		YES	None	Present		1
+REGION	Region	Converts an object that encloses an area into a region object	Draw	REG	YES	None	Present		1
+REINIT		Reinitializes the digitizer, port, and program parameters file	Uncategorized		NO	None	Present	Re-initialization dialog	
+RENAME	Ddrename	Changes the names assigned to items such as layers and dimension styles	Menu: F&ormat	REN	HYPHEN	-RENAME	Present	-RENAME allows command-line renaming of layers, blocks, styles, and other named objects	1
+RENDER	Render	Creates a photorealistic or realistically shaded image	Uncategorized	RR	NO	None	CHANGED	Modern AutoCAD uses the Render Window; significantly changed from the AutoCAD 2000 version	
+RENDERCROP	Render Region	Renders a specified rectangular area, called a crop window, within a viewport	Uncategorized	RC					
+RENDERENVIRONMENT	Adjust Environment and Exposure...	Launches the Render Environment and Exposure palette where lighting and background, dark/bright and cool/warm tones  are applied to the scene.	Uncategorized	FOG					
+RENDEREXPOSURE	Adjust Environment and Exposure...	Launches the Render Environment and Exposure palette where lighting and background, dark/bright and cool/warm tones  are applied to the scene.	Render - Render						
+RENDERONLINE	Render Online	Uploads the current drawing and renders its 3D views with Autodesk Online Rendering Service.	Render - Render						
+RENDERPRESETS	Render Preset Manager	Displays or hides the Render Preset Manager palette for access to the rendering settings	Uncategorized	RFILEOPT RP					
+RENDERWIN		Displays the most recent render in the Render window	Render						
+RENDERWINDOW	Show Render Window...	Displays the Render window without starting a rendering operation	Render - Render	RENDSCR RW					
+REPURLS	Find and Replace URLs	Replaces URL addresses with others	Express Tools						
+RESETBLOCK	Reset Block	Resets block references to match the original definition:	Menu: Attribute Block Object Menu						
+RESUME		Continues an interrupted script	Uncategorized		YES	None	Present		1
+REVCLOUD	Freehand Revision Cloud	Creates a revision cloud drawing a freeform polyline.	Draw		YES	None	Present (2004+)	Much enhanced in 2020+ with REVCLOUDLAYER and REVCLOUDSCALEMODE system variables	
+REVERSE	Reverse	Reverses the direction of line, polyline, spline and helix objects	Modify						1
+REVERT	Revert to Original	Closes the current drawing and re-opens the original version	Express Tools						
+REVOLVE	Revolve	Creates a 3D solid or surface by sweeping a 2D or 3D curve around an axis	Modeling	REV	YES	None	Present		1
+REVSURF	Modeling, Meshes, Revolved Surface	Creates a mesh by revolving a profile about an axis	Mesh Modeling - Primitives		YES	None	Present		1
+RIBBON	Ribbon	Shows or hides the ribbon	Menu: Palettes		YES	None	Present (2009+)		
+RIBBONCLOSE	Close Ribbon	Closes the ribbon window	Uncategorized		YES	None	Present (2009+)		
+RO	Rotate		Uncategorized						
+ROTATE	Grips, Rotate	Rotates objects around a base point	Modify	RO	YES	None	Present		1
+ROTATE3D	Rotat3d:	Moves objects about a three-dimensional axis	Uncategorized		YES	None	Present		
+RPREF	Render Preset Manager	Displays or hides the Render Preset Manager palette for access to the rendering settings	Render - Render	RPR	NO	None	CHANGED	Render Presets Manager in modern versions; dialog-based	
+RSCRIPT		Creates a script that repeats continuously	Uncategorized		YES	None	Present	Useful for looping scripts	1
+RTEXT	Remote Text	Inserts or edits a remote text object	Express Tools						
+RTUCS	Real-Time UCS	Changes the UCS in real time	Express Tools						
+RULESURF	Modeling, Meshes, Ruled Surface	Creates a mesh that represents the surface between two lines or curves	3D Basics - Create		YES	None	Present		1
+R_EXTRUDE	Extrude:		Uncategorized						
+R_REVOLVE	Revolve:		Uncategorized						
+R_SPLINE	Spline:		Uncategorized						
+R_SPLINEDIT	Add Control Vertex		Menu: &Spline						
+R_UCS	Face UCS		Menu: UCS						
+SAVE	Save	Saves the current drawing	Uncategorized	SAVEURL	YES	None	Present	Use QSAVE in scripts for reliable silent saving	1
+SAVEALL	Save All Drawings	Saves all open drawings	Express Tools						
+SAVEAS	Save As...	Saves a copy of the current drawing under a new file name	Menu: &File	DXFOUT	FILEDIA=0	None	Present	Always opens the Save As dialog normally; FILEDIA 0 may allow command-line filename entry	1
+SAVETOWEBMOBILE	Save to Web and Mobile	Save the current drawing to AutoCAD Web and Mobile.	Web and Mobile						
+SC	Scale		Uncategorized						
+SCALE	Grips, Scale	Enlarges or reduces selected objects, keeping the proportions of the object the same after scaling	Modify	SC	YES	None	Present		1
+SCALELISTEDIT	Scale List...	Controls the list of scales available for layout viewports, page layouts, and plotting	Annotate - Annotation Scaling						
+SCALETEXT	Text, Scale	Enlarges or reduces selected text objects without changing their locations	Annotate - Text						
+SCRIPT	Run Script...	Executes a sequence of commands from a script file	Manage - Applications	SCR	FILEDIA=0	None	Present	Set FILEDIA 0 to specify the script filename on the command line without a dialog	1
+SECTION	Section	Uses the intersection of a plane and solids to create a region	Uncategorized	SEC	YES	None	Present		1
+SECTIONPLANE	Modeling, Section Plane	Creates a section object by specifying points or clicking on a solid face or point cloud segment.	Section	SPLANE	YES	None	Present (2007+)		
+SECTIONPLANEJOG	Modeling, Section Plane Jog	Adds a jog to the section object	Section	JOGSECTION					
+SECTIONPLANESETTINGS	Section Plane Settings	Set display options for the selected section plane.	Section						
+SECTIONPLANETOBLOCK	Generate Section Block	Opens the Generate Section/Elevation dialog box	Section	GENERATESECTION					
+SECTIONSPINNERS	Section Spinner Increment	Sets the distance increment for section offset and slice thickness spinner controls in the ribbon	Section - Adjust Slice						
+SELECT	Select Add	Places selected objects in the Previous selection set	Uncategorized		YES	None	Present		1
+SELECTIONCYCLING	Toggles Selection Cycling	Toggles Selection Cycling	Uncategorized						1
+SELECTSIMILAR	Select Similar	Selects all objects similar to the object(s) selected based on the Similar settings.	Menu: Edit Menu		YES	None	Present (2011+)		
+SENDMAIL	Send...	Sends the current drawing file as an email attachment or FAX	Menu: &File						
+SETBYLAYER	Change to ByLayer	Changes the property overrides of selected objects to ByLayer	Modify		YES	None	Present (2011+)		
+SETVAR	CTRL+H	Lists or changes the values of system variables	Menu: In&quiry	SET	YES	None	Present	Essential for scripting: SETVAR FILEDIA 0, SETVAR ATTDIA 0, etc.	1
+SH	Shapes		Uncategorized						1
+SHADE	TABLET2^C^C_shade		Uncategorized						1
+SHADEDIF	Shadedif		Uncategorized						1
+SHADEMODE	Shade	Set viewport to Gouraud shaded, edges on	Uncategorized	SHA SHADE	YES	None	CHANGED	Now an alias or variant of VSCURRENT; still accepted	1
+SHADOWDRAG	Shadow Drag		Uncategorized						
+SHAPE		Inserts a shape	Uncategorized		YES	None	Present		1
+SHARE	Share Drawing	Shares a link to the current version of the drawing including its external references.	Share						
+SHAREDVIEWS	Shared Views	Open the Shared Views palette.	Uncategorized						
+SHAREVIEW	Share View	Upload design views to a secure cloud location for viewing and sharing from your browser.	Uncategorized						
+SHEETSET	Sheet Set Manager	Opens the Sheet Set Manager	Menu: Palettes	SSM					
+SHELL		Accesses operating system commands	Uncategorized		YES	None	Present	Opens the Windows command prompt; useful for OS-level operations in scripts	1
+SHOWRENDERGALLERY	Show Render Gallery	Opens your online gallery of completed and in-progress renderings in a browser.	Render - Render						
+SHOWURLS	Show URLs	Shows the location of embedded URL addresses	Express Tools						
+SHP2BLK	Convert Shape to Block	Converts from a shape definition to a block definition	Express Tools						
+SI	Single		Uncategorized						
+SKETCH	Spline Freehand	Draws a freehand spline	Surface - Curves		YES	None	Present		1
+SKYSTATUS	Lights, Sky Background	Turns off a visual representation and the lighting effects of the sky in the current viewport	Uncategorized						1
+SLICE	Slice	Creates new 3D solids and surfaces by slicing, or dividing, existing objects	Solid Editing	SL	YES	None	Present		1
+SMOOTHMESHCONVERT		Converts mesh objects to smooth or faceted mesh forms	Mesh						
+SMOOTHMESHCREASELEV	Default Crease Level	Sets the default crease level	Uncategorized						
+SNAP		Restricts cursor movement to specified intervals	Uncategorized	SN	YES	None	Present		1
+SNAPMODE	Toggle Snap Mode		Uncategorized						1
+SOLDRAW	Modeling, Setup, Drawing	Generates profiles and sections in layout viewports created with SOLVIEW	Modeling		YES	None	Present		
+SOLID	Modeling, Meshes, 2D Solid	Creates solid-filled triangles and quadrilaterals	Uncategorized	SO	YES	None	Present		1
+SOLIDEDIT	Check	Separates a 3D solid object with several non-continuous volumes into independent 3D solids	Solid Editing		YES	None	Present		1
+SOLIDHIST	Solid History	Toggles solid history	Uncategorized						1
+SOLPROF	Modeling, Setup, Profile	Creates 2D profile images of 3D solids for display in a layout viewport	Modeling		YES	None	Present		
+SOLVIEW	Modeling, Setup, View	Creates orthographic views, layers, and layout viewports automatically for 3D solids	Modeling		YES	None	Present		
+SPACETRANS	Convert PS to MS	Converts distances or heights between model space and paper space	Menu: Default Menu						
+SPELL	Spell	Checks for spelling errors in all or part of a drawing	Annotate - Text	SP	NO	None	Present	Spell Check dialog	
+SPHERE	Sphere	Creates a 3D solid sphere	Modeling		YES	None	Present		1
+SPLFRAME	Splframe		Uncategorized						1
+SPLINE	Spline	Creates a smooth curve that passes through or near specified points	Draw	SPL	YES	None	Present		1
+SPLINEDIT	Edit Spline	Edits a spline or spline-fit polyline	Modify	SPE	YES	None	Present		1
+SPLINETYPE	Cubic Fit Pline		Uncategorized						1
+SPOTLIGHT	Light, New Spotlight	Creates a spotlight that emits a directional cone of light	Render - Lights						
+ST	Stretch		Uncategorized						
+STANDARDS	CAD Standards, Configure...	Manages the association of standards files with drawings	Manage - CAD Standards	STA					
+STATUS	Status	Displays drawing statistics, modes, and extents	Menu: In&quiry		YES	None	Present		1
+STLOUT		Stores a solid in an ASCII or binary file	Uncategorized		FILEDIA=0	None	Present		1
+STRETCH	Grips, Stretch	Stretches objects crossed by a selection window or polygon	Modify	S	YES	None	Present		1
+STYLE	Style	Creates, modifies, or specifies text styles	Annotation	DDSTYLE ST	HYPHEN	-STYLE	Present	-STYLE allows command-line text style creation and modification	1
+STYLESMANAGER	Plot Style Manager...	Opens a file folder, where you can add or edit a plot style table	Menu: &File		NO	None	Present	Opens the CTB/STB file folder	
+STYSHWIZ	Add Plot Style Table...	Creates a plot style table	Menu: Wi&zards						
+SUBTRACT	Subtract	Combines selected 3D solids or 2D regions by subtraction	Solid Editing	SU	YES	None	Present		1
+SUNPROPERTIES	Sun Properties	Displays the Sun Properties window	Render - Sun & Location						
+SUNSTATUS	Sun Status	Turns on and off the lighting effects of the sun in the current viewport	Uncategorized						1
+SUNSTUDY		Opens the Sun Study dialog (lighting analysis)	Render						
+SUPERHATCH	Super Hatch...	Uses images, blocks, external references, or wipeouts as hatch patterns	Express Tools						
+SURFACEANALYSIS		Displays surface analysis options (zebra, curvature, draft)	Surface						
+SURFACEASSOCIATIVITY	Surface Associativity	Turns associativity on when creating new surfaces	Uncategorized						1
+SURFACEAUTOTRIM	Surface Auto Trimming	Sets whether surfaces are automatically trimmed when you project geometry	Uncategorized						1
+SURFACEMODELINGMODE	Surface Modeling Mode	Sets if you create a procedural surface or a NURBS surface	Uncategorized						1
+SURFBLEND	Surface Blend	Creates a continuous blend surface between two existing surfaces	3D Basics - Create	BLENDSRF					1
+SURFEXTEND	Surface Extend	Lengthens a surface to meet another object	3D Basics - Edit	EXTENDSRF					1
+SURFEXTRACTCURVE	Extract Isolines	Creates an isoline curve from a surface, solid, or the face of a solid object in the U or V direction	Surface - Curves						1
+SURFFILLET	Surface Fillet	Creates a new, rounded surface in the space between existing surfaces	3D Basics - Edit	FILLETSRF					1
+SURFNETWORK	Surface Network	Creates a 3D surface in the space between several curves in the U and V directions	3D Basics - Create	NETWORKSRF					1
+SURFOFFSET	Surface Offset	Creates a parallel surface a specified distance from the original surface	3D Basics - Create	OFFSETSRF					1
+SURFPATCH	Surface Patch	Creates a new surface or cap to close an open edge of an existing surface	3D Basics - Create	PATCH					1
+SURFREBUILD		Rebuilds a NURBS surface to simplify its control vertices	Surface						
+SURFSCULPT	Surface Sculpt	Trims and unions surfaces that bound a region to create a watertight solid	3D Basics - Create	CREATESOLID					1
+SURFTAB1	Surftb1:		Uncategorized						1
+SURFTAB2	Surftb2:		Uncategorized						1
+SURFTRIM	Surface Trim	Trims portions of a surface where it meets another surface or type of geometry	3D Basics - Edit						1
+SURFTYPE	Bezier Fit Mesh		Uncategorized						1
+SURFU	SurfU:	Opens or closes the External References palette	Uncategorized						1
+SURFUNTRIM	Surface Untrim	Replaces surface areas removed by the SURFTRIM command	3D Basics - Edit						1
+SURFV	SurfV:	Set surface control variable: SURFV	Uncategorized						1
+SWEEP	Sweep	Creates a 3D solid or surface by sweeping a 2D or 3D curve along a path	Modeling		YES	None	Present (2007+)		1
+SYSVARMONITOR	SYSVARMONITOR	Starts SysvarMonitor command	Uncategorized						1
+SYSVDLG	System Variable Editor...	Launches an editor for system variables	Express Tools						
+SYSWINDOWS	Arrange Icons	Arranges windows and icons in horizontal, non-overlapping tiles	View - Interface		YES	None	Present (limited)		
+TA	Target		Uncategorized						
+TABLE	Table...	Creates an empty table object	Annotation	TB					
+TABLEDIT	Edit Table	Edits text in a table cell	Uncategorized						
+TABLESTYLE	Table Style...	Creates, modifies, or specifies table styles	Annotation	TS					
+TABLET	TABLET	Calibrates, configures, and turns on and off an attached digitizing tablet	Menu: Ta&blet		NO	None	Present	Tablet calibration dialog	1
+TABSURF	Modeling, Meshes, Tabulated Surface	Creates a mesh from a line or curve that is swept along a straight path	3D Basics - Create		YES	None	Present		1
+TAN	Snap, Tangent	Snaps to the tangent of an arc, circle, ellipse, elliptical arc, or spline	Menu: &Object Snap Cursor Menu						
+TANGENT	TABLET4_tangent		Uncategorized						
+TANGENTS	Tangents		Uncategorized						
+TASKBAR	Taskbar	Controls whether multiple open drawings are displayed separately or grouped on the Windows taskbar	Uncategorized						
+TC	Top Cent		Uncategorized						
+TCASE	Change Text Case	Changes the case of selected text	Express Tools						
+TCIRCLE	Enclose Text with Object	Surrounds text or multiline text with circles, slots, or rectangles	Express Tools						
+TCOUNT	Automatic Text Numbering	Adds sequential numbering to text objects	Express Tools						
+TEXT	Single Line Text	Displays text on screen as it is entered	Annotation	DT DTEXT	YES	None	Present	Single-line text; works perfectly in scripts	1
+TEXTALIGN	Text Align	Aligns and spaces selected text objects	Annotate - Text	TA	YES	None	Present (2018+)		
+TEXTEDIT	Edit Constraint	Edits text, dimension text, and attribute definitions	Menu: &Text	DDEDIT ED TEDIT					1
+TEXTFIT	Text Fit	Fits text between specified points	Express Tools						
+TEXTMASK	Text Mask	Places a mask behind selected text	Express Tools						
+TEXTSCR	Text Window	Opens the text window	View - Palettes		YES	None	CHANGED ~2015	Text/command window behavior changed in newer versions	1
+TEXTTOFRONT	Draw Order, All Annotation Objects	Force All Annotation objects to be displayed in the front of all other objects.	Modify						
+TEXTUNMASK	Unmask Text	Removes a mask from behind selected text	Express Tools						
+TFRAMES	Toggle Frames	Toggles frames for images and wipeouts	Express Tools						
+THICKEN	Thicken	Converts a surface into a 3D solid with a specified thickness	Solid Editing						1
+THICKNESS	TABLET4'_thickness	Sets the current 3D thickness	Menu: F&ormat	TH					1
+TILEMODE	TABLET2^C^C_tilemode 1		Uncategorized	TI TM					1
+TIME	Time	Displays the date and time statistics of a drawing	Menu: In&quiry		YES	None	Present		1
+TJUST	Justify Text	Justifies text created with MTEXT and ATTDEF	Express Tools						
+TL	Top Left		Uncategorized						
+TOGGLEQPMODE	Toggle QPMODE	Toggle QPMODE	Uncategorized						
+TOLERANCE	Dimension, Tolerance...	Creates geometric tolerances contained in a feature control frame	Annotate - Dimensions	TOL	NO	None	Present	Geometric Tolerance (GD&T) dialog; no hyphen variant	1
+TOOLBAR	Dimensioning Toolbar	Displays, hides, and customizes toolbars	Menu: &View	TO	HYPHEN	-TOOLBAR	Present (limited)	-TOOLBAR allows command-line toolbar show/hide; largely obsolete with the ribbon	
+TOOLPALETTES	Tool Palettes	Opens and closes the Tool Palettes window	Menu: Palettes	TP	NO	None	Present (2004+)		
+TOOLPALETTESCLOSE	Close Tool Palettes	Closes the Tool Palettes window	Uncategorized						
+TORIENT	Rotate Text	Rotates text, multiline text, and block attribute objects to new orientation	Express Tools						
+TORUS	TABLET2^C^C_torus	Creates a donut-shaped 3D solid	Modeling	TOR	YES	None	Present		1
+TR	Top Rght		Uncategorized						
+TRACE		Creates solid lines	Uncategorized		YES	None	Present		
+TRACEPALETTEOPEN	Traces	Open the Autodesk Traces palette.	Uncategorized						
+TRANSPARENCY	Image, Background Transparency	Controls whether background pixels in an image are transparent or opaque	Menu: &Image		YES	None	Present		
+TREESTAT		Displays information about the drawing's current spatial index	Uncategorized		YES	None	Present		1
+TRIM	TABLET4^C^C_trim	Trims objects to meet the edges of other objects	Modify	TR	YES	None	CHANGED 2021	2021+ changed the default behavior: all objects are selected as cutting edges by default. Still fully command-line; Hurricane compatible.	1
+TT	Snap, Temporary track point	Creates a temporary point used by Osnaps	Menu: &Object Snap Cursor Menu						
+TTR	TTR		Uncategorized						
+TW	Twist		Uncategorized						
+TXT2MTXT	Convert Text to Mtext	Combines multiple text objects into a single multiline text object	Insert - Import						
+TXTEXP	Explode Text	Explodes text into polylines	Express Tools						
+UCS	3 Point	Sets the current user coordinate system to the world coordinate system	View - Coordinates		YES	None	Present		1
+UCSDETECT	Command1		Uncategorized						1
+UCSFOLLOW	Follow:		Uncategorized						1
+UCSICON	TABLET2^C^C_ucsicon	Displays the UCS icon at the origin of the user coordinate system	View - Coordinates		YES	None	Present		1
+UCSMAN	Preset...	Manages defined user coordinate systems	View - Coordinates	DDUCS DDUCSP UC	NO	None	Present	UCS dialog; no hyphen variant. Use the UCS command for scripting.	1
+ULAYERS	Ulayers	Controls the display of layers in an underlay	Insert - Reference						
+UNDEFINE	Undefine Command	Allows an application-defined command to override an internal command	Uncategorized		YES	None	Present		1
+UNDO	Undo	Reverses the most recent action	Uncategorized		YES	None	Present		1
+UNGROUP	Ungroup	Explodes or ungroups a group	Groups						1
+UNION	TABLET4^C^C_union	Combines selected 3D solids or 2D regions by addition	Solid Editing	UNI	YES	None	Present		1
+UNISOLATEOBJECTS	End Object Isolation	Unhides temporarily hidden objects.	Menu: &Isolate	UNHIDE UNISOLATE	YES	None	Present (2012+)		
+UNITS	TABLET4'_units	Controls the displayed precision and format for coordinates and angles	Menu: F&ormat	DDUNITS UN	HYPHEN	-UNITS	Present	-UNITS allows command-line units configuration	
+UOSNAP	UOsnap On	Turn Object Snap for all Underlay objects ON/OFF.	Uncategorized						1
+UPDATEFIELD	Update Fields	Manually updates the fields in selected objects to the current value	Insert - Data						
+VIEW	Ddview	Manages Named Views.  Allows creating, deleting, renaming, and editing named views.	View - Named Views	DDVIEW V	HYPHEN	-VIEW	Present	-VIEW allows command-line view save and restore (e.g. -VIEW R MyViewName to restore)	
+VIEWBACK	View Back	Backward view navigation	View - Navigate 2D						1
+VIEWBASE		Creates a base drawing view from a 3D model for documentation	3D Views						
+VIEWDETAIL	Detail View	Creates a detail view from an existing Drawing View.	Menu: Create View						
+VIEWEDIT	Edit View	Edits selected Drawing View	Menu: Drawing View Object Menu						
+VIEWFORWARD	View Forward	Forward view navigation	View - Navigate 2D						1
+VIEWPLOTDETAILS	View Plot and Publish Details...	Displays information about plot and publish jobs completed in the current session	Output - Plot						
+VIEWPROJ	Projected View	Creates a projected view from an existing Drawing View.	Menu: Create View						
+VIEWRES	Viewport Resolution	Sets the resolution for objects in the current viewport	Uncategorized		YES	None	Present		1
+VIEWSECTION	Section View	Creates a section view from an existing Drawing View.	Menu: Create View						
+VIEWSYMBOLSKETCH	Edit View Sketch	Edits the selected drawing view's sketch.	Uncategorized						
+VIEWUPDATE	Update View	Updates selected Drawing Views that have become out of date because the source model has changed.	Menu: Drawing View Object Menu						
+VISUALSTYLES	Visual Style Manager...	Shows or hides the visual styles manager	View - Visual Styles	VSM					
+VLISP	Visual LISP Editor	Displays the Visual LISP interactive development environment	Manage - Applications		NO	None	Present	Opens the VLISP IDE; interactive only	
+VPCLIP	Clip existing viewport	Clips layout viewport objects and reshapes the viewport border	Layout - Viewports		YES	None	Present		1
+VPLAYER	Viewport Layer	Sets layer visibility within viewports	Uncategorized		YES	None	Present		1
+VPMAX	Maximize Viewport	Maximizes the viewport	Menu: Viewport Object Menu						
+VPMIN	Minimize Viewport	Minimizes the maximized viewport	Menu: Maximized Viewport Menu						
+VPOINT	-Vpoint	Sets the three-dimensional viewing direction	Menu: $(if,$(and,$(eq,$(getvar,tilemode),0),$(eq,$(getvar,cvport),1)),~,)&3D Views	DDVPOINT VP	YES	None	Present (legacy)	Largely superseded by ViewCube / 3DORBIT	1
+VPORTS	Multiple viewports	Returns the drawing to a single viewport view, using the view from the active viewport	View	VIEWPORTS	HYPHEN	-VPORTS	Present	-VPORTS allows command-line viewport creation	1
+VPSCALE	List Viewport Scale	Lists the scale of a selected viewport	Express Tools						
+VPSYNC	Synchronize Viewports	Synchronizes one or more viewports with a master viewport	Express Tools						
+VSCURRENT	Current Visual Style	Sets the visual style in the current viewport	Uncategorized	VS					1
+VSEDGEJITTER	Edge Jitter	Makes edges on 3D solids appear wavy, as though they were sketched with a pencil	Uncategorized						1
+VSEDGEOVERHANG	Edge Overhang	Makes edges on 3D solids extend beyond their intersection for a hand-drawn effect	Uncategorized						1
+VSEDGES	Visual Styles, Edges, Facet edges	Displays curved 3D solids and surfaces using an evenly-spaced mesh	Uncategorized						1
+VSFACECOLORMODE	Visual Styles, Face Color Mode, Desaturate	Displays all faces on 3D solids and surfaces using the layer color or applied color and material	Uncategorized						1
+VSFACEOPACITY	X-Ray	Toggles the x-ray effect on and off	Uncategorized						1
+VSFACESTYLE	Visual Styles, Face Style, Gooch	Displays 3D solids and surfaces realistically, using the layer color or applied color, material, and shading	Uncategorized						1
+VSLIDE	Display Image Slide	Displays an image slide file in the current viewport	Uncategorized		FILEDIA=0	None	Present (legacy)	Slide files are largely obsolete	
+VSLIGHTINGQUALITY	Visual Styles, Smooth Lighting	Displays 3D solids and surfaces by computing color gradients between the vertexes on each face	Uncategorized						1
+VSMATERIALMODE	Materials On/Textures Off	Turns on materials and turns off textures	Uncategorized						1
+VSQUALITYLIGHTING	Visual Styles, Facet Lighting	Facet lighting	Uncategorized						
+VSSHADOWS	Visual Styles, Shadows, Full	Turns on the display of ground shadows only in a visual style	Uncategorized						1
+VSSILHEDGES	Silouette Edges	Controls the display of silhouette edges on 3D solids and surfaces	Uncategorized						1
+WALKFLYSETTINGS	3D Walk and Fly Settings	Controls the walk and fly navigation settings	Render - Animations						1
+WBLOCK	Write Block	Saves selected objects or converts a block to a specified drawing file	Insert - Block Definition	ACADWBLOCKDIALOG W	HYPHEN	-WBLOCK	Present	-WBLOCK allows command-line block-to-file export; specify block name and filename	1
+WEBLIGHT	Weblight	Web light	Render - Lights						
+WEDGE	TABLET2^C^C_wedge	Creates a 3D solid wedge	Modeling	WE	YES	None	Present		1
+WHOHAS		Displays ownership information for opened drawing files	Uncategorized		NO	None	Present	Shows file lock info; dialog-based	
+WIPEOUT	Wipeout	Creates a wipeout object	Draw						
+WMFIN	WMFin	Imports a Windows metafile	Menu: &Insert		FILEDIA=0	None	Present (legacy)		
+WMFOPTS		Sets options for WMFIN	Uncategorized		NO	None	Present (legacy)		
+WMFOUT	Save as WMF	Saves objects to a Windows metafile	Uncategorized		FILEDIA=0	None	Present (legacy)		
+WORKSPACELABEL	Display Workspace Label	Determines whether workspace label is displayed for the workspace switch in the status bar	Menu: W&orkspaces						1
+WP	Wpolygon		Uncategorized						
+WSCURRENT	My Workspace	Sets the current workspace to My Workspace	Uncategorized						1
+WSSAVE	Workspaces, Save Current As...	Saves the current workspace	Menu: W&orkspaces						
+WSSETTINGS	Workspaces, Workspace Settings...	Displays the Workspace Settings dialog	Menu: W&orkspaces						
+XATTACH	Attach Xref	Attaches an external reference to the current drawing	Menu: &Insert	XA	HYPHEN	Use -XREF A	Present	No direct -XATTACH. Use -XREF with the A (Attach) option for command-line xref attachment.	
+XBIND	TABLET4^C^C_xbind	Binds dependent symbols of an xref to the current drawing	Menu: &External Reference	XB	HYPHEN	-XBIND	Present	-XBIND allows command-line xref symbol binding	1
+XCLIP	Clip, Xref	Clips the display of a selected xref or block reference to a specified boundary	External Reference - Clipping	XC	YES	None	Present	May prompt for boundary type on the command line	1
+XCLIPFRAME	Xref, Frame	Controls the visibility of the xref or block clipping boundaries	Menu: &External Reference						1
+XDATA	Attach Xdata	Attaches extended object data (xdata) to an object	Express Tools						
+XDLIST	List Object Xdata	Lists the extended object data (xdata) attached to an object	Express Tools						
+XDWGFADECTL	Xref fading	Enables or disables the xref fading	Uncategorized						1
+XEDGES	Extract Edges	Creates wireframe geometry from the edges of a 3D solid, surface, mesh, region, or subobject	Solid Editing						1
+XLINE	Construction Line	Creates a line of infinite length	Draw	XL	YES	None	Present		1
+XLIST	List Xref/Block Properties	Displays properties of objects nested in blocks and external references	Express Tools						
+XOPEN	Open Xref	Opens the block or external reference in a separate window	External Reference - Edit		YES	None	Present (2007+)		
+XPLODE	Xplode	Breaks a compound object into its component objects	Uncategorized		YES	None	Present	More control than EXPLODE; allows attribute text and layer control	
+XREF	TABLET4^C^C_xref	Controls external references to drawing files	Uncategorized	XR	HYPHEN	-XREF	CHANGED	Main XREF command opens the External References palette. -XREF provides command-line xref management (Attach, Detach, Reload, Bind, etc.), essential for scripts.	1
+XY	.xy	Specifies a .XY point filter	Menu: Poin&t Filters						
+XZ	.xz	Specifies a .XZ point filter	Menu: Poin&t Filters						
+YZ	.yz	Specifies a .YZ point filter	Menu: Poin&t Filters						
+ZCEN	Center of Face	Snaps to the center of a surface	Menu: &3D Osnap						
+ZEBRA		Applies zebra stripe analysis to a surface	Surface						
+ZKNO	Snap, Node	Snaps to a point spline knot	Menu: &3D Osnap						
+ZMID	Midpoint on Edge	Snaps to the midpoint of an edge	Menu: &3D Osnap						
+ZNEA	Nearest to Face	Snaps to the nearest point on a surface	Menu: &3D Osnap						
+ZNON	None	Suppresses running 3D object snap for the current selection	Menu: &3D Osnap						
+ZOOM	Previous View	Zooms to display one or more selected objects as large as possible and in the center of the view	View - Navigate 2D	Z	YES	None	Present	Transparent command ('ZOOM). Use ZOOM E (Extents) in scripts after drawing operations.	1
+ZPER	Perpendicular	Snaps to a point perpendicular to an object	Menu: &3D Osnap						
+ZVER	Vertex	Snaps to the closest vertex of an edge	Menu: &3D Osnap						
+ZX	ZX		Uncategorized						
+-ARRAY		Command-line array (replaces dialog added in 2012)	Uncategorized	-AR	YES	None	Present (2012+)	Rectangular, polar, or path array from the command line	1
+-ATTDEF		Creates an attribute definition using the command line	Blocks						
+-ATTEDIT		Edits attributes from the command line	Uncategorized	-ATE ATTE	YES	None	Present	Global or individual attribute editing without dialog	1
+-ATTEXT		Extracts attribute data to a file (command line)	Blocks						
+-BCONVERT		Command-line version of BCONVERT	Uncategorized		YES	None	Present (2025+)	Converts selected objects into a block without a dialog	
+-BLOCK		Creates a block definition from the command line	Uncategorized	-B	YES	None	Present	Specify block name, base point, and select objects.	1
+-BOUNDARY		Creates a region or polyline from enclosed areas (command line)	Draw						
+-BREPLACE		Command-line block replacement	Uncategorized		YES	None	Present (2024+)	Replaces all instances of one block with another without any dialog	
+-BSEARCH		Converts selected entities into blocks from the command line	Uncategorized	-BCONVERT	YES	None	Present (2026+)		
+-COLOR		Sets the current color from the command line	Uncategorized		YES	None	Present	Examples: -COLOR 3 (green) • -COLOR Red • -COLOR BYLAYER	1
+-DIM		Adds dimensions via command-line prompts	Annotate - Dimensions						
+-DIMSTYLE		Dimension style management from the command line	Uncategorized		YES	None	Present	Create, modify, and set current dimension style	1
+-FIND		Finds and replaces text across a drawing from the command line, no dialog	Uncategorized		YES	None	Present (2026+)	★ Major addition for Hurricane users. -FIND allows text find and replace in scripts for the first time. Previous versions required the FIND dialog.	
+-GROUP		Creates or edits groups from the command line	Uncategorized	-G	YES	None	Present (2012+)	Replaces dialog added in 2012	1
+-HATCH		Applies hatching from the command line	Uncategorized	-H	YES	None	Present	Specify pattern name, scale, and angle. Select objects or pick points.	1
+-HATCHEDIT		Edits an existing hatch object (command line)	Modify						
+-IMAGE		Manages image attachments (command line)	Insert - Reference						
+-INSERT		Inserts a block without any dialog	Uncategorized	-I	YES	None	Present	Essential for Hurricane block insertion. Specify block name, insertion point, X scale, Y scale, and rotation angle.	1
+-LAYER		Full layer management from the command line	Uncategorized	-LA	YES	None	Present	Examples: -LAYER S LayerName (set current) • -LAYER N LayerName (new layer) • -LAYER F LayerName (freeze)	1
+-LAYOUT		Creates, renames, copies layouts (command line)	Layout						
+-LINETYPE		Loads and sets linetypes from the command line	Uncategorized	-LT -LTYPE	YES	None	Present	Examples: -LINETYPE Load HIDDEN acadiso.lin • -LINETYPE Set HIDDEN	1
+-LWEIGHT		Sets lineweight from the command line	Uncategorized		YES	None	Present		1
+-MENU		Loads a menu (CUIx) file (command line)	Customization						
+-MTEXT		Creates multiline text from the command line	Uncategorized	-T	YES	None	Present	Avoids the in-place text editor	
+-OSNAP		Sets object snap modes from the command line	Uncategorized	-OS	YES	None	Present	Example: -OSNAP End,Mid,Cen,Int,Per	1
+-PAGESETUP		Manages page setups from the command line	Uncategorized		YES	None	Present		1
+-PAN		Pans the view (command line)	View						
+-PLOT		Plots or exports to PDF without the Plot dialog	Uncategorized		YES	None	Present	Specify plotter, paper size, layout, and all other settings. Use Hurricane's Command Capture to record the exact prompt sequence.	1
+-PURGE		Purges all unused items without any dialog or confirmation	Uncategorized	-PU	YES	None	Present	Command: -PURGE All * No   Most used Hurricane batch command for drawing cleanup.	
+-RENAME		Renames any named object from the command line	Uncategorized	-REN	YES	None	Present	Examples: -RENAME Layer OldName NewName • -RENAME Block OldName NewName	1
+-SCALELISTEDIT		Edits the annotation scale list (command line)	Annotate - Annotation Scaling						
+-STYLE		Creates or modifies text styles from the command line	Uncategorized		YES	None	Present	Specify style name, font, height, width factor, oblique angle	1
+-TABLE		Creates a table object via command-line prompts	Annotate - Tables						
+-TEXT		Creates single-line text via command-line prompts	Annotate - Text						
+-TOOLBAR		Shows, hides and positions toolbars (command line)	Customization						
+-UNITS		Configures drawing units from the command line	Uncategorized	-UN	YES	None	Present	Specify unit type, precision, angle type, angle precision, direction	
+-VIEW		Saves and restores named views from the command line	Uncategorized	-V	YES	None	Present	Example: -VIEW R MyViewName (restore) • -VIEW S MyViewName (save)	1
+-VPOINT		Sets the 3D viewing direction (command line)	View						
+-VPORTS		Creates viewport configurations from the command line	Uncategorized		YES	None	Present		1
+-WBLOCK		Writes a block to a file from the command line	Uncategorized	-W	YES	None	Present	Specify block name and output file path	1
+-XBIND		Binds xref symbols from the command line	Uncategorized	-XB	YES	None	Present		1
+-XREF		Full xref management from the command line	Uncategorized	-XR	YES	None	Present	Options: Attach, Detach, Reload, Unload, Bind, Path, List	1

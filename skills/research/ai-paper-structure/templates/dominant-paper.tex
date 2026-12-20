@@ -1,0 +1,147 @@
+% =====================================================================
+%  dominant-paper.tex — a skeleton that matches the measured layout of
+%  the 138 most-cited 2026 AI papers (see ../SKILL.md sections 1-7).
+%
+%  Measured modal values encoded here:
+%    single column, US Letter, 10pt serif, 1.5in side margins (5.5in text),
+%    ~94 chars/line, ~40 lines/page, numbered sections depth<=2, no TOC,
+%    abstract ~176 words, figure captions BELOW, table captions ABOVE,
+%    references numbered, appendix after the references,
+%    Limitations after the Conclusion.
+%
+%  Only standard CTAN packages are used (article, geometry, times, natbib,
+%  graphicx, booktabs, caption, hyperref). Not compiled on this machine —
+%  no TeX distribution is installed here; it is a plain article-class file.
+% =====================================================================
+\documentclass[10pt,letterpaper]{article}
+
+\usepackage[letterpaper,left=1.5in,right=1.5in,top=1in,bottom=1in]{geometry}
+\usepackage{times}            % 10pt Times-like serif: the modal body face
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{booktabs}         % tables: toprule/midrule/bottomrule, no vertical rules
+\usepackage[font=small,labelfont=bf]{caption}
+\usepackage{natbib}
+\setcitestyle{numbers,sort&compress}
+\usepackage{hyperref}
+
+% Figure caption goes below the graphic, table caption above the body (LaTeX defaults).
+% Vertical float placement: prefer inline (h) near the first mention, then top (t).
+\renewcommand{\topfraction}{0.85}
+\renewcommand{\bottomfraction}{0.5}
+\renewcommand{\textfraction}{0.10}
+\renewcommand{\floatpagefraction}{0.75}
+
+\title{\textbf{Your Title in Fifteen Words or Fewer}}
+\author{First Author\thanks{Equal contribution.} \and Second Author \\
+        Affiliation, City, Country \\
+        \texttt{\{first,second\}@example.edu}}
+\date{}
+
+\begin{document}
+\maketitle
+
+% ---------------------------------------------------------------- abstract
+% ~176 words, one paragraph, no citations, full text width.
+\begin{abstract}
+We study ... We introduce ... Our method ... Experiments on ... show ... These results
+suggest ... (aim for 150-210 words; the corpus median is 176.)
+\end{abstract}
+
+% ------------------------------------------------------------ introduction
+% ~13% of body pages. End with 3-4 bullet contributions.
+\section{Introduction}
+\label{sec:intro}
+Problem statement, why it matters now, what is missing, and what this paper does.
+
+\begin{itemize}
+  \item We formulate ...
+  \item We propose ..., the first ... that ...
+  \item We show on ... that ... (+X points over the strongest baseline).
+\end{itemize}
+
+% ------------------------------------------------------------ related work
+% ~8% of body pages. Either here (59% of papers) or after the method (41%).
+\section{Related Work}
+\label{sec:related}
+Group prior work by idea, not by paper: the three families, what each assumes, and what
+none of them handles that you do.
+
+% ------------------------------------------------------------------- method
+% ~26% of body pages; ~4 display equations is the median for the whole paper.
+\section{Method}
+\label{sec:method}
+\subsection{Problem Formulation}
+\begin{equation}
+  \mathcal{L}(\theta) = \mathbb{E}_{(x,y)\sim\mathcal{D}}\big[\ell(f_\theta(x), y)\big]
+  \label{eq:loss}
+\end{equation}
+\subsection{Architecture}
+% Figure 1 = the system/architecture diagram, full text width, caption below.
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{figures/overview.pdf}
+  \caption{Overview of the proposed pipeline. Inputs flow left to right; shaded blocks
+  are trained, white blocks are frozen. The dashed path is only used at inference.}
+  \label{fig:overview}
+\end{figure}
+
+% --------------------------------------------------------------- experiments
+% ~33% of body pages: the largest section. Setup -> main results -> ablations.
+\section{Experiments}
+\label{sec:experiments}
+\subsection{Setup}
+Datasets, baselines, metric, compute, and hyperparameters in 8-12 lines.
+
+\subsection{Main Results}
+% Main results: full-width table, caption ABOVE the body, metric in the caption.
+\begin{table}[htbp]
+  \centering
+  \caption{Main results on three benchmarks (accuracy, %, higher is better). Best in
+  \textbf{bold}, second best underlined. All numbers are means over five seeds.}
+  \label{tab:main}
+  \begin{tabular}{lccc}
+    \toprule
+    Method & Bench A & Bench B & Bench C \\
+    \midrule
+    Baseline \citep{baseline} & 71.2 & 64.8 & 58.1 \\
+    \textbf{Ours} & \textbf{78.9} & \textbf{71.3} & \textbf{66.4} \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+% ------------------------------------------------- analysis / ablations
+% ~11% of body pages. Ablations in a column-width table are fine here.
+\section{Analysis}
+\label{sec:analysis}
+\subsection{Ablation Study}
+\subsection{Qualitative Examples}
+
+% -------------------------------------------------------------- conclusion
+% ~2% of body pages: 3-5 sentences, no new results, no citations.
+\section{Conclusion}
+\label{sec:conclusion}
+We showed ... The main limitation is ... Future work ...
+
+% ------------------------------------------------------------- limitations
+% Unnumbered, AFTER the conclusion (72% of papers that have it).
+\section*{Limitations}
+Scope, data bias, compute budget, and what would falsify the claims.
+
+\section*{Acknowledgments}
+Optional, unnumbered, immediately before the references.
+
+% -------------------------------------------------------------- references
+% 50-100 entries, numbered, starting around the middle of the PDF.
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+% ----------------------------------------------------------------- appendix
+\appendix
+\section{Proofs}
+\section{Additional Results}
+\section{Prompts and Hyperparameters}
+
+\end{document}

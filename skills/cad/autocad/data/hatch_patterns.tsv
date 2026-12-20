@@ -1,0 +1,84 @@
+pattern	description	file
+SOLID	Solid fill	acadiso.pat
+ANGLE	Angle steel	acadiso.pat
+ANSI31	ANSI Iron, Brick, Stone masonry	acadiso.pat
+ANSI32	ANSI Steel	acadiso.pat
+ANSI33	ANSI Bronze, Brass, Copper	acadiso.pat
+ANSI34	ANSI Plastic, Rubber	acadiso.pat
+ANSI35	ANSI Fire brick, Refractory material	acadiso.pat
+ANSI36	ANSI Marble, Slate, Glass	acadiso.pat
+ANSI37	ANSI Lead, Zinc, Magnesium, Sound/Heat/Elec Insulation	acadiso.pat
+ANSI38	ANSI Aluminum	acadiso.pat
+AR-B816	8x16 block elevation stretcher bond	acadiso.pat
+AR-B816C	8x16 block elevation stretcher bond with mortar joints	acadiso.pat
+AR-B88	8x8 block elevation stretcher bond	acadiso.pat
+AR-BRELM	standard brick elevation english bond with mortar joints	acadiso.pat
+AR-BRSTD	standard brick elevation stretcher bond	acadiso.pat
+AR-CONC	random dot and stone pattern	acadiso.pat
+AR-HBONE	standard brick herringbone pattern @ 45 degrees	acadiso.pat
+AR-PARQ1	2x12 parquet flooring: pattern of 12x12	acadiso.pat
+AR-RROOF	roof shingle texture	acadiso.pat
+AR-RSHKE	roof wood shake texture	acadiso.pat
+AR-SAND	random dot pattern	acadiso.pat
+BOX	Box steel	acadiso.pat
+BRASS	Brass material	acadiso.pat
+BRICK	Brick or masonry-type surface	acadiso.pat
+BRSTONE	Brick and stone	acadiso.pat
+CLAY	Clay material	acadiso.pat
+CORK	Cork material	acadiso.pat
+CROSS	A series of crosses	acadiso.pat
+DASH	Dashed lines	acadiso.pat
+DOLMIT	Geological rock layering	acadiso.pat
+DOTS	A series of dots	acadiso.pat
+EARTH	Earth or ground (subterranean)	acadiso.pat
+ESCHER	Escher pattern	acadiso.pat
+FLEX	Flexible material	acadiso.pat
+GOST_GLASS	glass material	acadiso.pat
+GOST_WOOD	wood material	acadiso.pat
+GOST_GROUND	ground	acadiso.pat
+GRASS	Grass area	acadiso.pat
+GRATE	Grated area	acadiso.pat
+GRAVEL	Gravel pattern	acadiso.pat
+HEX	Hexagons	acadiso.pat
+HONEY	Honeycomb pattern	acadiso.pat
+HOUND	Houndstooth check	acadiso.pat
+INSUL	Insulation material	acadiso.pat
+ACAD_ISO02W100	dashed line	acadiso.pat
+ACAD_ISO03W100	dashed space line	acadiso.pat
+ACAD_ISO04W100	long dashed dotted line	acadiso.pat
+ACAD_ISO05W100	long dashed double dotted line	acadiso.pat
+ACAD_ISO06W100	long dashed triplicate dotted line	acadiso.pat
+ACAD_ISO07W100	dotted line	acadiso.pat
+ACAD_ISO08W100	long dashed short dashed line	acadiso.pat
+ACAD_ISO09W100	long dashed double-short-dashed line	acadiso.pat
+ACAD_ISO10W100	dashed dotted line	acadiso.pat
+ACAD_ISO11W100	double-dashed dotted line	acadiso.pat
+ACAD_ISO12W100	dashed double-dotted line	acadiso.pat
+ACAD_ISO13W100	double-dashed double-dotted line	acadiso.pat
+ACAD_ISO14W100	dashed triplicate-dotted line	acadiso.pat
+ACAD_ISO15W100	double-dashed triplicate-dotted line	acadiso.pat
+JIS_LC_20	LC JIS A 0150(@20)	acadiso.pat
+JIS_LC_20A	LC JIS A 0150(@20å)	acadiso.pat
+JIS_LC_8	LC JIS A 0150(@8)	acadiso.pat
+JIS_LC_8A	LC JIS A 0150(@8å)	acadiso.pat
+JIS_RC_10	RC JIS A 0150(@10)	acadiso.pat
+JIS_RC_15	RC JIS A 0150(@15)	acadiso.pat
+JIS_RC_18	RC JIS A 0150(@18)	acadiso.pat
+JIS_RC_30	RC JIS A 0150(@30)	acadiso.pat
+JIS_STN_1E	STONE JIS A 0150(@1)	acadiso.pat
+JIS_STN_2.5	STONE JIS A 0150(@2.5)	acadiso.pat
+JIS_WOOD	WOOD JIS A 0150	acadiso.pat
+LINE	Parallel horizontal lines	acadiso.pat
+MUDST	Mud and sand	acadiso.pat
+NET	Horizontal / vertical grid	acadiso.pat
+NET3	Network pattern 0-60-120	acadiso.pat
+PLAST	Plastic material	acadiso.pat
+PLASTI	Plastic material	acadiso.pat
+SACNCR	Concrete	acadiso.pat
+SQUARE	Small aligned squares	acadiso.pat
+STARS	Star of David	acadiso.pat
+STEEL	Steel material	acadiso.pat
+SWAMP	Swampy area	acadiso.pat
+TRANS	Heat transfer material	acadiso.pat
+TRIANG	Equilateral triangles	acadiso.pat
+ZIGZAG	Staircase effect	acadiso.pat
